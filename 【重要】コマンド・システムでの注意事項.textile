@@ -2,14 +2,13 @@ h1. 【重要】コマンド・システムでの注意事項
 
 
 
-{{toc}}
 
 h2. コマンド
 
 
 
-* @pは駆逐予定なので使わないでください 。 @sや@a[sort=nearest,limit=1]で代用をお願いします。
-* sayも駆逐予定なので使わないでください。 meやtellrawで代用してください。
+* *%{color: red}@pは駆逐予定なので使わないでください 。%* @sや@a[sort=nearest,limit=1]で代用をお願いします。
+* *%{color: red}sayも駆逐予定なので使わないでください。%* meやtellrawで代用してください。
  
 <notextile></notextile>
 <notextile></notextile>
