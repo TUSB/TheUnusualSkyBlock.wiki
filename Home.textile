@@ -19,16 +19,16 @@ h2. 告知事項＆規則
 
 h2. アイテムデータ
 
-* [[言及された要素#アイテム|未実装のアイテム(アイデア)]]
+* "未実装のアイテム(アイデア)":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#アイテム
 
 h2. エンティティデータ
 
 * [[TUSBで使われているSkinリスト]]
-* [[言及された要素#MOB (Entity)|未実装のMOB他(アイデア)]]
+* "未実装のMOB他(アイデア)":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#MOB-Entity
 
 h2. 職業関連データ
  
-* [[言及された要素#職業システム|職業システム関連(アイデア)]]
+* "職業システム関連(アイデア)":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#職業システム
 
 h2. システムデータ
 
@@ -36,8 +36,9 @@ h2. システムデータ
 * [[バフ・デバフ一覧]]
 * [[【重要】コマンド・システムでの注意事項#システムコマンド(デバッグ用)|システムコマンド表(デバッグ用)]]
 　
-* [[言及された要素#劇場|劇場]]
-* [[言及された要素#闘技場|闘技場]]
+* "劇場":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#劇場
+* "闘技場":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#闘技場
+
 
 h2. 要素(アイデア)
 
