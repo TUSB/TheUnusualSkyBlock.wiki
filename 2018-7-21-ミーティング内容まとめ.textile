@@ -1,0 +1,89 @@
+h1. 2018/7/21 ミーティング内容まとめ
+
+
+
+2018/7/21 ミーティング内容をまとめたものです。
+
+
+
+h2. 安眠まくら氏
+
+
+
+h3. 最近している作業
+
+
+* スキルデバック
+* MOB製作
+* Randomエンチャントシステム
+* 赤石さんと一緒にスキル関連のアイディアを思考
+
+<notextile></notextile>
+<notextile></notextile>
+
+h5. スキルデバッグ
+
+スキルデバックは時間があるときに色々試してる
+例えば攻撃力とか演出とかね
+何が強いか弱いかをみて、演出はちゃんとはいっているか、演出が弱いなら演出班に内容を伝えたりとか
+MOBはそれらの影響で進んでないかな
+一応13vらしいMOBをつくったり
+12vのMOBを13v用にしたり
+解析と分析、convertの作業に追われてた
+
+<notextile></notextile>
+<notextile></notextile>
+
+h5. Randomエンチャントシステムの作成
+
+作った理由
+スキルとかMOBとかでItemを作る時間がないから
+名前だけ考えるだけで勝手にいろいろ付与してくれる便利な奴がないかなーと
+
+*説明GIF*
+
+https://cdn.discordapp.com/attachments/290053984788414464/470187147765219349/GIF.gif
+
+*「Random_Item_v1.1.xlsx」のリンク*
+
+https://cdn.discordapp.com/attachments/290053984788414464/470187115947360276/Random_Item_v1.1.xlsx
+
+copyしてなんでもいいからExcel以外のなにかに貼り付けたら
+/giveコマンドとして出力できる
+まだ実際に出力できるかは試したことはないから
+バグがあったら追々直す
+
+<notextile></notextile>
+<notextile></notextile>
+
+h5. スキル
+
+赤石さんの生放送みて、スキルについてのアイディアを投げまくる
+　
+!{width:400px}https://cdn.discordapp.com/attachments/290053984788414464/470188030787846145/untitled.png!
+　
+スキルアイディアを振るついでに
+イメージがわかりやすいようにblenderとか使ってわかりやすいようにしたりとか
+これも画像さがしてないなら自分で作れの精神
+私はできることはやらないし、自分ができないことをやってるだけ(´・ω・｀)
+
+<notextile></notextile>
+<notextile></notextile>
+<notextile></notextile>
+<notextile></notextile>
+
+h2. クマ氏
+
+
+
+h3. 最近したこと
+
+
+* 進捗の見た目作成
+* クエスト整理
+* たまにMOB製作
+
+<notextile></notextile>
+<notextile></notextile>
+<notextile></notextile>
+<notextile></notextile>
