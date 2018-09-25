@@ -34,8 +34,9 @@ h2. システムデータ
 
 * [[タグ一覧]]
 * [[バフ・デバフ一覧]]
-* [[【重要】コマンド・システムでの注意事項#システムコマンド(デバッグ用)|システムコマンド表(デバッグ用)]]
-　
+* "システムコマンド表(デバッグ用)":https://github.com/TUSB/TheUnusualSkyBlock/wiki/【重要】コマンド・システムでの注意事項#システムコマンドデバッグ用
+
+
 * "劇場":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#劇場
 * "闘技場":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#闘技場
 
