@@ -1,4 +1,4 @@
-h1.TheUnusualSkyBlockCreatorWiki
+# TheUnusualSkyBlockCreatorWiki
 <h1>
 
 ```diff
