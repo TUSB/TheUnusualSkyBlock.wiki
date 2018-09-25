@@ -1,5 +1,27 @@
-h1. TheUnusualSkyBlockCreatorWiki
+h1.TheUnusualSkyBlockCreatorWiki
+<h1>
 
-製作者用の情報がメインの内容となっています。
+```diff
+-  警告:  -
+ 機密指定
 
-[[Home]]
+この先は製作者向けのWikiページとなっております。
+ 過度なネタバレやあらすじ公開などが存在します。
+```
+</h1>
+
+
+
+
+この先の情報はTwitterなどの第三者が触れる可能性のあるSNSへの投稿はお控えください。
+
+ _違反者は追跡、特定、拘留されます_
+
+
+***
+
+
+
+Wikiページへアクセス。
+
+[[Top]]
