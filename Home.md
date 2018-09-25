@@ -1,5 +1,0 @@
-TheUnusualSkyBlock の GitHub利用ルールのWikiです。
-
-編集は自由ですが主な内容はGitやツール・ソフト類の利用方法や操作説明などでお願いします。
-
-ステージ等のWikiはRedmineを利用してくダサイ
