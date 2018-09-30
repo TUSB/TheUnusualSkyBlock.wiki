@@ -10,3 +10,9 @@
 * [[⚠建築上での注意事項]]
 
 </details>
+<details>
+  <summary>会議備忘録</summary>
+
+* [[2018 7 21 ミーティング内容まとめ]]
+
+</details>
