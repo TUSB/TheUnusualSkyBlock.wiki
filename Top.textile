@@ -24,6 +24,7 @@ h2. エンティティデータ
 
 * [[TUSBで使われているSkinリスト]]
 * "未実装のMOB他(アイデア)":https://github.com/TUSB/TheUnusualSkyBlock/wiki/言及された要素#MOB-Entity
+* [[スプレッドシートの13vMOBコマンド_新の見方]]
 
 h2. 職業関連データ
  
