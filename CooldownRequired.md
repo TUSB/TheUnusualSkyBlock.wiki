@@ -18,11 +18,10 @@ PortalCooldownが0でないかどうかを見るタグ。
 厳密な時間経過で消滅させる。
 重めなので、曖昧で良いなら↓のタグを使う。
 
-## 用例
-
+## 使い方
 > Tags:[CooldownRequired],PortalCooldown:100
 
-## 使い方
+
 1. hoge
 1. fuga
 1. piyo
