@@ -21,11 +21,11 @@ DanceMotion --- ステップを踏ませる（一瞬モーションに加算す�
 * DisableDistance (double) --- 指定した距離「未満」でのみ「ステップ」を踏ませる
 * StepForward --- 前方向に一時加速
 * * Speed (double) --- 指定した速度でステップを踏ませる
-* ** Min (double) --- 速度最小値
-* ** Max (double) --- 速度最大値
+* * * Min (double) --- 速度最小値
+* * * Max (double) --- 速度最大値
 * * Rhythm (double) --- 指定した間隔でステップを踏ませる
-* ** Min (double) --- リズム最小値
-* ** Max (double) --- リズム最大値
+* * * Min (double) --- リズム最小値
+* * * Max (double) --- リズム最大値
 * StepBackward --- 後ろ方向に一時加速
 * * (同じ)
 * StepRight --- 右方向に一時加速
