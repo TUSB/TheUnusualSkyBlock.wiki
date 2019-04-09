@@ -33,7 +33,7 @@
 **** [[Up]]
 **** [[Down]]
 * 飛翔物
-** AimingPlayer]]
+** [[AimingPlayer]]
 * 矢・発行矢・銛
 ** N/A
 *** [[Cobweb]]
