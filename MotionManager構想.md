@@ -64,6 +64,11 @@ LazyMotion --- モーション変換を遅らせて適用する
 * * Max (double) --- 補正速度最大値
 
 ***
+FreezeMotion --- モーションを停止させる
+* Time (double) --- 停止時間 (Setterのみ外部公開)
+* Speed (double) --- 時間経過速度
+
+***
 ModifyDirection --- 向きを補正する
 * RotateSpeed (double) --- 横方向回転速度(時計周り)
 * * Min (double) --- 横方向回転速度最低値
