@@ -1,3 +1,7 @@
 |属性|タグ|
-|/2. 全般|"CooldownRequired":https://github.com/TUSB/TheUnusualSkyBlock/wiki/CooldownRequired|
-|行2|
+|/6. 全般|[[CooldownRequired]]|
+|[[TickingRequired]]|
+|[[Vehicle]]|
+|[[Cargo]]|
+|[[AbovePlayer]]|
+|[[AboveEnemy]]|
