@@ -16,11 +16,8 @@
 ## 説明
 エンティティとして発生した瞬間に、近くの敵対生物の５ｍ上にテレポートするタグ。
 
-## 用例
-
-> Tags:[CooldownRequired],PortalCooldown:100
-
 ## 使い方
+> Tags:[AboveEnemy]
 1. hoge
 1. fuga
 1. piyo
