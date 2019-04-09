@@ -14,9 +14,9 @@
 * ～～～
 
 ## 説明
-PortalCooldownが0でないかどうかを見るタグ。
-厳密な時間経過で消滅させる。
-重めなので、曖昧で良いなら [リンク] を使う
+Muleタグ(内部タグ)を持つエンティティに運ばれているかを見るタグ。
+下のエンティティが無くなると消滅する。
+CooldownRequired(PortalCooldown)/TickingRequiredとは併用できない。	
 
 ## 用例
 
