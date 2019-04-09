@@ -1,4 +1,12 @@
 <details>
+  <summary>機能</summary>
+
+* [[タグ一覧]]
+
+
+
+</details>
+<details>
   <summary>重要</summary>
 
 * [[⚠コマンド・システムでの注意事項]]
