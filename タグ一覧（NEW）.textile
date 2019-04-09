@@ -35,6 +35,7 @@
 * 飛翔物
 ** AimingPlayer]]
 * 矢・発行矢・銛
+** N/A
 *** [[Cobweb]]
 *** [[Fire]]
 *** [[FlowingWater]]
