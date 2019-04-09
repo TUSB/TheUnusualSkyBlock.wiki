@@ -1,4 +1,3 @@
-# CooldownRequired
 
 属性
 **全般**
