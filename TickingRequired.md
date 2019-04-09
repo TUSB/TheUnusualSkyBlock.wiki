@@ -17,11 +17,10 @@
 PortalCooldownが更新されているかを見るタグ。
 曖昧な時間経過、またはチャンク凍結で消滅させる。	
 
-## 用例
-
-> Tags:[CooldownRequired],PortalCooldown:100
 
 ## 使い方
+> Tags:[TickingRequired],PortalCooldown:100
+
 1. hoge
 1. fuga
 1. piyo
