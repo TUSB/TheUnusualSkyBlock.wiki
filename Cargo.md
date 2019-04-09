@@ -17,11 +17,8 @@
 Passengersが存在するかを見るタグ。
 上に乗っているエンティティが無くなると消滅する。
 
-## 用例
-
-> Tags:[CooldownRequired],PortalCooldown:100
-
 ## 使い方
+> Passengers:[{id:creeper,Tags:[Cargo]}]
 1. hoge
 1. fuga
 1. piyo
