@@ -1,3 +1,7 @@
+***
+behaviour_manager
+
+***
 #### DefineTarget --- ターゲット指定nbt
 * TargetType (enum) --- 普段のターゲットを決める
 * * Natural--- ターゲットを取らない
@@ -11,6 +15,7 @@
 * DesiredDistance (double) --- ターゲットとの望む距離
 * RunAway (bool) --- ターゲットから逃げるタイプにする
 
+***
 #### DefineMove --- 動き補正指定nbt
 * TargetPos --- 向きの基準点を明示的に指定する場合
 * * X (double) --- X座標の基準点を設定する
@@ -59,10 +64,6 @@
 ###### Angleの指定がなければ初期化
 * * Spin (double) --- スピン速度
 * * Radius (double) --- Originからの距離
-* Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
-
-***
-#### DefineDance --- ステップを踏ませる
 * Steps -- ランダムで選ぶ
 * * Rotate --- 指定した右回転角度でステップを踏ませる
 * * * Absolete (double) --- 絶対回転角度
@@ -76,21 +77,21 @@
 * * Rhythm (double) --- 指定した間隔でステップを踏ませる
 * * * Min (double) --- リズム最小値
 * * * Max (double) --- リズム最大値
-* Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
+* Interpolator (interpolator) --- 補正タイミング設定
+* * StartTime (double) --- 適用開始時間
+* * * Min (double) --- 適用開始時間最小値
+* * * Max (double) --- 適用開始時間最大値
+* EndTime (double) --- 適用終了時間
+* * * Min (double) --- 適用終了時間最小値
+* * * Max (double) --- 適用終了時間最大値
+* * Duration (double) --- 繰り返し間隔時間
+* * RepeatCount (int : 1) --- 繰り返し回数
+* * Continue (bool) --- カウントが0になった時に次のDefineMoveに置き換えるかどうか
+
+***
+attribute_manager
 
 ***
 #### DefineResistance --- 
 * Freeze (double) --- フリーズ耐性値
 * Sleep (double) --- スリープ耐性値
-
-***
-#### Interpolator --- interpolatorの箇所に設定して、タイミングをカスタマイズする
-* StartTime (double) --- 適用開始時間
-    * Min (double) --- 適用開始時間最小値
-    * Max (double) --- 適用開始時間最大値
-* EndTime (double) --- 適用終了時間
-    * Min (double) --- 適用終了時間最小値
-    * Max (double) --- 適用終了時間最大値
-* Duration (double) --- 繰り返し間隔時間
-* RepeatCount (int : 1) --- 繰り返し回数
-* ContinueWith (ModifyMotion or ModifyDirection) --- カウントが0になった時に置き換わるModifier (Staticタグが付いていないと無効)
