@@ -1,6 +1,3 @@
-***
-target_manager
-
 #### DefineTarget --- ターゲット指定nbt
 * TargetType (enum) --- 普段のターゲットを決める
 * * Natural
@@ -11,103 +8,87 @@ target_manager
 * ActiveType (enum) --- いつ行動するか決める
 * * Always
 * * Damaged
+* DesiredDistance (double) --- ターゲットとの望む距離
+* RunAway (bool) --- ターゲットから逃げるタイプにする
 * UseTarget (tag) --- 内部タグ
 * IsActive (tag) --- 内部タグ
 * Managed (tag) --- 内部タグ(Enemy + Alliance + Player)
 * TimeToSeek (score) --- 内部スコア
 
-***
-direction_manager
-
-#### ModifyDirection --- 向き補正指定nbt
-* Initialize (enum) --- 最初の向き
-* * Natural
-* * NearPlayer
-* * NearAlliance
-* * NearEnemy
-* Base (enum) --- 向きの基準点
-* * Natural
-* * NearPlayer
-* * Target
-* * Zero --- Rotation:[0f, 0f]
-* Offset -- 基準点の補正
-* * Forward (double) --- 向いている方向の前方向に基準点を補正する
-* * X (double) --- X座標方向に基準点を補正する
-* * Y (double) --- Y座標方向に基準点を補正する
-* * Z (double) --- Z座標方向に基準点を補正する
-* * Rotate (double) --- 横補正角度基準
-* * * Min (double) --- 横補正角度基準最小値
-* * * Max (double) --- 横補正角度基準最大値
-* * Tilt (double) -- 縦補正角度基準
-* * * Min (double) --- 縦補正角度基準最小値
-* * * Max (double) --- 縦補正角度基準最大値
-* Rotate --- 横方向補正角度(時計回り)
-* * Speed (double) --- 横回転速度
-* * Acceleration (double) --- 横回転加速度
-* * MinSpeed (double) --- 横回転速度最小値
-* * MaxSpeed (double) --- 横回転速度最大値
-* Tilt --- 縦方向補正角度(下方向)
-* * Speed (double) --- 縦回転速度
-* * Acceleration (double) --- 縦回転加速度
-* * MinSpeed (double) --- 縦回転速度最小値
-* * MaxSpeed (double) --- 縦回転速度最大値
+#### DefineMove --- 動き補正指定nbt
+* TargetPos --- 向きの基準点を明示的に指定する場合
+* * X (double) --- X座標の基準点を設定する
+* * Y (double) --- Y座標の基準点を設定する
+* * Z (double) --- Z座標の基準点を設定する
+* * OffsetX (double) --- X座標の基準点を相対的に設定する
+* * OffsetY (double) --- Y座標の基準点を相対的に設定する
+* * OffsetZ (double) --- Z座標の基準点を相対的に設定する
+* UpdateTargetPos (bool) --- 毎tick、TargetTypeに従ってTargetPosを上書きするかどうか
+###### 最初は、Positionが指定されていない座標のみ、TargetTypeに従ってPositionを上書きする
+* RotateAngle (double) --- 横方向補正角度(時計回り)
+* * Min (double) --- 横回転相対角度初期値最小値
+* * Max (double) --- 横回転相対角度初期値最大値
+* TiltAngle (double) --- 縦方向補正角度(下方向)
+* * Min (double) --- 縦回転相対角度初期値最小値
+* * Max (double) --- 縦回転相対角度初期値最大値
+* RotateSpeed (double) --- 横方向補正速度(時計回り)
+* TiltSpeed (double) --- 縦方向補正速度(下方向)
+* Origin
+* * IgnoreMotion (bool) --- 現在のモーションを無視
+* * IgnoreRotate (bool) --- 現在の水平回転角を無視
+* * IgnoreTilt (bool) --- 現在の垂直回転角を無視
+* * Forward
+* * * Speed
+* * * Acceleration
+* * * MinSpeed
+* * * MaxSpeed
+* * Left
+* * * Speed
+* * * Acceleration
+* * * MinSpeed
+* * * MaxSpeed
+* * Up
+* * * Speed
+* * * Acceleration
+* * * MinSpeed
+* * * MaxSpeed
+* Axis
+* * Rotate
+* * * Fixed (bool)
+* * * Angle (double)
+###### Angleの指定がなければ初期化
+* * Tilt
+* * * Fixed (bool)
+* * * Angle (double)
+###### Angleの指定がなければ初期化
+* * Spin (double)
+* * Radius (double)
 * Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
 
 ***
-motion_manager
-
-***
-#### ModifyMotion ---- モーションを補正する
-* EnableDistance (double) --- 指定した距離「以上」でのみ「補正」する
-* Speed (double) --- 向いている方向の「前方向」にこの速度で補正をかける
-    * Min (double) --- 補正速度最小値
-    * Max (double) --- 補正速度最大値
-* HorizontalSpeed (double) --- 向いている方向の「左方向」にこの速度で補正をかける
-    * Min (double) --- 補正速度最小値
-    * Max (double) --- 補正速度最大値
-* VerticalSpeed (double) --- 向いている方向の「下方向」にこの速度で補正をかける
-    * Min (double) --- 補正速度最小値
-    * Max (double) --- 補正速度最大値
-* Acceleration (double) --- 向いている方向の「前方向」に加速していく(前向きの重力)
-* SideWind (double) --- 向いている方向の「左方向」に加速していく(前向きの重力)
-* Gravity (double) --- 向いている方向の「下方向」に加速していく(下向きの重力)
-* IgnoreCurrent (bool) --- 現在のモーションを無視する
+#### DefineDance --- ステップを踏ませる
+* Steps -- ランダムで選ぶ
+* * Rotate --- 指定した右回転角度でステップを踏ませる
+* * * Absolete (double) --- 絶対回転角度
+* * * Relative (double) --- 相対回転角度
+* * Tilt --- 指定した前回転角度でステップを踏ませる
+* * * Absolete (double) --- 絶対回転角度
+* * * Relative (double) --- 相対回転角度
+* * Speed (double) --- 指定した速度でステップを踏ませる
+* * * Min (double) --- 速度最小値
+* * * Max (double) --- 速度最大値
+* * Rhythm (double) --- 指定した間隔でステップを踏ませる
+* * * Min (double) --- リズム最小値
+* * * Max (double) --- リズム最大値
+* ActiveDistance --- 指定した距離間でのみステップする
+* * Min (double) -- 距離最小値
+* * Min (double) -- 距離最大値
 * Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
 
 ***
-#### DanceMotion --- ステップを踏ませる（一瞬モーションに加算する）
-* DisableDistance (double) --- 指定した距離「未満」でのみ「ステップ」を踏ませる
-* StepForward --- 前方向に一時加速
-    * Speed (double) --- 指定した速度でステップを踏ませる
-        * Min (double) --- 速度最小値
-        * Max (double) --- 速度最大値
-    * Rhythm (double) --- 指定した間隔でステップを踏ませる
-        * Min (double) --- リズム最小値
-        * Max (double) --- リズム最大値
-* StepBackward --- 後ろ方向に一時加速
-    * (同じ)
-* StepRight --- 右方向に一時加速
-    * (同じ)
-* StepLeft --- 左方向に一時加速
-    * (同じ)
-* StepHorizontal --- 左右方向プレイヤーに近づく側に一時加速 (プレイヤーに向いていればStepRightに同じ)
-    * (同じ)
-* StepUp --- 上方向に一時加速
-    * (同じ)
-* StepDown --- 下方向に一時加速
-    * (同じ)
-* StepVertical --- 上下方向プレイヤーに近づく側に一時加速
-    * (同じ)
-
-***
-#### ReverseMotion --- モーションを反転する
-* DisableDistance (double) --- 指定した距離「未満」でのみ「反転」する
-* ReverseOnHurt (bool) --- 被ダメージ時に反転する
-
-***
-#### FreezeMotion --- モーションを停止させる
-* Time (double) --- 停止時間
-* Speed (double) --- 停止時間経過速度
+#### DefineResistance --- 
+* Freeze (double) --- フリーズ耐性値
+* Sleep (double) --- スリープ耐性値
 
 ***
 #### Interpolator --- interpolatorの箇所に設定して、タイミングをカスタマイズする
@@ -119,24 +100,4 @@ motion_manager
     * Max (double) --- 適用終了時間最大値
 * Duration (double) --- 繰り返し間隔時間
 * RepeatCount (int : 1) --- 繰り返し回数
-* ContinueWith (ModifyMotion or ModifyDirection) --- カウントが0になった時に置き換わるModifier (Staticタグが付いていないと無効)
-
-***
-#### AimAndApplyOnInit --- 最初に向き補正・速度補正をかけるInterpolator
-* Duration (double) --- 継続までの遅延時間
-* ContinueWith (ModifyMotion or ModifyDirection) --- カウントが0になった時に置き換わるModifier (Staticタグが付いていないと無効)
-
-***
-#### AimOnInitAndLateApply --- 最初に向き補正をかけ、後で速度補正をかけるInterpolator
-* Duration (double) --- 遅延時間
-* ContinueWith (ModifyMotion or ModifyDirection) --- カウントが0になった時に置き換わるModifier (Staticタグが付いていないと無効)
-
-***
-#### ApplyOnInitAndLateAim --- 最初に速度補正をかけ、後で向き補正をかけるInterpolator
-* Duration (double) --- 遅延時間
-* ContinueWith (ModifyMotion or ModifyDirection) --- カウントが0になった時に置き換わるModifier (Staticタグが付いていないと無効)
-
-***
-#### LateAimAndApply --- 後で向き補正と速度補正をかけるInterpolator
-* Duration (double) --- 遅延時間
 * ContinueWith (ModifyMotion or ModifyDirection) --- カウントが0になった時に置き換わるModifier (Staticタグが付いていないと無効)
