@@ -1,3 +1,59 @@
+***
+target_manager
+
+#### DefineTarget --- ターゲット指定nbt
+* TargetType (enum) --- 普段のターゲットを決める
+* * Natural
+* * NearPlayer
+* * TargetPlayer
+* * TargetAlliance
+* * TargetEnemy
+* ActiveType (enum) --- いつ行動するか決める
+* * Always
+* * Damaged
+* UseTarget (tag) --- 内部タグ
+* IsActive (tag) --- 内部タグ
+* Managed (tag) --- 内部タグ(Enemy + Alliance + Player)
+* TimeToSeek (score) --- 内部スコア
+
+***
+direction_manager
+
+#### ModifyDirection --- 向き補正指定nbt
+* Initialize (enum) --- 最初の向き
+* * Natural
+* * NearPlayer
+* * NearAlliance
+* * NearEnemy
+* Base (enum) --- 向きの基準点
+* * Natural
+* * NearPlayer
+* * Target
+* * Zero --- Rotation:[0f, 0f]
+* Offset -- 基準点の補正
+* * Forward (double) --- 向いている方向の前方向に基準点を補正する
+* * X (double) --- X座標方向に基準点を補正する
+* * Y (double) --- Y座標方向に基準点を補正する
+* * Z (double) --- Z座標方向に基準点を補正する
+* * Rotate (double) --- 横補正角度基準
+* * * Min (double) --- 横補正角度基準最小値
+* * * Max (double) --- 横補正角度基準最大値
+* * Tilt (double) -- 縦補正角度基準
+* * * Min (double) --- 縦補正角度基準最小値
+* * * Max (double) --- 縦補正角度基準最大値
+* Rotate --- 横方向補正角度(時計回り)
+* * Speed (double) --- 横回転速度
+* * Acceleration (double) --- 横回転加速度
+* * MinSpeed (double) --- 横回転速度最小値
+* * MaxSpeed (double) --- 横回転速度最大値
+* Tilt --- 縦方向補正角度(下方向)
+* * Speed (double) --- 縦回転速度
+* * Acceleration (double) --- 縦回転加速度
+* * MinSpeed (double) --- 縦回転速度最小値
+* * MaxSpeed (double) --- 縦回転速度最大値
+* Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
+
+***
 motion_manager
 
 ***
@@ -52,33 +108,6 @@ motion_manager
 #### FreezeMotion --- モーションを停止させる
 * Time (double) --- 停止時間
 * Speed (double) --- 停止時間経過速度
-
-***
-#### ModifyDirection --- 向きを補正する
-* RotateSpeed (double) --- 横方向回転速度(時計周り)
-    * Min (double) --- 横方向回転速度最低値
-    * Max (double) --- 横方向回転速度最大値
-* TiltSpeed (double) --- 縦方向回転速度(下方向)
-    * Min (double) --- 縦方向回転速度最低値
-    * Min (double) --- 縦方向回転速度最大値
-* RotateAngle (double) --- 横方向補正角度(時計回り)
-    * Min (double) --- 横方向補正角度最低値
-    * Min (double) --- 横方向補正角度最大値
-* TiltAngle (double) --- 縦方向補正角度(下方向)
-    * Min (double) --- 縦方向補正角度最低値
-    * Min (double) --- 縦方向補正角度最大値
-* Target (enum) --- 指定したタイプの最も近いターゲットの向きに補正する
-    * Player --- プレイヤーをターゲットとする
-    * Friendly --- プレイヤー、ペット、味方NPCをターゲットとする
-    * Enemy --- 敵をターゲットとする
-    * Current --- 現在座標をターゲットとする(TargetX/Y/Zを上書きする)
-* TargetX (double) --- 指定した絶対X座標の向きに補正する
-* TargetY (double) --- 指定した絶対Y座標の向きに補正する
-* TargetZ (double) --- 指定した絶対Z座標の向きに補正する
-* TargetOffsetX (double) --- 指定した相対X座標の向きに補正する
-* TargetOffsetY (double) --- 指定した相対Y座標の向きに補正する
-* TargetOffsetZ (double) --- 指定した相対Z座標の向きに補正する
-* Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
 
 ***
 #### Interpolator --- interpolatorの箇所に設定して、タイミングをカスタマイズする
