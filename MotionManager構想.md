@@ -21,10 +21,10 @@
 * * OffsetZ (double) --- Z座標の基準点を相対的に設定する
 * UpdateTargetPos (bool) --- 毎tick、TargetTypeに従ってTargetPosを上書きするかどうか
 ###### 最初は、Positionが指定されていない座標のみ、TargetTypeに従ってPositionを上書きする
-* RotateAngle (double) --- 横方向補正角度(時計回り)
+* RotateAngle (double) --- 横方向相対角度初期値(時計回り)
 * * Min (double) --- 横回転相対角度初期値最小値
 * * Max (double) --- 横回転相対角度初期値最大値
-* TiltAngle (double) --- 縦方向補正角度(下方向)
+* TiltAngle (double) --- 縦方向相対角度初期値(下方向)
 * * Min (double) --- 縦回転相対角度初期値最小値
 * * Max (double) --- 縦回転相対角度初期値最大値
 * RotateSpeed (double) --- 横方向補正速度(時計回り)
