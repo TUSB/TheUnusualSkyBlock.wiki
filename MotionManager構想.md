@@ -1,19 +1,15 @@
 #### DefineTarget --- ターゲット指定nbt
 * TargetType (enum) --- 普段のターゲットを決める
-* * Natural
-* * NearPlayer
-* * TargetPlayer
-* * TargetAlliance
-* * TargetEnemy
-* ActiveType (enum) --- いつ行動するか決める
-* * Always
-* * Damaged
+* * Natural--- ターゲットを取らない
+* * NearPlayer --- 近くのプレイヤー
+* * TargetPlayer --- ターゲットしたプレイヤー
+* * TargetAlliance --- ターゲットしたプレイヤー側モブ
+* * TargetEnemy --- ターゲットしたモンスター側モブ
+* ActiveType (enum) --- いつターゲットを取るか決める
+* * Always --- 常に
+* * Damaged --- ダメージを受けた時
 * DesiredDistance (double) --- ターゲットとの望む距離
 * RunAway (bool) --- ターゲットから逃げるタイプにする
-* UseTarget (tag) --- 内部タグ
-* IsActive (tag) --- 内部タグ
-* Managed (tag) --- 内部タグ(Enemy + Alliance + Player)
-* TimeToSeek (score) --- 内部スコア
 
 #### DefineMove --- 動き補正指定nbt
 * TargetPos --- 向きの基準点を明示的に指定する場合
@@ -33,36 +29,36 @@
 * * Max (double) --- 縦回転相対角度初期値最大値
 * RotateSpeed (double) --- 横方向補正速度(時計回り)
 * TiltSpeed (double) --- 縦方向補正速度(下方向)
-* Origin
+* Origin --- 現在の基準座標
 * * IgnoreMotion (bool) --- 現在のモーションを無視
 * * IgnoreRotate (bool) --- 現在の水平回転角を無視
 * * IgnoreTilt (bool) --- 現在の垂直回転角を無視
 * * Forward
-* * * Speed
-* * * Acceleration
+* * * Speed --- 前への速さ
+* * * Acceleration --- 前への加速度
 * * * MinSpeed
 * * * MaxSpeed
 * * Left
-* * * Speed
-* * * Acceleration
+* * * Speed --- 左への速さ
+* * * Acceleration --- 左への加速度
 * * * MinSpeed
 * * * MaxSpeed
 * * Up
-* * * Speed
-* * * Acceleration
+* * * Speed --- 上への速さ
+* * * Acceleration --- 上への加速度
 * * * MinSpeed
 * * * MaxSpeed
-* Axis
-* * Rotate
-* * * Fixed (bool)
-* * * Angle (double)
+* Axis --- 回転を決める
+* * Rotate --- 右回り回転
+* * * Fixed (bool) --- 回転角を固定する
+* * * Angle (double) --- 回転角
 ###### Angleの指定がなければ初期化
-* * Tilt
-* * * Fixed (bool)
-* * * Angle (double)
+* * Tilt --- 俯角回転
+* * * Fixed (bool) --- 回転角を固定する
+* * * Angle (double) --- 回転角
 ###### Angleの指定がなければ初期化
-* * Spin (double)
-* * Radius (double)
+* * Spin (double) --- スピン速度
+* * Radius (double) --- Originからの距離
 * Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
 
 ***
@@ -80,9 +76,6 @@
 * * Rhythm (double) --- 指定した間隔でステップを踏ませる
 * * * Min (double) --- リズム最小値
 * * * Max (double) --- リズム最大値
-* ActiveDistance --- 指定した距離間でのみステップする
-* * Min (double) -- 距離最小値
-* * Min (double) -- 距離最大値
 * Interpolator (interpolator) --- 補正タイミング設定(後述のInterpolatorを指定する)
 
 ***
