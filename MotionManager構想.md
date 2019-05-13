@@ -14,8 +14,8 @@
                 Target:Natural,
                 Target:Ally,
                 Target:Enemy,
-                ActiveTrigger:Always,
-                ActiveTrigger:Damaged,
+                Active:Always,
+                Active:OnDamaged,
                 Detect:Nearest,
                 Detect:ByXRay,
                 Detect:BySight,
@@ -94,20 +94,20 @@
 
 #### TargetSettings
 * Target
-* * Natural --- ターゲットを取らない
-* * Ally --- プレイヤー側をターゲットする
-* * Enemy --- モンスター側をターゲットする
-* ActiveTrigger
-* * Always --- 常にターゲットを探す
-* * Damaged --- ダメージを受けた時にターゲットを探す(未実装)
+  * Natural --- ターゲットを取らない
+  * Ally --- プレイヤー側をターゲットする
+  * Enemy --- モンスター側をターゲットする
+* Active
+  * Always --- 常にターゲットを探す
+  * OnDamaged --- ダメージを受けた時にターゲットを探す(未実装)
 * Detect
-* * Nearest --- 最も近い対象をターゲットする
-* * ByXRay --- 向いている方向で最も近い対象を壁を無視してターゲットする
-* * BySight --- 向いている方向で最も近い見える対象をターゲットする
+  * Nearest --- 最も近い対象をターゲットする
+  * ByXRay --- 向いている方向で最も近い対象を壁を無視してターゲットする
+  * BySight --- 向いている方向で最も近い見える対象をターゲットする
 * Destination
-* * Update --- 常にターゲットの現在地点を目指す
-* * Memorize --- ターゲット時の位置を目指す
-* * Direction --- ターゲット時の向きを目指す
+  * Update --- 常にターゲットの現在地点を目指す
+  * Memorize --- ターゲット時の位置を目指す
+  * Direction --- ターゲット時の向きを目指す
 * FollowRange --- 追跡距離(m) : 0.00d
 * DesiredHeight --- ターゲットより上に位置取ろうとする距離(m) : 0.00d
 * DesiredDistance --- ターゲットから取ろうとする距離(m) : 0.00d
@@ -116,39 +116,39 @@
 
 #### MoveSettingsList
 * StartDirection
-* * RotateOffset
-* * * Mean --- 動き開始時の水平相対角度中央値(deg) : 0.00d
-* * * Range --- 動き開始時の水平相対角度ばらつき範囲(deg) : 0.00d
-* * TiltOffset
-* * * Mean --- 動き開始時の垂直相対角度中央値(deg) : 0.00d
-* * * Range --- 動き開始時の垂直相対角度ばらつき範囲(deg) : 0.00d
+  * RotateOffset
+    * Mean --- 動き開始時の水平相対角度中央値(deg) : 0.00d
+    * Range --- 動き開始時の水平相対角度ばらつき範囲(deg) : 0.00d
+  * TiltOffset
+    * Mean --- 動き開始時の垂直相対角度中央値(deg) : 0.00d
+    * Range --- 動き開始時の垂直相対角度ばらつき範囲(deg) : 0.00d
 * SpinSpeed --- 目的地へ向きを変える速さ(deg/tick) : 0.00d
 * Forward
-* * Acceleration --- 前へ加速する速さ(m/tick) : 0.0000d
-* * Speed --- 前へ進む速さ(m/tick) : 0.0000d
-* * MinSpeed --- 前へ進む速さ最小値(m/tick) : 0.0000d
-* * MaxSpeed --- 前へ進む速さ最大値(m/tick) : 0.0000d
+  * Acceleration --- 前へ加速する速さ(m/tick) : 0.0000d
+  * Speed --- 前へ進む速さ(m/tick) : 0.0000d
+  * MinSpeed --- 前へ進む速さ最小値(m/tick) : 0.0000d
+  * MaxSpeed --- 前へ進む速さ最大値(m/tick) : 0.0000d
 * Upward
-* * Acceleration --- 上へ加速する速さ(m/tick) : 0.0000d
-* * Speed --- 上へ進む速さ(m/tick) : 0.0000d
-* * MinSpeed --- 上へ進む速さ最小値(m/tick) : 0.0000d
-* * MaxSpeed --- 上へ進む速さ最大値(m/tick) : 0.0000d
+  * Acceleration --- 上へ加速する速さ(m/tick) : 0.0000d
+  * Speed --- 上へ進む速さ(m/tick) : 0.0000d
+  * MinSpeed --- 上へ進む速さ最小値(m/tick) : 0.0000d
+  * MaxSpeed --- 上へ進む速さ最大値(m/tick) : 0.0000d
 * Leftward
-* * Acceleration --- 左へ加速する速さ(m/tick) : 0.0000d
-* * Speed --- 左へ進む速さ(m/tick) : 0.0000d
-* * MinSpeed --- 左へ進む速さ最小値(m/tick) : 0.0000d
-* * MaxSpeed --- 左へ進む速さ最大値(m/tick) : 0.0000d
+  * Acceleration --- 左へ加速する速さ(m/tick) : 0.0000d
+  * Speed --- 左へ進む速さ(m/tick) : 0.0000d
+  * MinSpeed --- 左へ進む速さ最小値(m/tick) : 0.0000d
+  * MaxSpeed --- 左へ進む速さ最大値(m/tick) : 0.0000d
 * Repeater
-* * Delay
-* * * Mean --- AI適用開始までの時間の中央値(sec) : 0.00d
-* * * Range --- AI適用開始までの時間のばらつき範囲(sec) : 0.00d
-* * Duration
-* * * Mean --- AI適用終了までの時間の中央値(sec) : 0.00d
-* * * Range --- AI適用終了までの時間のばらつき範囲(sec) : 0.00d
-* * Count --- 繰り返し回数(回) : 0
-* * Carry
-* * * Off --- 現在の動きの設定は持ち越さない(繰り返し回数が終わればリストからなくなる)
-* * * On --- 現在の動きの設定を持ち越す(繰り返し回数が終わるとリストの最後に移す)
+  * Delay
+    * Mean --- AI適用開始までの時間の中央値(sec) : 0.00d
+    * Range --- AI適用開始までの時間のばらつき範囲(sec) : 0.00d
+  * Duration
+    * Mean --- AI適用終了までの時間の中央値(sec) : 0.00d
+    * Range --- AI適用終了までの時間のばらつき範囲(sec) : 0.00d
+  * Count --- 繰り返し回数(回) : 0
+  * Carry
+    * Off --- 現在の動きの設定は持ち越さない(繰り返し回数が終わればリストからなくなる)
+    * On --- 現在の動きの設定を持ち越す(繰り返し回数が終わるとリストの最後に移す)
 
 ***
 ## 以下古い情報
