@@ -6,9 +6,10 @@
         Enemy,
         Ally,
         Boss,
-        Colony,
         Pet,
-        Bullet],
+        Bullet,
+        Light
+        ],
         Passengers:[{id:snowball,Tags:[Parameter],Item:{tag:{
             TargetSettings:{
                 Target:Natural,
@@ -38,28 +39,22 @@
                             Range:12.34d,
                         }
                     },
-                    TargetOffset:{
-                        Forward:12.34d,
-                        Upward:12.34d
+                    OnClose:{
+                        ForwardBy:1,
+                        UpwardBy:1,
                     },
                     SpinSpeed:12.34d,
                     Forward:{
                         Acceleration:0.1234d,
                         Speed:0.1234d,
-                        MinSpeed:-0.1234d,
-                        MaxSpeed:0.1234d,
                     },
                     Upward:{
                         Acceleration:0.1234d,
                         Speed:0.1234d,
-                        MinSpeed:-0.1234d,
-                        MaxSpeed:0.1234d,
                     },
                     Leftward:{
                         Acceleration:0.1234d,
                         Speed:0.1234d,
-                        MinSpeed:-0.1234d,
-                        MaxSpeed:0.1234d,
                     },
                     Repeater:{
                         Delay:{
@@ -85,9 +80,9 @@
 * Enemy --- 敵側
 * Ally --- 味方側
 * Boss --- 優先的に狙われるモブに付ける(未実装)
-* Colony --- ターゲットされない雑魚モブにつける
 * Pet --- マスターを持つColony(未実装)
 * Bullet --- 弾に付ける
+* Light --- 処理を簡略化するエンティティに付ける(未実装)
 
 ***
 ### Parameter
@@ -122,22 +117,19 @@
   * TiltOffset
     * Mean --- 動き開始時の垂直相対角度中央値(deg) : 0.00d
     * Range --- 動き開始時の垂直相対角度ばらつき範囲(deg) : 0.00d
+* OnClose
+  * ForwardBy --- 近づきすぎた時の前速度への乗算 : 0
+  * UpwardBy --- 近づきすぎた時の上速度への乗算 : 0
 * SpinSpeed --- 目的地へ向きを変える速さ(deg/tick) : 0.00d
 * Forward
   * Acceleration --- 前へ加速する速さ(m/tick) : 0.0000d
   * Speed --- 前へ進む速さ(m/tick) : 0.0000d
-  * MinSpeed --- 前へ進む速さ最小値(m/tick) : 0.0000d
-  * MaxSpeed --- 前へ進む速さ最大値(m/tick) : 0.0000d
 * Upward
   * Acceleration --- 上へ加速する速さ(m/tick) : 0.0000d
   * Speed --- 上へ進む速さ(m/tick) : 0.0000d
-  * MinSpeed --- 上へ進む速さ最小値(m/tick) : 0.0000d
-  * MaxSpeed --- 上へ進む速さ最大値(m/tick) : 0.0000d
 * Leftward
   * Acceleration --- 左へ加速する速さ(m/tick) : 0.0000d
   * Speed --- 左へ進む速さ(m/tick) : 0.0000d
-  * MinSpeed --- 左へ進む速さ最小値(m/tick) : 0.0000d
-  * MaxSpeed --- 左へ進む速さ最大値(m/tick) : 0.0000d
 * Repeater
   * Delay
     * Mean --- AI適用開始までの時間の中央値(sec) : 0.00d
