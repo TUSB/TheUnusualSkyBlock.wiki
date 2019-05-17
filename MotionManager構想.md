@@ -8,7 +8,6 @@
         Boss,
         Pet,
         Bullet,
-        Light
         ],
         Passengers:[{id:snowball,Tags:[Parameter],Item:{tag:{
             TargetSettings:{
@@ -29,6 +28,7 @@
             },
             MoveSettingsList:[
                 {
+                    LightMove: On,
                     StartDirection:{
                         RotateOffset:{
                             Mean:12.34d,
@@ -44,6 +44,10 @@
                         UpwardBy:1,
                     },
                     SpinSpeed:12.34d,
+                    Ignore:[
+                        Rotate,
+                        Tilt,
+                    ],
                     Forward:{
                         Acceleration:0.1234d,
                         Speed:0.1234d,
@@ -82,7 +86,6 @@
 * Boss --- 優先的に狙われるモブに付ける(未実装)
 * Pet --- マスターを持つColony(未実装)
 * Bullet --- 弾に付ける
-* Light --- 処理を簡略化するエンティティに付ける(未実装)
 
 ***
 ### Parameter
@@ -110,6 +113,8 @@
 ***
 
 #### MoveSettingsList
+* LightMove
+  * On --- 一部パラメータを無視して負荷を抑える
 * StartDirection
   * RotateOffset
     * Mean --- 動き開始時の水平相対角度中央値(deg) : 0.00d
@@ -121,6 +126,9 @@
   * ForwardBy --- 近づきすぎた時の前速度への乗算 : 0
   * UpwardBy --- 近づきすぎた時の上速度への乗算 : 0
 * SpinSpeed --- 目的地へ向きを変える速さ(deg/tick) : 0.00d
+* Ignore
+  * Rotate --- 対象へ向かう際に水平方向の回転を無視する(Z+方向が基準になる)
+  * Tilt --- 対象へ向かう際に鉛直方向の回転を無視する
 * Forward
   * Acceleration --- 前へ加速する速さ(m/tick) : 0.0000d
   * Speed --- 前へ進む速さ(m/tick) : 0.0000d
