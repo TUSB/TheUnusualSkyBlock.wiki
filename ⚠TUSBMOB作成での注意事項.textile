@@ -97,7 +97,10 @@ h2. 13vにおけるMOBの平均的なHP指定 (Entity)
 
 平均HP:100000以上
 
-
+<notextile></notextile>
+<notextile></notextile>
+<notextile></notextile>
+<notextile></notextile>
 
 h2. MOB単体とプレイヤー対峙した際の「推奨Lv」の決定方法
 
