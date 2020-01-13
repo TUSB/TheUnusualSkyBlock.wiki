@@ -1,7 +1,7 @@
 <details>
   <summary>機能</summary>
 
-* [[https://github.com/TUSB/TheUnusualSkyBlock/wiki/%E3%82%BF%E3%82%B0%E4%B8%80%E8%A6%A7%EF%BC%88NEW%EF%BC%89]]
+* [[タグ一覧（NEW）]]
 
 
 
