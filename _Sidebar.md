@@ -4,7 +4,6 @@
 * [[タグ一覧（NEW）]]
 
 
-
 </details>
 <details>
   <summary>重要</summary>
@@ -24,3 +23,8 @@
 * [[2018 7 21 ミーティング内容まとめ]]
 
 </details>
+
+<details>
+  <summary>仕様</summary>
+
+* [[mobの仕様]]
