@@ -1,4 +1,39 @@
-※以下の記事は古い記事です！
+h1. TheUnusualSkyBlock Creator Wiki
+
+h2. 規則 記述 注意事項等
+<pre><code>TUSBv13の開発について
+TUSBv13は 仕様→プレイヤー&アイテム(ここから先は不明 →mob→ディメンション) と言う順番で開発する事になっています
+</code></pre>
+* [[⚠コマンド・システムでの注意事項]]
+* [[⚠TUSBMOB作成での注意事項]]
+* [[⚠アイテム制作での注意事項]]
+* [[⚠建築上での注意事項]]
+* [[進捗案を整える際のメモ]]
+* [[TUSBスプレッドシートの見方]]
+
+h2. 仕様 データ情報
+
+親ジャンル 一覧: "プレイヤー 関連":https://github.com/TUSB/TheUnusualSkyBlock/wiki/Top#プレイヤー-関連 "アイテム 関連":https://github.com/TUSB/TheUnusualSkyBlock/wiki/Top#アイテム-関連 "ディメンション mobスポーン 関連":https://github.com/TUSB/TheUnusualSkyBlock/wiki/Top#ディメンション-mobスポーン-関連 "mobステータス mob行動 関連":https://github.com/TUSB/TheUnusualSkyBlock/wiki/Top#mobステータス-mob行動-関連
+
+h3. プレイヤー 関連
+* [[ステータス ステータス振り分け]]
+* [[職業]]
+* [[スキル]]
+
+h3. アイテム 関連
+* [[通常アイテム]]
+* [[レガシーアイテム]]
+* [[TUSBメモリー]] ※スキルとの関係性があります
+
+h3. ディメンション mobスポーン 関連
+* [[ディメンション 一覧]]
+* [[改造mobスポーン条件,ステータス改変]]
+
+h3. mobステータス mob行動 関連
+* [[mobステータス Lvによる変動]]
+* [[mob行動 変更条件等]]
+
+h1. ※以下の記事は古い記事です！
 
 h1. TheUnusualSkyBlockCreatorWiki
 
