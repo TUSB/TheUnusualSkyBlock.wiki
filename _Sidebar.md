@@ -27,4 +27,5 @@
 <details>
   <summary>仕様</summary>
 
+* [ディメンション概要](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Dimension-Overview)
 * [[mobの仕様]]
