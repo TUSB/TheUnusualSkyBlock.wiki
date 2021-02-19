@@ -12,5 +12,7 @@
 
 
 TUSBメモリーの略は
+
 **Temporary Use Skill Bio Memory**
+
 **生体メモリー**という意味。
