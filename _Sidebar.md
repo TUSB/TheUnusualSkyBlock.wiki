@@ -17,15 +17,18 @@
 * [[⚠建築上での注意事項]]
 
 </details>
+
+<details>
+  <summary>仕様</summary>
+
+* [ディメンション概要](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Dimension-Overview)
+* [[TUSBメモリー]]
+* [[mobの仕様]]
+
+</details>
 <details>
   <summary>会議備忘録</summary>
 
 * [[2018 7 21 ミーティング内容まとめ]]
 
 </details>
-
-<details>
-  <summary>仕様</summary>
-
-* [ディメンション概要](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Dimension-Overview)
-* [[mobの仕様]]
