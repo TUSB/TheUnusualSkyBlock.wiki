@@ -1,5 +1,5 @@
 # メインエリア
-## [通常世界](https://github.com/TUSB/TheUnusualSkyBlock/wiki/%E9%80%9A%E5%B8%B8%E4%B8%96%E7%95%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E5%85%A8%E4%BD%93%E5%9B%B3)
+## [通常世界](https://github.com/TUSB/TheUnusualSkyBlock/wiki/通常世界についての全体図)
 * 
 
 ***
