@@ -1,11 +1,11 @@
 ### アイテムのAttributeModifiersのUUID指定
 | Slot | UUID |
 |--|--|
-| mainhand | [I;11,x,0,0] |
-| offhand | [I;12,x,0,0] |
-| head | [I;21,x,0,0] |
-| chest | [I;22,x,0,0] |
-| legs | [I;23,x,0,0] |
-| feet | [I;24,x,0,0] |
+| mainhand | [I;11,0,0,x] |
+| offhand | [I;12,0,0,x] |
+| head | [I;21,0,0,x] |
+| chest | [I;22,0,0,x] |
+| legs | [I;23,0,0,x] |
+| feet | [I;24,0,0,x] |
 
 xはそのアイテムのAttributeModifiersのindex（何番目についているか）
