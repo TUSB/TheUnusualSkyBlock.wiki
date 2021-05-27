@@ -6,7 +6,7 @@
 * [[langファイルの使い方と使用に伴うtranslate指定方法]]
 
 </details>
-<!-- <details>
+<details>
   <summary>重要</summary>
 
 * [[⚠コマンド・システムでの注意事項]]
@@ -17,7 +17,7 @@
 
 * [[⚠建築上での注意事項]]
 
-</details> -->
+</details>
 
 <details>
   <summary>仕様</summary>
