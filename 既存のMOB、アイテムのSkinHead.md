@@ -19,6 +19,9 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{display:{Name
 # 絡繰士
 summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{display:{Name:"[\"絡繰士\"]"},SkullOwner:{Name:"絡繰士",Id:"0-0-ca-0-7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzBlZWU1OGI1ODQxNDY2ZGVlMTRiM2Y1NmU5ODQzODNjMjM5MDE4ODRmNTYwYjY0MGZiZWFjMDczMGNkMTZhZiJ9fX0="}]}}}}}
 
+# 怪盗
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{display:{Name:"[\"怪盗\"]"},SkullOwner:{Name:"怪盗",Id:"0-0-ca-0-8",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJhM2IzYjc2OTFhOTc2MTU2NmJlOTY3MDY0MDkxZTFmNzIzOGFiZjJlNjg3NDI3MTQyMmRjN2U5NjdjYjUwMiJ9fX0="}]}}}}}
+
 
 ### MOB
 
