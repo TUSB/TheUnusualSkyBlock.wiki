@@ -40,8 +40,8 @@ h3. ディメンション mobスポーン 関連
 
 h3. mobステータス mob行動 関連
 * [[mobの仕様]]
-* [[mobステータス Lvによる変動]]
-* [[mob行動 変更条件等]]
+* "モブステータス　Lvによる変動":https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのステータス#成長ステータス
+* [[mobのAI]]
 
 h3. クエスト関連
 * [[Quest仕様]]
