@@ -412,76 +412,76 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{I
 
 # エンダーパール 02レッド
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,1,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIxYzFlMWY4NTY4ZDQxMTUwY2I3ZmY0YmJjMjZiYTU4YThiNDNiY2Y2NmI5ZDQzZGU2NmM1YTMwZTY4MzZiNyJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,1],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIxYzFlMWY4NTY4ZDQxMTUwY2I3ZmY0YmJjMjZiYTU4YThiNDNiY2Y2NmI5ZDQzZGU2NmM1YTMwZTY4MzZiNyJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 03オレンジ
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,2,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZkNjNkMjM0NDlmNmU1OTRjNWE0ZGQxMDdjOGJiYThiMzY3YmI4ZDEwODQ4NmZiODNiZGIwNzUzNjhjZjM2YyJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,2],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZkNjNkMjM0NDlmNmU1OTRjNWE0ZGQxMDdjOGJiYThiMzY3YmI4ZDEwODQ4NmZiODNiZGIwNzUzNjhjZjM2YyJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 04イエロー
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,3,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWM4ZWViYjUwZDVjYjZhOGY5MzRmYTY3Zjg5ZGQwYmIwM2QzN2M4ZjM1NGI2ZWNlMDJjOTExZjI3YjFhYzMifX19"}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,3],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWM4ZWViYjUwZDVjYjZhOGY5MzRmYTY3Zjg5ZGQwYmIwM2QzN2M4ZjM1NGI2ZWNlMDJjOTExZjI3YjFhYzMifX19"}]}}}}}
 ```
 
 # エンダーパール 05ライム
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,4,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2EzMDJmZWVkZGU2OWE1OWVhYTNkNzgyYTYzN2RjNWI4MjJiNWExMDhjNzZmM2RiNzNkY2QxZGEzYTc1ZDBlMSJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,4],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2EzMDJmZWVkZGU2OWE1OWVhYTNkNzgyYTYzN2RjNWI4MjJiNWExMDhjNzZmM2RiNzNkY2QxZGEzYTc1ZDBlMSJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 06グリーン
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,5,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E1NWQ5ZGY4M2EzMmM0YmNiNzk3Mjc2YjAxMTdlMGNmNjg1MzcyYzkyNzhkZTg5MmE5ZTJjODRkY2ZmNDU1In19fQ=="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,5],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E1NWQ5ZGY4M2EzMmM0YmNiNzk3Mjc2YjAxMTdlMGNmNjg1MzcyYzkyNzhkZTg5MmE5ZTJjODRkY2ZmNDU1In19fQ=="}]}}}}}
 ```
 
 # エンダーパール 07ターコイズ
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,6,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk1NmQyYTMwZTUyNThkOTk3MmViMzU2ZGYyYzljMzBjYjUwMDc4NTQzODQwNGE1M2FhMTE2NTgwOWU4ZDlkOSJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,6],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk1NmQyYTMwZTUyNThkOTk3MmViMzU2ZGYyYzljMzBjYjUwMDc4NTQzODQwNGE1M2FhMTE2NTgwOWU4ZDlkOSJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 08シアン
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,7,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmU3YzRlNmUwYzdlYmU2Njg2ZDgwNDQ4MTU3ZDdkZjZmNDJhNTgxZjQ5MWMxMzc0ZGVkMTAyYzJlYjY5NGYwMyJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,7],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmU3YzRlNmUwYzdlYmU2Njg2ZDgwNDQ4MTU3ZDdkZjZmNDJhNTgxZjQ5MWMxMzc0ZGVkMTAyYzJlYjY5NGYwMyJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 09ブルー
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,9,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTAwOTA1NWJjZjVmZjBjMDJmYmZhNjEyZjQ2MDI4NDJmMzZmZWNiMjA0NDBiNTM5YmY3NmNiZTcwYmNmYTQ4NSJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,8],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTAwOTA1NWJjZjVmZjBjMDJmYmZhNjEyZjQ2MDI4NDJmMzZmZWNiMjA0NDBiNTM5YmY3NmNiZTcwYmNmYTQ4NSJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 10パープル
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,9,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzJmNGExMzJlNTU2YWM3MDkwZTY4Y2NmMWUzOTE5NTkzYzc0OTU4M2JhMzE3Y2ZjMDYzZDgwNDg5MmVhMTgwYSJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,9],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzJmNGExMzJlNTU2YWM3MDkwZTY4Y2NmMWUzOTE5NTkzYzc0OTU4M2JhMzE3Y2ZjMDYzZDgwNDg5MmVhMTgwYSJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 11バイオレット
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,10,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDEwYTg4YjExODY3MjAzNzIwNzkzNjJlNDM0YzdmZGFkM2Y5YWQ1MDEyYTQ5M2RkYzQ1MGNmZjFhMTA3ZTUyMiJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,10],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDEwYTg4YjExODY3MjAzNzIwNzkzNjJlNDM0YzdmZGFkM2Y5YWQ1MDEyYTQ5M2RkYzQ1MGNmZjFhMTA3ZTUyMiJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 12ピンク
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,11,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjYyZDdjZDFjZDEzOWJjZGM5MzE4MWU3ZjY0N2ExNjYyYWMzMTZlMjNmNTMxZmRhNzQwMDdkOWNmODhjNzZmMCJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,11],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjYyZDdjZDFjZDEzOWJjZGM5MzE4MWU3ZjY0N2ExNjYyYWMzMTZlMjNmNTMxZmRhNzQwMDdkOWNmODhjNzZmMCJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 13ホワイト
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,12,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjI2YmViODQwODkwMzgxZTg0M2IwY2VhYTFkNDhmOGQ5NThhYzZlNTM1YzYwYmRiNTQwM2U0MDgzYjRjODViIn19fQ=="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,12],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjI2YmViODQwODkwMzgxZTg0M2IwY2VhYTFkNDhmOGQ5NThhYzZlNTM1YzYwYmRiNTQwM2U0MDgzYjRjODViIn19fQ=="}]}}}}}
 ```
 
 # エンダーパール 14グレー
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,13,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhhNGNmZTljZTg2MDQxZmNmNDIzMTBkYTJiYmQ0ODFmMWE0ODYxZTQwNTk2ODg4Y2U0ZWIwNjAxYTY5NDQwYSJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,13],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhhNGNmZTljZTg2MDQxZmNmNDIzMTBkYTJiYmQ0ODFmMWE0ODYxZTQwNTk2ODg4Y2U0ZWIwNjAxYTY5NDQwYSJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 15ダークグレー
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,14,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjUzMTY0M2NhMDBmYThkNjE1YTFiNzRkN2MwNDVjMDAwODI0Njg3NjJiYTg2YzM2NTYxNzQwOTNhNmU3YjhkMCJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,14],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjUzMTY0M2NhMDBmYThkNjE1YTFiNzRkN2MwNDVjMDAwODI0Njg3NjJiYTg2YzM2NTYxNzQwOTNhNmU3YjhkMCJ9fX0="}]}}}}}
 ```
 
 # エンダーパール 16ブラック
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,15,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWRjZTM4ODJkNGM0MWU3ZDlkY2U0ZTA0NmI0MjBkNjQ1YmRjZGMzNGU3MjJjZGNmMDIyMmRhMjJlMTYzZDFiNCJ9fX0="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,15],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWRjZTM4ODJkNGM0MWU3ZDlkY2U0ZTA0NmI0MjBkNjQ1YmRjZGMzNGU3MjJjZGNmMDIyMmRhMjJlMTYzZDFiNCJ9fX0="}]}}}}}
 ```  
-続きは[I;2,0,16,0]から。
+続きは[I;2,0,1,0]から。
