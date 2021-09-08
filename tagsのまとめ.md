@@ -1,5 +1,39 @@
 # tagssの追加・改変のまとめ
 
+## entity:entity_types
+### ・living.json
+非アンデットのモブがまとめられている。
+
+### ・projectiles.json
+飛翔物のエンティティがまとめられている。
+
+### ・undead.json
+アンデットのモブがまとめられている。
+
+## item:blocks
+### anvil.json
+3種類の金床がまとめられている。
+
+## item:items
+### all.json
+全てのアイテムがまとめられている。
+
+### bows.json
+弓とクロスボウがまとめられている。
+
+### enchant.json
+カスタムエンチャントテーブルに使用されているアイテムがまとめられている。
+
+### lapidary.json
+宝石細工台に使用されているアイテムがまとめられている。
+
+### swords.json
+剣がまとめられている。
+
+## main:blocks
+### unique_floors.json
+特殊床のブロックがまとめられている。
+
 ## minecraft:blocks
 ### ・beacon.json
 ビーコン起動の土台になるブロック。
@@ -11,4 +45,11 @@ TNTのみを指定。
 
 ### ・soul_speed_blocks.json
 エンチャント：ソウルスピードで加速するブロック。  
-ソウル系ブロック、砂、各色のコンクリートパウダーを指定。
+ソウル系ブロック、砂、各色のコンクリートパウダーがまとめられている。
+
+## minecraft:functions
+### tick.json
+毎tick実行するfuncitonが指定されている。
+
+### load.json
+ワールドが最初にロードされたときに実行するfunctionが指定されている。
