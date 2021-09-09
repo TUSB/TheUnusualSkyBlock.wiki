@@ -51,6 +51,7 @@ AI
 
 #### ・`Time`
 任意。PortalCooldownの設定と`CooldownRequired`,`CallOnTimeOut`タグの付与が必要。MobのPortalCooldownが0になった時に実行するスキルを指定する。
+注：PortalCooldownの拡張子はs。例→`PortalCooldown:160s`
 
 #### ・`Damage`
 任意。`CallOnDamage`タグの付与が必要。Mobがダメージを受けた時に実行するスキルを指定する。
