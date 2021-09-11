@@ -13,6 +13,10 @@
   * [Mob管理シート](#mob_kanri)
   * [スポナー管理シート](#mob_spawner)
 
+## 各種リンク
+* [v13アイテム](https://docs.google.com/spreadsheets/d/1-O_TOwbs37YKWypL-F9jslmdExLHbMqJ_5l07MgdL0c/)
+* [v13Mob](https://docs.google.com/spreadsheets/d/18q90YqRiVPN9V_dRSJqOJjzSZzq0SY0qOBBTV7vCTaE/)
+
 ## v13アイテム
 <a id="item"></a>
 アイテム、魔石、スキルがまとめられている。  
