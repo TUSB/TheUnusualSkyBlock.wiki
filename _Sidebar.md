@@ -42,6 +42,8 @@
   * [ディメンション概要](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Dimension-Overview)
     * [[通常世界についての全体図]]
     * [[地下世界についての全体図]]
+    * [[ネザーについての全体図]]
+    * [[砂漠についての全体図]]
 * クエスト
   * [[Quest仕様]]
 
