@@ -49,13 +49,16 @@ AI
 必須。`HasAI`タグの付与が必要。MobAIのルートタグ。
 
 #### ・`Death`
-任意。`CallOnDeath`タグの付与が必要。Mobが死亡した時に実行するスキルを指定する。
+任意。`CallOnDeath`タグの付与が必要。Mobが死亡した時に実行するスキルを指定する。  
+[[Callの一覧と指定方法]]
 
 #### ・`Time`
-任意。PortalCooldownの設定と`CooldownRequired`,`CallOnTimeOut`タグの付与が必要。MobのPortalCooldownが0になった時に実行するスキルを指定する。
+任意。PortalCooldownの設定と`CooldownRequired`,`CallOnTimeOut`タグの付与が必要。MobのPortalCooldownが0になった時に実行するスキルを指定する。  
+[[Callの一覧と指定方法]]
 
 #### ・`Damage`
-任意。`CallOnDamage`タグの付与が必要。Mobがダメージを受けた時に実行するスキルを指定する。
+任意。`CallOnDamage`タグの付与が必要。Mobがダメージを受けた時に実行するスキルを指定する。  
+[[Callの一覧と指定方法]]
 
 ---
 
@@ -71,6 +74,7 @@ AI
 
 #### ・`Call`
 必須。条件を満たした時に実行するスキルを指定する。  
+[[Callの一覧と指定方法]]  
 以上`Passengers`の子タグの説明。
 
 ---
@@ -106,6 +110,8 @@ AI
 
 #### ・`Side`
 必須。Mobの横方向の速度を指定する。double型の数値(0.01単位)が有効。Mobの左側に`Target`タグのエンティティがいた場合、左方向の速度になる。Mobの右側に`Target`タグのエンティティがいた場合、右方向の速度になる。
+
+---
 
 #### ・`Rotate`
 任意。水平・垂直方向の、Mobが`Target`タグのエンティティを向くまでの回転速度を指定する。    
@@ -171,6 +177,7 @@ AI
 
 #### ・`Call`
 必須。実行するスキルを指定する。  
+[[Callの一覧と指定方法]]  
 以上`Skill`の子タグの説明。
 
 ---
@@ -236,7 +243,7 @@ AI
         Once: {
           Current: 3
         },
-        Call: "A"
+        Call: [{Name:"A"}]
       },
       {
         Interval: {
@@ -248,7 +255,7 @@ AI
           Max: 2,
           Current: 2
         },
-        Call: "B"
+        Call: [{Name:"B"}]
       }
     }
   ]
