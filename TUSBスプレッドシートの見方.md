@@ -206,9 +206,15 @@ ArmorItemsやHandItemsの指定はここ。
 * Name  
 スポナーの名前を記述する。
 
-* Dimension・Group・AI・SubFolder  
-スポナーのコマンドが格納されるフォルダを指定する。  
-出現するDimension、モブのグループ、モブのAI、SubFolderの指定ができる。
+* SpawnEntities  
+スポーンするモブの指定が出力される。  
+
+* Summon  
+スポナーから出るMobのsummonコマンドが出力される。
+
+* Spawner  
+スポナー設置のコマンドが出力される。  
+擬態するブロックの上にコマブロを設置し、このコマンドをコピペ実行するとスポナーが設置される。
 
 * NameUS  
 スポナーのUS名を記述する。
