@@ -1,6 +1,6 @@
 
-## PassengersのNBTの使用禁止
-スポナーの設定でPassengersを指定できるので、モブの時点でPassengersタグを使わないでください。
+## PassengersのNBTの使用注意
+スポナーの設定でPassengersを指定すると、モブの時点でのPassengersは無視されます。
 
 ## TUSBで使われているSkinのリスト
 
