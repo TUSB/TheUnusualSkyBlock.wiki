@@ -217,7 +217,7 @@ AI
     Passengers: {
       Type: "up",
       Check: true,
-      Call: "<Skill>"
+      Call: [{Name:"<Skill>"}]
     }
   }
 }
