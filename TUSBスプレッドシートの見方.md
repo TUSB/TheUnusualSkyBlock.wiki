@@ -172,7 +172,8 @@ BA列には2つ目以降のModifiersを記述する。
 
 * Dimension・Group・AI・SubFolder  
 モブのコマンドが格納されるフォルダを指定する。  
-出現するDimension、モブのグループ、モブのAI、SubFolderの指定ができる。
+出現するDimension、モブのグループ、モブのAI、SubFolderの指定ができる。  
+[[MOBのフォルダ説明]]
 
 * NameUS  
 Mobの英名を記述する。
