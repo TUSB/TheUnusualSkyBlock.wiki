@@ -23,7 +23,7 @@ root #List
 | スキル名 | 追加データ | 内容説明 |
 | ------- | --------- | -------- |
 | "Kill" || Mobをキルする |
-| "Spawn" | SpawnEntities | SpawnEntitiesで指定したMobを召喚する。 |
+| "Spawn" | SpawnEntities | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。 |
 
 ## 指定例
 * ダメージを受けたら深淵様を召喚する
