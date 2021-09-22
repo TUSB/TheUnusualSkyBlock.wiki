@@ -56,3 +56,7 @@ MOBのAIの大まかな種類で分類する。
 | summon | トロッコスポナーなどでMOB召喚をする |
 
 指定優先度は blow > summon > shoot
+
+## SubFolder
+任意で追加する。  
+例えば、アイ系でひとまとめにしたい場合、eyeというSubFolderを作ってその中にアイ系のMOBデータを入れるということができる。
