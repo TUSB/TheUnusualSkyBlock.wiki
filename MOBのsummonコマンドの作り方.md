@@ -27,14 +27,15 @@ SpawnEntities #List
 ```
 #### ・`Tags`
 召喚するMOBのデータが格納されているフォルダ、ファイルを選択する。  
-v13 MobのMob管理シートの召喚するMOBのDimension,Group,AI,<SubFolder,>NameUS を記述する。  
+v13 MobのMob管理シートの召喚するMOBのDimension,Group,AI,<SubFolder,>NameUS を記述する。参考→[[MOBのフォルダ説明]]  
 どれも最初とアンダーバーの後は大文字、アンダーバーは記述しない。  
 `settings:enemy/` を辿っていくと正確。
 * 例
 `Tags:[Global,Ground,Blow,Sinensama]`
 
 #### ・`Level`
-召喚するMOBのレベルを指定する。
+召喚するMOBのレベルを指定する。  
+[Levelでのステータス変動](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのステータス#成長ステータス)
 
 ---
 
