@@ -24,7 +24,7 @@ root #List
 | ------- | --------- | -------- |
 | "Kill" || Mobをキルする。 |
 | "Spawn" | SpawnEntities | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。 |
-| "Step" | Direction | 指定方向に指定速度でMobを飛ばす。  リスト型。  Direction[0]は水平方向で、MobのRotation[0]+Direction[0]になる。  Direction[1]は垂直方向で、Mobの垂直方向の向きによらずDirection[1]になる。  0.01単位で指定する。 |
+| "Step" | Direction | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向で、MobのRotation[0]+Direction[0]になる。  Direction[1]は垂直方向で、Mobの垂直方向の向きによらずDirection[1]になる。  0.01単位で指定する。 |
 |  | Speed | 飛ばす速度を指定する。 0.01単位で指定する。 |
 
 ## 指定例
