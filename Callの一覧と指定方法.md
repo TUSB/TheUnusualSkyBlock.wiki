@@ -24,12 +24,20 @@ root #List
 | ------- | --------- | ------ | -------- |
 | "Kill" |  |  | Mobをキルする。 |
 | "Spawn" | SpawnEntities |  | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。 |
-| "Step" | Direction |  | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向で、デフォルトはMobの向きの相対向きとなる。  0.01単位で指定する。 |
+|  | Direction |  | 指定方向にMobを召喚する。これを指定しない場合はMobと同じ向きに召喚する。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
 |  | Absolute | Horizontal | Directionの方向決定方法を指定する。1b\|trueの場合`Direction[0]`が絶対向きになる。 |
 |  |  | Vertical | 1b\|trueの場合`Direction[1]`が絶対向きになる。 |
-|  | DirectionRange |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]が-30f、DirectionRange[0]が60の場合、-30+(0\~60)=-30\~30となる。 |
-|  | Speed |  | 飛ばす速度を指定する。 0.01単位で指定する。 |
-|  | Target |  | Targetを探索し、そのエンティティに視線を向ける。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | DirectionRange |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+|  | Target |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | Speed |  | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
+|  | SpeedRange |  | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+| "Step" | Direction |  | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+|  | Absolute | Horizontal | Directionの方向決定方法を指定する。1b\|trueの場合`Direction[0]`が絶対向きになる。 |
+|  |  | Vertical | 1b\|trueの場合`Direction[1]`が絶対向きになる。 |
+|  | DirectionRange |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+|  | Target |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | Speed |  | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
+|  | SpeedRange |  | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 |  |  |  |  |
 
 ## 指定例
