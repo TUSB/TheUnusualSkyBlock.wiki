@@ -11,6 +11,7 @@
   * [UUIDエンティティのtp・返却](#geometry_uuid_entity)
 * [総和・総積計算](#list)
 * [累乗計算](#power)
+* [bit演算](#bit)
 * [テキスト表示](#show_text)
 
 
@@ -116,6 +117,7 @@ function calc:power/
 ```
 
 ## bit演算
+<a id="bit"></a>
 * 使用用途  
 特定桁のフラグを立てたり落としたり、上からN番目に出てくるBitの桁を計算したりする。  
 * 使用方法  
