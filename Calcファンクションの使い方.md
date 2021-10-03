@@ -132,7 +132,7 @@ Bit: {
 | Operation | 内容 | 必須入力 | 出力 |
 | --------- | --- | -------- | --- |
 | 1 | FlagsのDigit桁にフラグを立てる | Flags,Digit | Flags |
-| 2 | FlagsのDigit桁にフラグを落とす | Flags,Digit | Flags |
+| 2 | FlagsのDigit桁のフラグを落とす | Flags,Digit | Flags |
 | 3 | Flagsの上からNumber番目に出てくるBitの桁を返す | Flags,Number | Digit |
 
 ##### Flags`110001001`の3桁目にフラグを立てる。
