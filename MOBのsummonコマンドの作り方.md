@@ -4,17 +4,17 @@
 `Spawn`タグが付いたエンティティに記述されているMOBの召喚データを読み取って召喚させる。
 
 ## 召喚用エンティティになれるエンティティ
-`HandItems`のNBTタグが付与できるエンティティを使うことができる。  
+`ArmorItems`のNBTタグが付与できるエンティティを使うことができる。  
 通常村人とアーマースタンドを使う。
 
 ## 召喚用エンティティの基本データ
 ※ここからは村人を使うものとする。
 
 ```
-/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],HandItems:[{id:"minecraft:stick",Count:1b,tag:{}}]}
+/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{id:"minecraft:stick",Count:1b,tag:{}}]}
 ```
 `Spawn`タグをつける。`Silent`,`DeathTime`を付与することで、静かに一瞬で村人を消す。  
-`HandItems[0]`には何かアイテムを持たせて、そのアイテムの`tag`の中にMOBの召喚データの`SpawnEntities`を書き込む
+`ArmorItems[0]`には何かアイテムを持たせて、そのアイテムの`tag`の中にMOBの召喚データの`SpawnEntities`を書き込む
 
 ## MOBの召喚データ
 `SpawnEntities`というNBTタグに記述していく。
@@ -128,5 +128,5 @@ Passengersは`SpawnEntities[][0]`のMOBに重ねられる。
 
 * 深淵様のsummonコマンド例 Level:1000
 ```
-/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],HandItems:[{id:"minecraft:stick",Count:1b,tag:{SpawnEntities:[[{Tags:[Global,Ground,Blow,Sinensama],Level:1000}]]}}]}
+/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{id:"minecraft:stick",Count:1b,tag:{SpawnEntities:[[{Tags:[Global,Ground,Blow,Sinensama],Level:1000}]]}}]}
 ```
