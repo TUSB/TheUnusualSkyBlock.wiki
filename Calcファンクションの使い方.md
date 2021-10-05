@@ -13,6 +13,8 @@
 * [累乗計算](#power)
 * [bit演算](#bit)
 * [テキスト表示](#show_text)
+* [各種セット](#set)
+  * [視点ランダム](#random_rotation)
 
 
 ## 乱数生成
@@ -170,3 +172,12 @@ data modify storage calc: Text set value '{"translate":"TEST"}'
 data modify storage calc: TextLength set value 4
 function calc:show_text/subtitle
 ```
+
+## 各種セット
+<a id="set"></a>
+### 視点ランダム
+<a id="random_rotation"></a>
+* 使用用途  
+asで指定したエンティティのRotationをランダムに指定する。  
+* 使用方法  
+`execute as <entity> run function calc:set/random_rotation`
