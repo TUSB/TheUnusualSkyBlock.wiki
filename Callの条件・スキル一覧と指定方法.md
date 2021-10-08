@@ -62,6 +62,7 @@ root #List
 |  | Target |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 |  | Speed |  | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
 |  | SpeedRange |  | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+|  | Count |  | int型。指定した数が召喚される。 |
 | "Step" | Direction |  | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
 |  | Absolute | Horizontal | Directionの方向決定方法を指定する。1b\|trueの場合`Direction[0]`が絶対向きになる。 |
 |  |  | Vertical | 1b\|trueの場合`Direction[1]`が絶対向きになる。 |
@@ -71,6 +72,7 @@ root #List
 |  | SpeedRange |  | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 | "ChangeTurn" | Loop |  | 自身のTurnをLoopで指定した数進める。  int型の数値で指定する。 |
 |  | Random |  | bool型。`true`にすると、自身のTurnをランダムに変更する。 |
+| MergeNBT | NBT |  | `data merge entity @s`のように実行される。MergeするNBTを指定する。 |
 |  |  |  |  |
 
 ## 指定例
