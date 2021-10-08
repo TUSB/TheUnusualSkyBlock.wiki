@@ -23,7 +23,8 @@ SpawnEntities #List
 └ [ #List
 　 └ {
 　 　 ├ Tags
-　 　 └ Level
+　 　 ├ Level
+　 　 └ Count
 ```
 #### ・`Tags`
 召喚するMOBのデータが格納されているフォルダ、ファイルを選択する。  
@@ -37,6 +38,8 @@ v13 MobのMob管理シートの召喚するMOBのDimension,Group,AI,<SubFolder,>
 召喚するMOBのレベルを指定する。  
 [Levelでのステータス変動](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのステータス#成長ステータス)
 
+#### ・`Count`
+召喚するMOBの数を指定する。
 ---
 
 `SpawnEntities`はリスト型になっている。これによりPassengersの指定ができる。  
