@@ -10,6 +10,7 @@ root #List
 　 ├ Name
 　 ├ Condition
 　 │ ├ Name
+　 │ ├ Inverse
 　 │ └ <条件データ>
 　 └ <スキルデータ>
 ```
@@ -21,22 +22,36 @@ root #List
 
 #### ・`Condition`
 任意。スキルを実行する条件を指定する。  
-以下子タグの説明
+以下子タグの説明。
 
 #### ・`Name`
-必須。条件名を指定する。  
+必須。条件名を指定する。
 
-#### ・`<条件データ>`  
+#### ・`Inverse`
+任意。bool値を指定する。  
+`true`のとき、条件が失敗するとスキルを発動する。
+
+#### ・`<条件データ>`
+必須。条件判定に使用するデータを指定する。  
+以上`Condition`タグの子タグの説明。
 
 ---
 
 #### ・`<スキルデータ>`
 実行するスキルのデータを追加する。
 
-## スキル一覧
-スキル名とその内容、スキルの追加データについてまとめる。
+## 条件一覧
+条件名とその内容、条件データについてまとめる。
 
-| スキル名 | 追加データ | 子タグ | 内容説明 |
+| 条件名 | 条件データ | 子タグ | 内容説明 |
+| ----- | --------- | ------ | ------- |
+| "HasTarget" | Target |  | Targetを探索し、存在する場合成功する。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  |  |  |  |
+
+## スキル一覧
+スキル名とその内容、スキルデータについてまとめる。
+
+| スキル名 | スキルデータ | 子タグ | 内容説明 |
 | ------- | --------- | ------ | -------- |
 | "Kill" |  |  | Mobをキルする。 |
 | "Spawn" | SpawnEntities |  | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。 |
@@ -54,6 +69,8 @@ root #List
 |  | Target |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 |  | Speed |  | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
 |  | SpeedRange |  | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+| "ChangeTurn" | Loop |  | 自身のTurnをLoopで指定した数進める。  int型の数値で指定する。 |
+|  | Random |  | bool型。`true`にすると、自身のTurnをランダムに変更する。 |
 |  |  |  |  |
 
 ## 指定例
