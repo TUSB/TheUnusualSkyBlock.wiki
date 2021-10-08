@@ -1,6 +1,9 @@
 # tagssの追加・改変のまとめ
 
 ## entity:blocks
+### unbreakable.json
+めり込むと死んでしまうブロックがまとめられている。
+
 ### unique_floors.json
 特殊床のブロックがまとめられている。
 
