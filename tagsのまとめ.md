@@ -1,5 +1,9 @@
 # tagssの追加・改変のまとめ
 
+## entity:blocks
+### unique_floors.json
+特殊床のブロックがまとめられている。
+
 ## entity:entity_types
 ### ・living.json
 非アンデットのモブがまとめられている。
@@ -29,10 +33,6 @@
 
 ### swords.json
 剣がまとめられている。
-
-## main:blocks
-### unique_floors.json
-特殊床のブロックがまとめられている。
 
 ## minecraft:blocks
 ### ・beacon.json
