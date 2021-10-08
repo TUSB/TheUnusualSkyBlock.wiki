@@ -14,7 +14,9 @@
 * [bit演算](#bit)
 * [テキスト表示](#show_text)
 * [各種セット](#set)
-  * [視点ランダム](#random_rotation)
+  * [視点ランダム](#random_rotation)  
+* [ターゲット特定](#target)  
+  * [遠距離ターゲット特定](#caster)
 
 
 ## 乱数生成
@@ -181,3 +183,20 @@ function calc:show_text/subtitle
 asで指定したエンティティのRotationをランダムに指定する。  
 * 使用方法  
 `execute as <entity> run function calc:set/random_rotation`
+
+## ターゲット特定
+<a id="target"></a>
+### 遠距離ターゲット特定
+<a id="caster"></a>
+* 使用用途  
+10mずつ視線上にいる一番近いMobを特定する。  
+特定された敵には`CasterTarget`タグが付与される。
+* 使用方法
+`calc:`ストレージにデータを指定する。  
+```
+Depth : int 探索する最長距離を指定する。Depth*10mまで探索する。
+```
+```
+data modify storage calc: Depth set value 10
+function calc:target/caster/catch
+```
