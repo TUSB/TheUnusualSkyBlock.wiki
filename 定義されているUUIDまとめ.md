@@ -21,7 +21,7 @@ UUIDの重複はバグの温床になるので、このページもしくはこ�
 #### 0-0-0-0-1
 `area:control_area 5 5 5`に存在する。幾何学計算用エンティティ。コマンドの実行点としても使える。
 #### 0-0-0-0-2
-`area:control_area 5 5 5`に存在する。MobAIのTarget専用エンティティ。**Target以外には使用禁止**
+`area:control_area 5 5 5`に存在する。幾何学計算用エンティティ。コマンドの実行点としても使える。MobAIの`Turn[].Target`でTargetの位置指定にも使われる
 
 ## PlayerHead
 `{Id:[I;a,b,c,d]}`  
