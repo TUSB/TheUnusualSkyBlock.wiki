@@ -63,7 +63,7 @@ root #List
 |  | Speed |  | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
 |  | SpeedRange |  | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 |  | Count |  | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
-|  |  | CountRange | int型。Count値とその値の加算した数値分召喚数をばらつかせる。指定する場合はCountも指定する。 |
+|  | CountRange |  | int型。Count値とその値の加算した数値分召喚数をばらつかせる。指定する場合はCountも指定する。 |
 | "Step" | Direction |  | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
 |  | Absolute | Horizontal | Directionの方向決定方法を指定する。1b\|trueの場合`Direction[0]`が絶対向きになる。 |
 |  |  | Vertical | 1b\|trueの場合`Direction[1]`が絶対向きになる。 |
