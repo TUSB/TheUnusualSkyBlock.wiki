@@ -17,15 +17,20 @@
 `ArmorItems[0]`には何かアイテムを持たせて、そのアイテムの`tag`の中にMOBの召喚データの`SpawnEntities`を書き込む
 
 ## MOBの召喚データ
-`SpawnEntities`というNBTタグに記述していく。
+`ArmorItems[0].tag`タグに記述していく。
 ```
-SpawnEntities #List
-└ [ #List
-　 └ {
-　 　 ├ Tags
-　 　 ├ Level
-　 　 └ Count
+tag
+├ SpawnEntities #List
+│ └ [ #List
+│ 　 └ {
+│ 　 　 ├ Tags
+│ 　 　 └ Level
+└ Count
 ```
+#### ・`SpawnEntities`
+召喚するモブのデータを記述する。  
+以下子タグの説明。
+
 #### ・`Tags`
 召喚するMOBのデータが格納されているフォルダ、ファイルを選択する。  
 v13 MobのMob管理シートの召喚するMOBのDimension,Group,AI,<SubFolder,>NameUS を記述する。参考→[[MOBのフォルダ説明]]  
@@ -36,7 +41,10 @@ v13 MobのMob管理シートの召喚するMOBのDimension,Group,AI,<SubFolder,>
 
 #### ・`Level`
 召喚するMOBのレベルを指定する。  
-[Levelでのステータス変動](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのステータス#成長ステータス)
+[Levelでのステータス変動](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのステータス#成長ステータス)  
+以上`SpawnEntities`の子タグの説明。
+
+---
 
 #### ・`Count`  
 召喚するMOBの数を指定する。
