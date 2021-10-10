@@ -58,15 +58,19 @@ store resultや`_ Ret`の参照で取得することができる。
 `calc:`ストレージにデータを指定する。
 ```
 SearchForward:{
-  Loop: int 探索回数
+  Loop: double 探索距離(m)
   Stop: [Block,Mob] 探索を終了する条件
+  Align: byte 1bのときalign xyz
 }
 ```  
 ・`Loop`  
-探索回数1回に付き1m先を確認する。  
+探索する距離を0.01単位で指定する。  
 
 ・`Stop`  
 探索を終了する条件を指定する。`[]`,`[Block]`,`[Mob]`,`[Block,Mob]`が有効。  
+
+・`Align`  
+`1b`のとき`0-0-0-0-0`の位置が`align xyz positioned ~0.5 ~ ~0.5`と同じように調整される。
 
 ##### 目線の高さから5mのうちブロックに当たるまで探索する。
 ```
