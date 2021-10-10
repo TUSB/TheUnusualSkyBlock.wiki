@@ -75,7 +75,7 @@ root #List
 |  | Speed |  | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
 |  | SpeedRange |  | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 |  | Count |  | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
-|  | CountRange |  | int型。Count値とその値の加算した数値分召喚数をばらつかせる。指定する場合はCountも指定する。 |
+|  | CountRange |  | int型。CountがX、CountRangeがYの場合、X\~(X+Y)体に召喚数をばらつかせる。指定する場合はCountも指定する。 |
 | "Step" | Direction |  | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
 |  | Absolute | Horizontal | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`が絶対向きになる。 |
 |  |  | Vertical | `true`の場合`Direction[1]`が絶対向きになる。 |
@@ -96,17 +96,54 @@ root #List
 |  |  |  |  |
 
 ## 指定例
-* ダメージを受けたら深淵様を召喚する
-```
-{
-  AI: {
-    Damage: [
-      {
-        Name: "Spawn",
-        SpawnEntities: ["Global","Ground","Blow","Sinensama"]
-      }
-    ]
-  }
-}
+`Call`に記述する例をまとめる。  
 
+* `スキル共通`  
+```
+[{Name:"",Execute:"All",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}},{...},{...}]
+```
+```
+[{Name:"",Execute:"Random",Condition:{Name:"RandomChance",Chance:0.45d}},{...},{...}]
+```
+
+* `"Kill"`  
+```
+[{Name:"Kill"}]
+```
+
+* `"Spawn"`  
+```
+[{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.0d,SpeedRange:8.0d,Count:2,CountRange:3}]
+```
+```
+[{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Target:{Look:"player",Radius:16},Speed:2.0d,SpeedRange:4.0d,Count:1,CountRange:2}]
+```
+
+* `"Step"`  
+```
+[{Name:"Step",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:0.3d,SpeedRange:0.2d}]
+```
+```
+[{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d}]
+```
+
+* `"ChangeTurn"`  
+```
+[{Name:"ChangeTurn",Count:3}]
+```
+```
+[{Name:"ChangeTurn",Random:true}]
+```
+
+* `"MergeNBT"`  
+```
+[{Name:"MergeNBT",nbt:{NoAI:true}}]
+```
+
+* `"Teleport"`  
+```
+[{Name:"Teleport",Target:{Look:"player",Radius:16},Direction:[-180f,-35f],Speed:6.0d,SpeedRange:2.0d}]
+```
+```
+[{Name:"Teleport",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}]
 ```
