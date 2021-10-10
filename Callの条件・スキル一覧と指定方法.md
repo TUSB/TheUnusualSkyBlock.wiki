@@ -86,6 +86,7 @@ root #List
 | "ChangeTurn" | Loop |  | 自身のTurnをLoopで指定した数進める。  int型の数値で指定する。 |
 |  | Random |  | bool型。`true`にすると、自身のTurnをランダムに変更する。 |
 | "MergeNBT" | NBT |  | `data merge entity @s`のように実行される。MergeするNBTを指定する。 |
+| "Teleport" | Target |  | Targetを探索し、そのエンティティへのテレポートする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 |  |  |  |  |
 
 ## 指定例
