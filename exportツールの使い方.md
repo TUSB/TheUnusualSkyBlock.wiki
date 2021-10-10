@@ -21,3 +21,16 @@ dataフォルダやpack.mcmateがあるフォルダです。
 
 ## GitHubに反映させる
 この状態でコミットするとリモートが更新、デバッグ鯖にも反映されます。
+
+---
+
+### おまけ：Python
+Pythonのバージョンは3.9(いろは丸氏開発環境|2021/10/10)  
+まずは[Python本体のダウンロード](https://www.python.org/downloads/)をする。  
+次にコマンドプロンプトで
+```
+python -m pip install gspread
+python -m pip install pandas
+python -m pip install oauth2client
+```
+の3つを実行し、モジュールをインストールする。  
