@@ -140,5 +140,5 @@ Passengersは`SpawnEntities[][0]`のMOBに重ねられる。
 
 * 深淵様のsummonコマンド例 Level:1000
 ```
-/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{id:"minecraft:stick",Count:1b,tag:{SpawnEntities:[[{Tags:[Global,Ground,Blow,Sinensama],Level:1000}]]}}]}
+/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{id:"minecraft:stick",Count:1b,tag:{SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama],Level:1000}]]}}]}
 ```
