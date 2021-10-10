@@ -18,7 +18,6 @@ execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run functio
 
 #### 注意点 
 条件データについては、`mob_data: Call.Condition`に記述されています。  
-スコア`_ _`はNotフラグに使われているため変更しないでください！！！退避させて最後に元の状態に戻すのならば大丈夫です。
 
 ## スキルの追加方法
 ### スキルの分岐を追加する。
