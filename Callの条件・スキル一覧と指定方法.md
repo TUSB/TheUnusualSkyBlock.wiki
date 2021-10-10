@@ -97,53 +97,54 @@ root #List
 
 ## 指定例
 `Call`に記述する例をまとめる。  
+シートに直接コピペすることができます。
 
 * `スキル共通`  
 ```
-[{Name:"",Execute:"All",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}},{...},{...}]
+{Name:"ChangeTurn",Random:true,Execute:"All",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}},{Name:"Kill",Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
 ```
 ```
-[{Name:"",Execute:"Random",Condition:{Name:"RandomChance",Chance:0.45d}},{...},{...}]
+{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Execute:"Random",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:16}}},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction[0.0f,-90.0f],Speed:0.8d,Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
 ```
 
 * `"Kill"`  
 ```
-[{Name:"Kill"}]
+{Name:"Kill"}
 ```
 
 * `"Spawn"`  
 ```
-[{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.0d,SpeedRange:8.0d,Count:2,CountRange:3}]
+{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.0d,SpeedRange:8.0d,Count:2,CountRange:3}
 ```
 ```
-[{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Target:{Look:"player",Radius:16},Speed:2.0d,SpeedRange:4.0d,Count:1,CountRange:2}]
+{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Target:{Look:"player",Radius:16},Speed:2.0d,SpeedRange:4.0d,Count:1,CountRange:2}
 ```
 
 * `"Step"`  
 ```
-[{Name:"Step",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:0.3d,SpeedRange:0.2d}]
+{Name:"Step",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:0.3d,SpeedRange:0.2d}
 ```
 ```
-[{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d}]
+{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d}
 ```
 
 * `"ChangeTurn"`  
 ```
-[{Name:"ChangeTurn",Count:3}]
+{Name:"ChangeTurn",Count:3}
 ```
 ```
-[{Name:"ChangeTurn",Random:true}]
+{Name:"ChangeTurn",Random:true}
 ```
 
 * `"MergeNBT"`  
 ```
-[{Name:"MergeNBT",nbt:{NoAI:true}}]
+{Name:"MergeNBT",NBT:{NoAI:true}}
 ```
 
 * `"Teleport"`  
 ```
-[{Name:"Teleport",Target:{Look:"player",Radius:16},Direction:[-180f,-35f],Speed:6.0d,SpeedRange:2.0d}]
+{Name:"Teleport",Target:{Look:"player",Radius:16},Direction:[-180f,-35f],Speed:6.0d,SpeedRange:2.0d}
 ```
 ```
-[{Name:"Teleport",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}]
+{Name:"Teleport",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}
 ```
