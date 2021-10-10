@@ -109,7 +109,7 @@ execute store result score _ _ run function calc:list/sum/x100
 <a id="power"></a>
 * 使用用途  
 底と指数を指定することで、累乗計算をする。  
-`calc: Power.result`に計算結果が入る。  
+store resultや`_ Calc`の参照で取得することができる。  
 * 使用方法  
 `calc:`ストレージにデータを指定する。  
 ```
