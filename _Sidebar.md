@@ -1,3 +1,4 @@
+# The Unusual SkyBlock Wiki
 [[Top]]
 
 <details>
@@ -71,5 +72,15 @@
   <summary>会議備忘録</summary>
 
 * [[2020-2-14-TUSB13vの現状の仕様まとめ(未確定事項多め)]]
+
+</details>
+<details>
+  <summary>便利なページ</summary>
+
+* Mob  
+  * [[mobのAI]]  
+  * [[Callの条件・スキル一覧と指定方法]]  
+* 計算システム  
+  * [[Calcファンクションの使い方]]
 
 </details>
