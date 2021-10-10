@@ -93,6 +93,7 @@ root #List
 |  | Absolute | Horizontal | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`が絶対向きになる。 |
 |  |  | Vertical | `true`の場合`Direction[1]`が絶対向きになる。 |
 |  | DirectionRange |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+|  | Message |  | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
 |  |  |  |  |
 
 ## 指定例
@@ -143,7 +144,7 @@ root #List
 
 * `"Teleport"`  
 ```
-{Name:"Teleport",Target:{Look:"player",Radius:16},Direction:[-180f,-35f],Speed:6.0d,SpeedRange:2.0d}
+{Name:"Teleport",Target:{Look:"player",Radius:16},Direction:[-180f,-35f],Speed:6.0d,SpeedRange:2.0d,Message:true}
 ```
 ```
 {Name:"Teleport",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}
