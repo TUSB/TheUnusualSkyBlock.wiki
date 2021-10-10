@@ -128,6 +128,7 @@ function calc:power/
 <a id="bit"></a>
 * 使用用途  
 特定桁のフラグを立てたり落としたり、上からN番目に出てくるBitの桁を計算したりする。  
+store resultや`_ Ret`の参照で取得することができる。  
 * 使用方法  
 `calc:`ストレージにデータを指定する。  
 ```
@@ -141,9 +142,9 @@ Bit: {
 ・ `Operation`の説明
 | Operation | 内容 | 必須入力 | 出力 |
 | --------- | --- | -------- | --- |
-| 1 | FlagsのDigit桁にフラグを立てる | Flags,Digit | Flags |
-| 2 | FlagsのDigit桁のフラグを落とす | Flags,Digit | Flags |
-| 3 | Flagsの上からNumber番目に出てくるBitの桁を返す | Flags,Number | Digit |
+| 1 | FlagsのDigit桁にフラグを立てる | Flags,Digit | フラグを立てた後のFlags |
+| 2 | FlagsのDigit桁のフラグを落とす | Flags,Digit | フラグを落とした後のFlags |
+| 3 | Flagsの上からNumber番目に出てくるBitの桁を返す | Flags,Number | Number番目に出てきたBitの桁 |
 
 ##### Flags`110001001`の3桁目にフラグを立てる。
 ```
