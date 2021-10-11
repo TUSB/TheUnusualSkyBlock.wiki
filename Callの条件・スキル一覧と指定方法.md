@@ -105,7 +105,7 @@ root #List
 {Name:"ChangeTurn",Random:true,Execute:"All",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}},{Name:"Kill",Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
 ```
 ```
-{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Execute:"Random",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:16}}},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction[0.0f,-90.0f],Speed:0.8d,Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
+{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Execute:"Random",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:16}}},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction:[0.0f,-90.0f],Speed:0.8d,Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
 ```
 
 * `"Kill"`  
