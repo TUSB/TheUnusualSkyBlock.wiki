@@ -96,16 +96,34 @@ root #List
 |  | Message |  | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
 |  |  |  |  |
 
+
+
+## おさらいとまとめ
+
+### **{Execute:"①",Name:"②",③,Condition:{④,⑤}},{Name:"②",③,Condition:{④,⑤}}**
+
+① `Execute` 必ず１つ目の`Name`に記述。
+
+② `スキル名` ここの記載によって③の項目が変わる
+
+③ `スキルデータ`
+
+④ `条件データ` Condition内の指定。
+
+⑤ `Inverse` ④の条件失敗した場合に発動。
+
+
+
 ## 指定例
 `Call`に記述する例をまとめる。  
 シートに直接コピペすることができます。
 
 * `スキル共通`  
 ```
-{Name:"ChangeTurn",Random:true,Execute:"All",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}},{Name:"Kill",Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
+{Execute:"All",Name:"ChangeTurn",Random:true,Condition:{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}},{Name:"Kill",Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
 ```
 ```
-{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Execute:"Random",Condition:{Name:"HasTarget",Target:{Look:"player",Radius:16}}},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction:[0.0f,-90.0f],Speed:0.8d,Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
+{Execute:"Random",Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Condition:{Name:"HasTarget",Target:{Look:"player",Radius:16}}},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction:[0.0f,-90.0f],Speed:0.8d,Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
 ```
 
 * `"Kill"`  
