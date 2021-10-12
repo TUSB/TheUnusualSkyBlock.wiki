@@ -57,7 +57,7 @@ root #List
 | 条件名 | 条件データ | 子タグ | 内容説明 |
 | ----- | --------- | ------ | ------- |
 | "HasTarget" | Target |  | Targetを探索し、存在する場合成功する。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-| "RandomChance" | Chance |  | スキルを発動する確率を指定する。  double型で0.01単位で指定する。 |
+| "RandomChance" | Chance |  | スキルを発動する確率を指定する。  double型で0.01単位で指定する。100％成功の場合はChance:1.00dと指定する |
 |  |  |  |  |
 
 ## スキル一覧
