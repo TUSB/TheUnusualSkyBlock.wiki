@@ -83,8 +83,8 @@ root #List
 |  | Target |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 |  | Speed |  | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
 |  | SpeedRange |  | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-| "ChangeTurn" | Loop |  | 自身のTurnをLoopで指定した数進める。  int型の数値で指定する。 |
-|  | Random |  | bool型。`true`にすると、自身のTurnをランダムに変更する。 |
+| "ChangeTurn" | Loop |  | 自身のTurnをLoopで指定した数進める。実行したときにTurnが変更される。  int型の数値で指定する。 |
+|  | Random |  | bool型。`true`にすると、自身のTurnを現在のTurn以外からランダムに変更する。 |
 | "MergeNBT" | NBT |  | `data merge entity @s`のように実行される。MergeするNBTを指定する。 |
 | "Teleport" | Target |  | Targetを探索し、そのエンティティへのテレポートする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 |  | Speed |  | double型。テレポートする位置を指定する。これを指定しない場合はTargetのエンティティと同じ位置にテレポートする。  Directionの方向に、指定した数値分もしくはブロックに当たるまで進んだ位置にテレポートする。 0.01単位で指定する。 |
