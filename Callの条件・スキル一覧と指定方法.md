@@ -102,15 +102,15 @@ root #List
 
 ### **{Execute:"①",Name:"②",③,Condition:{④,⑤}},{Name:"②",③,Condition:{④,⑤}}**
 
-① `Execute` 必ず１つ目の`Name`に記述。
+[①](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#execute) `Execute` 必ず１つ目の`Name`に記述。
 
-② `スキル名` ここの記載によって③の項目が変わる
+[②](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#スキル一覧) `スキル名` ここの記載によって③の項目が変わる
 
-③ `スキルデータ`
+[③](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#スキル一覧) `スキルデータ`
 
-④ `条件データ` Condition内の指定。
+[④](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#condition) `条件データ` Condition内の指定。
 
-⑤ `Inverse` ④の条件失敗した場合に発動。
+[⑤](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#inverse) `Inverse` ④の条件失敗した場合に発動。
 
 
 
