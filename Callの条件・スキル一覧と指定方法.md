@@ -94,6 +94,7 @@ root #List
 |  |  | Vertical | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 |  | DirectionRange |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
 |  | Message |  | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
+| "Message" | Message |  | Jsonテキストを指定する。tellrawとして表示されるデバッグ用スキル。 |
 |  |  |  |  |
 
 
