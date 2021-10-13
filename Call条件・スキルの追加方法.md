@@ -8,7 +8,7 @@
 execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run function enemy:ai/call/condition/<条件判定ファイル名>
 ```
 を追加する。  
-`Name:"<条件名>"`のところに`Call[].Condition.Name`で記述する条件名を書いておく。  
+`Name:"<条件名>"`のところに`Call[].Condition[].Name`で記述する条件名を書いておく。  
 `<条件判定ファイル名>`は適切な名前を付けておく。
 
 ### 条件判定ファイルを作成する。  
@@ -17,7 +17,7 @@ execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run functio
 ファイルの最後に、条件に成功した場合は`_ Calc`を`1`に設定し、条件に失敗した場合は`_ Calc`を`0`に設定する。
 
 #### 注意点 
-条件データについては、`mob_data: Call.Condition`に記述されています。  
+条件データについては、`mob_data: Condition`に記述されています。  
 
 ## スキルの追加方法
 ### スキルの分岐を追加する。
