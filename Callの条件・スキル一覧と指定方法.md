@@ -8,10 +8,12 @@ Mobが実行できるスキルの一覧と指定方法を説明する。
 root #List
 └ {
 　 ├ Name
-　 ├ Condition
-　 │ ├ Name
-　 │ ├ Inverse
-　 │ └ <条件データ>
+　 ├ Condition #List
+　 │ └ {
+　 │   ├ Name
+　 │   ├ Inverse
+　 │   ├ Logic
+　 │   └ <条件データ>
 　 ├ Execute
 　 └ <スキルデータ>
      └ <子タグ>
@@ -32,6 +34,10 @@ root #List
 #### ・`Inverse`
 任意。bool値を指定する。  
 `true`のとき、条件が失敗するとスキルを発動する。
+
+#### ・`Logic`
+任意。`OR`,`AND`の2つが有効。複数個の条件があった場合のOR,AND指定をする。  
+未指定の場合、ANDで処理される。
 
 #### ・`<条件データ>`
 必須。条件判定に使用するデータを指定する。  
@@ -83,7 +89,7 @@ root #List
 |  | Target |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 |  | Speed |  | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
 |  | SpeedRange |  | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-| "ChangeTurn" | Loop |  | 自身のTurnをLoopで指定した数進める。実行したときにTurnが変更される。  int型の数値で指定する。 |
+| "ChangeTurn" | Loop |  | 自身のTurnをLoopで指定した数進める。現在のTurnの処理の最後に変更される。  int型の数値で指定する。 |
 |  | Random |  | bool型。`true`にすると、自身のTurnを現在のTurn以外からランダムに変更する。 |
 | "MergeNBT" | NBT |  | `data merge entity @s`のように実行される。MergeするNBTを指定する。 |
 | "Teleport" | Target |  | Targetを探索し、そのエンティティへテレポートする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
@@ -101,7 +107,7 @@ root #List
 
 ## おさらいとまとめ
 
-### **{Execute:"①",Name:"②",③,Condition:{④,⑤}},{Name:"②",③,Condition:{④,⑤}}**
+### **{Execute:"①",Name:"②",③,Condition:{④,⑤}},{Name:"②",③,Condition:[{④,⑤}]}**
 
 [①](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#execute) `Execute` 任意。必ず１つ目の`Name`に記述。
 
@@ -121,10 +127,10 @@ root #List
 
 * `スキル共通`  
 ```
-{Execute:"All",Name:"ChangeTurn",Random:true,Condition:{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}},{Name:"Kill",Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
+{Execute:"All",Name:"ChangeTurn",Random:true,Condition:[{Name:"HasTarget",Logic:"OR",Target:{Look:"player",Radius:32},Inverse:true}},{Name:"RandomChance",Chance:0.45d}],{Name:"Kill",Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
 ```
 ```
-{Execute:"Random",Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Condition:{Name:"HasTarget",Target:{Look:"player",Radius:16}}},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction:[0.0f,-90.0f],Speed:0.8d,Condition:{Name:"RandomChance",Chance:0.45d}},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
+{Execute:"Random",Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Condition:[{Name:"HasTarget",Logic:"AND",Target:{Look:"player",Radius:16}},{Name:"RandomChance",Chance:0.75d,Inverse:true}]},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction:[0.0f,-90.0f],Speed:0.8d,Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
 ```
 
 * `"Kill"`  
