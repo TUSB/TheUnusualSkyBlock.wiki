@@ -107,7 +107,7 @@ root #List
 
 ## おさらいとまとめ
 
-### **{Execute:"①",Name:"②",③,Condition:{④,⑤}},{Name:"②",③,Condition:[{④,⑤}]}**
+<span style="font-size: 700%; color: red;">{Execute:"①",Name:"②",③,Condition:[{④,⑤}]},{Name:"②",③,Condition:[{④,⑤}]}</span>
 
 [①](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#execute) `Execute` 任意。必ず１つ目の`Name`に記述。
 
