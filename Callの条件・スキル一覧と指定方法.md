@@ -117,7 +117,7 @@ root #List
 
 [④](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#condition) `条件データ` 任意。Condition内の指定。
 
-[⑤](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#inverse) `Inverse`と 任意。④が必須。④の条件失敗した場合に発動。`Logic`も同様任意。
+[⑤](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#inverse) `Inverse` 任意。④が必須。④の条件失敗した場合に発動。`Logic`も同様任意ではあるが書かない場合ANDになる。
 
 
 
