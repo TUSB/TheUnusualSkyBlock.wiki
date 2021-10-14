@@ -137,7 +137,9 @@ root #List
 ```
 {Name:"Kill"}
 ```
-
+```
+{Name:"Kill",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}]}
+```
 * `"Spawn"`  
 ```
 {Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.0d,SpeedRange:8.0d,Count:2,CountRange:3}
@@ -174,3 +176,8 @@ root #List
 ```
 {Name:"Teleport",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}
 ```
+* `"Message"`  ※ 主にデバッグ用
+```
+{Name:"Message",Message:'{"text":"スキルが実行されました。"}'}
+```
+
