@@ -111,6 +111,7 @@ root #List
 |  | Message |  |  | 任意 | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
 | "Message" | Message |  |  | 必須 | Jsonテキストを指定する。tellrawとして表示されるデバッグ用スキル。 |
 | "Function" | Tags |  |  | 必須 | モブのデータファイルの演出コマンドを呼び出す。  Tagsには[データファイルへのパス](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのフォルダ説明)を使用する。  MOB管理シートからもコピーできる。  このスキルを実行時にエンティティが持っているTagsは`mob_data: Tags`に退避させているので、参照や操作をする場合にはこちらを使う。 |
+| "Casting" |  |  |  | - | スキル使用前の詠唱のような演出を表示する。 |
 |  |  |  |  |  |  |
 
 
@@ -196,7 +197,11 @@ root #List
 ```
 {Name:"Message",Message:'{"text":"スキルが実行されました。"}'}
 ```
-* `"Function"`
+* `"Function"`  
 ```
 {Name:"Function",Tags:[DebugRoom,Event,Function,Explosion]}
+```
+* `"Casting"`  
+```
+{Name:"Casting"}
 ```
