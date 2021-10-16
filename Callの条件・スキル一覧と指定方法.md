@@ -73,45 +73,45 @@ root #List
 ## スキル一覧
 スキル名とその内容、スキルデータについてまとめる。
 
-| スキル名 | スキルデータ | 子タグ | 孫タグ | 内容説明 |
-| ------- | ----------- | ------ | ----- | -------- |
-| "Kill" |  |  |  | Mobをキルする。 |
-| "Spawn" | SpawnEntities |  |  | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。 |
-|  | Direction |  |  | 指定方向にMobを召喚する。これを指定しない場合はMobと同じ向きに召喚する。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  | Absolute | Horizontal |  | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical |  | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
-|  | DirectionRange |  |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-|  | Target |  |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Speed |  |  | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
-|  | SpeedRange |  |  | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-|  | Count |  |  | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
-|  | CountRange |  |  | int型。CountがX、CountRangeがYの場合、X\~(X+Y)体に召喚数をばらつかせる。指定する場合はCountも指定する。 |
-|  | Rotation | Target |  | `"Spawn"`の向き補正をする。Targetを探索し、そのエンティティへの方向に向ける。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  |  | Direction |  | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  |  | Absolute | Horizontal | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  |  | Vertical | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
-|  |  | DirectionRange |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-| "Step" | Direction |  |  | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  | Absolute | Horizontal |  | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical |  | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
-|  | DirectionRange |  |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-|  | Target |  |  | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Speed |  |  | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
-|  | SpeedRange |  |  | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-| "ChangeTurn" | Loop |  |  | 自身のTurnをLoopで指定した数進める。現在のTurnの処理の最後に変更される。  int型の数値で指定する。 |
-|  | Random |  |  | bool型。`true`にすると、自身のTurnを現在のTurn以外からランダムに変更する。ランダムの上限はTurn数10まで。 |
-| "MergeNBT" | NBT |  |  | `data merge entity @s`のように実行される。MergeするNBTを指定する。 |
-| "Teleport" | Target |  |  | Targetを探索し、そのエンティティへテレポートする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Speed |  |  | double型。テレポートする位置を指定する。これを指定しない場合はTargetのエンティティと同じ位置にテレポートする。  Directionの方向に、指定した数値分もしくはブロックに当たるまで進んだ位置にテレポートする。 0.01単位で指定する。 |
-|  | SpeedRange |  |  | dounble型。テレポートする位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-|  | Direction |  |  | 指定方向にMobをテレポートする。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはTargetのエンティティの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  | Absolute | Horizontal |  | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical |  | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
-|  | DirectionRange |  |  | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-|  | Message |  |  | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
-| "Message" | Message |  |  | Jsonテキストを指定する。tellrawとして表示されるデバッグ用スキル。 |
-| "Function" | Tags |  |  | モブのデータファイルの演出コマンドを呼び出す。  Tagsには[データファイルへのパス](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのフォルダ説明)を使用する。  MOB管理シートからもコピーできる。  このスキルを実行時にエンティティが持っているTagsは`mob_data: Tags`に退避させているので、参照や操作をする場合にはこちらを使う。 |
-|  |  |  |  |  |
+| スキル名 | スキルデータ | 子タグ | 孫タグ | 必須or任意 | 内容説明 |
+| ------- | ----------- | ------ | ----- | -------- | -------- |
+| "Kill" |  |  |  | - | Mobをキルする。 |
+| "Spawn" | SpawnEntities |  |  | 必須 | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。 |
+|  | Direction |  |  | 任意 | 指定方向にMobを召喚する。これを指定しない場合はMobと同じ向きに召喚する。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+|  | Absolute | Horizontal |  | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  |  | Vertical |  | 任意 | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
+|  | DirectionRange |  |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+|  | Target |  |  | 任意 | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | Speed |  |  | 任意 | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
+|  | SpeedRange |  |  | 任意  **Speed**が必須 | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+|  | Count |  |  | 任意 | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
+|  | CountRange |  |  | 任意 | int型。CountがX、CountRangeがYの場合、X\~(X+Y)体に召喚数をばらつかせる。指定する場合はCountも指定する。 |
+|  | Rotation | Target |  | 任意 | `"Spawn"`の向き補正をする。Targetを探索し、そのエンティティへの方向に向ける。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  |  | Direction |  | 任意 | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+|  |  | Absolute | Horizontal | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  |  |  | Vertical | 任意 | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
+|  |  | DirectionRange |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| "Step" | Direction |  |  | 任意 | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+|  | Absolute | Horizontal |  | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  |  | Vertical |  | 任意 | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+|  | DirectionRange |  |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+|  | Target |  |  | 任意 | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | Speed |  |  | 任意 | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
+|  | SpeedRange |  |  | 任意  **Speed**が必須 | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+| "ChangeTurn" | Loop |  |  | 任意 | 自身のTurnをLoopで指定した数進める。現在のTurnの処理の最後に変更される。  int型の数値で指定する。 |
+|  | Random |  |  | 任意 | bool型。`true`にすると、自身のTurnを現在のTurn以外からランダムに変更する。ランダムの上限はTurn数10まで。 |
+| "MergeNBT" | NBT |  |  | 必須 | `data merge entity @s`のように実行される。MergeするNBTを指定する。 |
+| "Teleport" | Target |  |  | 必須 | Targetを探索し、そのエンティティへテレポートする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | Speed |  |  | 任意 | double型。テレポートする位置を指定する。これを指定しない場合はTargetのエンティティと同じ位置にテレポートする。  Directionの方向に、指定した数値分もしくはブロックに当たるまで進んだ位置にテレポートする。 0.01単位で指定する。 |
+|  | SpeedRange |  |  | 任意  **Speed**が必須 | dounble型。テレポートする位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+|  | Direction |  |  | 任意 | 指定方向にMobをテレポートする。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはTargetのエンティティの向きの相対向き指定となる。  0.01単位で指定する。 |
+|  | Absolute | Horizontal |  | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  |  | Vertical |  | 任意 | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+|  | DirectionRange |  |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+|  | Message |  |  | 任意 | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
+| "Message" | Message |  |  | 必須 | Jsonテキストを指定する。tellrawとして表示されるデバッグ用スキル。 |
+| "Function" | Tags |  |  | 必須 | モブのデータファイルの演出コマンドを呼び出す。  Tagsには[データファイルへのパス](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのフォルダ説明)を使用する。  MOB管理シートからもコピーできる。  このスキルを実行時にエンティティが持っているTagsは`mob_data: Tags`に退避させているので、参照や操作をする場合にはこちらを使う。 |
+|  |  |  |  |  |  |
 
 
 
