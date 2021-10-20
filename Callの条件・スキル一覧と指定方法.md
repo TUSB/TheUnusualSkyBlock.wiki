@@ -164,6 +164,9 @@ root #List
 ```
 {Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,ArrowRain],Level:1}]],Direction:[0f,-90f],Speed:8d,Rotation:{Direction:[0f,45f],DirectionRange:[360f,0f]}}
 ```
+```
+{Execute:"All",Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[-30f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[-30f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[-15f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[-15f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[0f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[0f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[15f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[15f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[30f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[30f,-5f]}}
+```
 
 * `"Step"`  
 ```
