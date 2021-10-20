@@ -13,6 +13,8 @@
 * [累乗計算](#power)
 * [bit演算](#bit)
 * [テキスト表示](#show_text)
+* [各種取得](#get)  
+  * [特定方向角取得](#angle)
 * [各種セット](#set)
   * [視点ランダム](#random_rotation)  
 * [ターゲット特定](#target)  
@@ -178,6 +180,19 @@ Text : String 表示させる文字列を指定  JSONテキストでもよい
 data modify storage calc: Text set value '{"translate":"TEST"}'
 data modify storage calc: TextLength set value 4
 function calc:show_text/subtitle
+```
+
+## 各種取得
+<a id="get"></a>
+### 特定方向角取得
+<a id="angle"></a>
+* 使用用途  
+asで指定したエンティティが別のエンティティや座標に視線を向けているときのRotationを取得する。  
+取得したデータはストレージの`calc: Rotaion`に記録される。  
+* 使用方法  
+```
+execute as <SourceEntity> at <Destination> run function calc:get/angle
+execute as <SourceEntity> positioned xyz run function calc:get/angle
 ```
 
 ## 各種セット
