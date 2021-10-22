@@ -112,6 +112,14 @@ root #List
 | "Message" | Message |  |  | 必須 | Jsonテキストを指定する。tellrawとして表示されるデバッグ用スキル。 |
 | "Function" | Tags |  |  | 必須 | モブのデータファイルの演出コマンドを呼び出す。  Tagsには[データファイルへのパス](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのフォルダ説明)を使用する。  MOB管理シートからもコピーできる。  このスキルを実行時にエンティティが持っているTagsは`mob_data: Tags`に退避させているので、参照や操作をする場合にはこちらを使う。 |
 | "Casting" |  |  |  | - | スキル使用前の詠唱のような演出を表示する。 |
+| "Damage" | Damage | Physical |  | Damage:必須  Physical:任意 | 他のmobへダメージを与える。  int型。物理ダメージ値を指定する。 |
+|  |  | Fire |  | 任意 | int型。炎属性ダメージ値を指定する。 |
+|  |  | Ice |  | 任意 | int型。氷属性ダメージ値を指定する。 |
+|  |  | Lightning |  | 任意 | int型。雷属性ダメージ値を指定する。 |
+|  |  | Light |  | 任意 | int型。光属性ダメージ値を指定する。 |
+|  |  | Dark |  | 任意 | int型。闇属性ダメージ値を指定する。 |
+|  | Distance | Min |  | 任意 | double型。ダメージを与えるmobの範囲の最小を指定する。0.01単位で指定する。 |
+|  |  | Max |  | 必須 | double型。ダメージを与えるmobの範囲の最大を指定する。0.01単位で指定する。 |
 |  |  |  |  |  |  |
 
 
@@ -208,4 +216,9 @@ root #List
 * `"Casting"`  
 ```
 {Name:"Casting"}
+```
+
+* `Damage`  
+```
+{Name:"Damage",Damage:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Distance:{Min:2.0d,Max:8.0d}}
 ```
