@@ -120,9 +120,9 @@ root #List
 |  |  | Dark |  | 任意 | int型。闇属性ダメージ値を指定する。 |
 |  | Distance | Min |  | 任意 | double型。ダメージを与えるmobの範囲(半径)の最小を指定する。0.01単位で指定する。  これが0または未指定の場合、自身にもダメージが与えられる。 |
 |  |  | Max |  | 必須 | double型。ダメージを与えるmobの範囲(半径)の最大を指定する。0.01単位で指定する。 |
-| "ChangeMove" | Front |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(前後移動)に干渉する。 |
-|  | Side |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Side`の方向(左右移動)に干渉する。 |
-|  | Up |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(上下移動)に干渉する。 |
+| "ChangeMove" | Front |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(前後移動)に干渉する。(+が前方向) |
+|  | Side |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Side`の方向(左右移動)に干渉する。(+が右方向) |
+|  | Up |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(上下移動)に干渉する。(+が上方向) |
 |  |  | Add |  | 任意 | double型。方向の指定に対し加減算を行う。 |
 |  |  | Limit |  | 任意 | double型。`Add`の加減算に対しての制限を指定する。 |
 |  |  | Set |  | 任意 | double型。現在の値を強制的に変更する。 |
