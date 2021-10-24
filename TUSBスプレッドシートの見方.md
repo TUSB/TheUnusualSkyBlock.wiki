@@ -227,8 +227,14 @@ ArmorItemsやHandItemsの指定はここ。
 * SpawnEntities  
 スポーンするモブの指定が出力される。  
 
+* nbt  
+召喚用エンティティに必要なnbtが出力されている。
+
 * Summon  
 スポナーから出るMobのsummonコマンドが出力される。
+
+* egg  
+スポナーから出るMobの卵のgiveコマンドが出力される。
 
 * Spawner  
 スポナー設置のコマンドが出力される。  
