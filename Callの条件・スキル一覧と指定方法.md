@@ -225,7 +225,7 @@ root #List
 {Name:"Casting"}
 ```
 
-* `Damage`  
+* `"Damage"`  
 ```
 {Name:"Damage",Damage:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Distance:{Min:2.0d,Max:8.0d}}
 ```
