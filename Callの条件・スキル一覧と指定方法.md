@@ -229,3 +229,8 @@ root #List
 ```
 {Name:"Damage",Damage:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Distance:{Min:2.0d,Max:8.0d}}
 ```
+
+* `"ChangeMove"`  
+```
+{Name:"ChangeMove",Front:{Set:1d},Side:{Add:0.05d,Limit:0.2d},Up:{Add:-0.1d,Limit:-1d}}
+```
