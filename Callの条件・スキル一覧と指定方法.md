@@ -2,7 +2,7 @@
 Mobが実行できるスキルの一覧と指定方法を説明する。
 
 ## 指定方法
-`AI.Death`,`AI.Time`,`AI.Damage`,`AI.Passenger.Call`,`AI.Turn[].Skill[].Call`で指定する。  
+`AI.Death`,`AI.Time`,`AI.Damage`,`AI.Initial`,`AI.Passenger.Call`,`AI.Turn[].Skill[].Call`で指定する。  
 リスト形式になっており、`Execute`タグでどのように実行させるかを変えられる。10個までスキルを登録できる。
 ```
 root #List
