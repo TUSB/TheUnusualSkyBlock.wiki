@@ -14,6 +14,7 @@ root #List
 　 │   ├ Inverse
 　 │   ├ Logic
 　 │   └ <条件データ>
+　 │     └ <子タグ>
 　 ├ Execute
 　 └ <スキルデータ>
      └ <子タグ>
@@ -64,12 +65,19 @@ root #List
 ## 条件一覧
 条件名とその内容、条件データについてまとめる。
 
-| 条件名 | 条件データ | 子タグ | 内容説明 |
-| ----- | --------- | ------ | ------- |
-| "HasTarget" | Target |  | Targetを探索し、存在する場合成功する。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-| "RandomChance" | Chance |  | スキルを発動する確率を指定する。  double型で0.01単位で指定する。100％成功の場合はChance:1.00dと指定する |
-|  |  |  |  |
-
+| 条件名 | 条件データ | 子タグ | 必須or任意 | 内容説明 |
+| ----- | --------- | ------ | --------- | ------- |
+| "HasTarget" | Target |  | 必須 | Targetを探索し、存在する場合成功する。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+| "RandomChance" | Chance |  | 必須 | スキルを発動する確率を指定する。  double型で0.01単位で指定する。100％成功の場合はChance:1.00dと指定する |
+| "MP" | MP |  | 必須 | 現在のMPをチェックし、指定したMPより多ければ成功する。成功したとき指定したMP分が減少する。  int型。 |
+|  | Percent |  | 任意 | bool型。  `true`のとき、MPの値が%になる。  MPが30の場合、30%以上のMPがあれば成功し、30%のMPが減少する。 |
+| "HP" | HP |  | 必須 | 現在のHPをチェックし、指定したHPより多ければ成功する。成功したとき指定したHP分が減少する。  int型。 |
+|  | Percent |  | 任意 | bool型。  `true`のとき、HPの値が%になる。  HPが30の場合、30%以上のHPがあれば成功し、30%のHPが減少する。 |
+| "MinMP" | MP |  | 必須 | 現在のMPをチェックし、指定したMPより多ければ成功する。  int型。 |
+|  | Percent |  | 任意 | bool型。  `true`のとき、MPの値が%になる。  MPが30の場合、30%以上のMPがあれば成功する。 |
+| "MinHP" | HP |  | 必須 | 現在のHPをチェックし、指定したHPより多ければ成功する。  int型。 |
+|  | Percent |  | 任意 | bool型。  `true`のとき、HPの値が%になる。  HPが30の場合、30%以上のHPがあれば成功する。 |
+|  |  |  |  |  |
 ## スキル一覧
 スキル名とその内容、スキルデータについてまとめる。
 
@@ -151,13 +159,38 @@ root #List
 `Call`に記述する例をまとめる。  
 シートに直接コピペすることができます。
 
-* `スキル共通`  
+### Condition,CallSkill全部乗せ  
 ```
-{Execute:"All",Name:"ChangeTurn",Random:true,Condition:[{Name:"HasTarget",Logic:"OR",Target:{Look:"player",Radius:32},Inverse:true}},{Name:"RandomChance",Chance:0.45d}],{Name:"Kill",Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
+{Execute:"All",Name:"ChangeTurn",Random:true,Condition:[{Name:"HasTarget",Logic:"OR",Target:{Look:"player",Radius:32},Inverse:true},{Name:"RandomChance",Chance:0.45d}]},{Name:"Kill",Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
 ```
 ```
 {Execute:"Random",Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Condition:[{Name:"HasTarget",Logic:"AND",Target:{Look:"player",Radius:16}},{Name:"RandomChance",Chance:0.75d,Inverse:true}]},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction:[0.0f,-90.0f],Speed:0.8d,Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
 ```
+
+### Condtion
+
+* `Target`  
+```
+{Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}],Name:"ChangeTurn",Random:true}
+```
+
+* `RandomChance`  
+```
+{Condition:[{Name:"RandomChance",Chance:0.45d}],Name:"ChangeTurn",Random:true}
+```
+
+* `MP`,`HP`,`MinMP`,`MinHP`  
+```
+{Condition:[{Name:"MP",MP:10}],Name:"ChangeTurn",Random:true}
+```
+```
+{Condition:[{Name:"HP",HP:10,Percent:true}],Name:"ChangeTurn",Random:true}
+```
+```
+{Condition:[{Name:"MinMP",MP:75,Percent:1b,Inverse:1b,Logic:"AND"},{Name:"MP",MP:5}],Name:"Step",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:0.3d,SpeedRange:0.2d}
+```
+
+### CallSkill
 
 * `"Kill"`  
 ```
