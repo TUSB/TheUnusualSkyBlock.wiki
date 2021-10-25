@@ -185,8 +185,11 @@ Mobの英名を記述する。
 モブに付与するNBTを記述する。  
 CustomNameやPortalCooldownの指定はここ。
 
+* DeathLootTable  
+モブの[DeathLootTable](https://github.com/TUSB/TheUnusualSkyBlock/wiki/LootTable)を指定する。
+
 * 見た目  
-モブの見た目NBTを記述する。
+モブの見た目NBTを記述する。  
 ArmorItemsやHandItemsの指定はここ。  
 
 * モブ  
