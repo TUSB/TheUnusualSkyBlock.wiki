@@ -132,10 +132,10 @@ root #List
 | "ChangeMove" | Front |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(前後移動)に干渉する。(+が前方向) |
 |  | Side |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Side`の方向(左右移動)に干渉する。(+が右方向) |
 |  | Up |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(上下移動)に干渉する。(+が上方向) |
-|  |  | Add |  | 任意 | double型。方向の指定に対し加減算を行う。 |
-|  |  | Limit |  | 任意 | double型。`Add`の加減算に対しての制限を指定する。 |
-|  |  | Set |  | 任意 | double型。現在の値を強制的に変更する。 |
-|  |  | Range |  | 任意 | double型。 AddやSetの値のばらつき度を指定する。  Add・SetがX、RangeがYの場合、X~(X+Y)となる。 |
+|  | ↑ | Add |  | 任意 | double型。方向の指定に対し加減算を行う。 |
+|  | ↑ | Limit |  | 任意 | double型。`Add`の加減算に対しての制限を指定する。 |
+|  | ↑ | Set |  | 任意 | double型。現在の値を強制的に変更する。 |
+|  | ↑ | Range |  | 任意 | double型。 AddやSetの値のばらつき度を指定する。  Add・SetがX、RangeがYの場合、X~(X+Y)となる。 |
 |  |  |  |  |  |  |
 | スキル名 | スキルデータ | 子タグ | 孫タグ | 必須or任意 | 内容説明 |
 
