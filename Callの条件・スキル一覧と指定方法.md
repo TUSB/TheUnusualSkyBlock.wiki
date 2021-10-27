@@ -68,6 +68,7 @@ root #List
 | 条件名 | 条件データ | 子タグ | 必須or任意 | 内容説明 |
 | ----- | --------- | ------ | --------- | ------- |
 | "HasTarget" | Target |  | 必須 | Targetを探索し、存在する場合成功する。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | Half |  | 任意 | Target(0-0-0-0-1)の位置を確認し、条件に合っていれば成功する。`"up"`,`"down"`,`"front"`,`"back"`が有効。`"up"`は、Mobの上(仰角5°以上)。`"down"`は、Mobの下(仰角5°以上)。`"front`"は、Mobの前方。`"back"`は、Mobの後方を確認する。 |
 | "RandomChance" | Chance |  | 必須 | スキルを発動する確率を指定する。  double型で0.01単位で指定する。100％成功の場合はChance:1.00dと指定する |
 | "MP" | MP |  | 必須 | 現在のMPをチェックし、指定したMPより多ければ成功する。成功したとき指定したMP分が減少する。  int型。 |
 |  | Percent |  | 任意 | bool型。  `true`のとき、MPの値が%になる。  MPが30の場合、30%以上のMPがあれば成功し、30%のMPが減少する。 |
