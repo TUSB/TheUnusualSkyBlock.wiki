@@ -183,7 +183,11 @@ Mobの英名を記述する。
 
 * べース  
 モブに付与するNBTを記述する。  
-CustomNameやPortalCooldownの指定はここ。
+CustomNameやポーションのエフェクトの指定はここ。
+
+* PortalCooldown  
+PortalCooldownの値を記述する。  
+ここを書くと`CooldownRequired`タグが付与される。
 
 * DeathLootTable  
 モブの[DeathLootTable](https://github.com/TUSB/TheUnusualSkyBlock/wiki/LootTable)を指定する。
