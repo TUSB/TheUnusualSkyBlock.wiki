@@ -2,7 +2,7 @@
 Mobが実行できるスキルの一覧と指定方法を説明する。
 
 ## 指定方法
-`AI.Death`,`AI.Time`,`AI.Damage`,`AI.Initial`,`AI.Passenger.Call`,`AI.Turn[].Skill[].Call`で指定する。  
+`AI.Death`,`AI.Time`,`AI.Damage`,`AI.Initial`,`AI.Attack`,`AI.Passenger.Call`,`AI.Turn[].Skill[].Call`で指定する。  
 リスト形式になっており、`Execute`タグでどのように実行させるかを変えられる。10個までスキルを登録できる。
 ```
 root #List
@@ -16,6 +16,7 @@ root #List
 　 │   └ <条件データ>
 　 │     └ <子タグ>
 　 ├ Execute
+　 ├ (Position)
 　 └ <スキルデータ>
      └ <子タグ>
        └ <孫タグ>
@@ -52,6 +53,12 @@ root #List
 `"All"`の場合、リストの中のスキルを[0]から順番に同時に実行する。  
 `"Random"`の場合、リストの中のスキルをランダムに1つ選択し実行する。  
 未指定の場合、リストの中にスキルがいくつあっても[0]のもののみが実行される。
+
+#### ・`Position`
+`AI.Attack`のトリガーにのみ使える。  
+`Call[0]`のスキルにのみ使用する。  
+未指定の場合、攻撃を受けたプレイヤーの位置を実行位置にする。  
+`"Source"`の場合、近接なら攻撃を与えたMobが実行位置に、遠距離なら投てき物を召喚したMobが実行位置になる。
 
 #### ・`<スキルデータ>`
 実行するスキルのデータを追加する。
