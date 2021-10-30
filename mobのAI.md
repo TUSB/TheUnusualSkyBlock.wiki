@@ -8,6 +8,7 @@ AI
 ┣ Time
 ┣ Damage
 ┣ Initial
+┣ Attack
 ┣ Passenger
 ┃ ┣ Type
 ┃ ┣ Check
@@ -63,6 +64,9 @@ AI
 #### ・`Initial`
 任意。`CallOnInit`タグの付与が必要。Mobが召喚したときに実行されるスキルを指定する。  
 [[Callの条件・スキル一覧と指定方法]]
+
+#### ・`Attack`
+任意。`CallOnAttack`タグの付与が必要。Mobがプレイヤーに直接攻撃したとき、Mobが投てきしたエンティティ(撃った矢など)がプレイヤーに当たったときに実行されるスキルを指定する。
 
 ---
 
