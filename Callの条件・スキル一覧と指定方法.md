@@ -199,6 +199,67 @@ root #List
 {Condition:[{Name:"MinMP",MP:75,Percent:1b,Inverse:1b,Logic:"AND"},{Name:"MP",MP:5}],Name:"Step",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:0.3d,SpeedRange:0.2d}
 ```
 
+* Condition MP 基本編
+
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinMP",MP:5}]}
+```
+**MPが5以上あれば、実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MP",MP:5}]}
+```
+**MPが5以上あれば、MP5消費して実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MP",MP:25,Percent:true}]}
+```
+**MPが25%以上あれば、MP25%消費して実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinMP",MP:75,Percent:true,Inverse:true},{Name:"MP",MP:5}]}
+```
+**MPが75%以下の時、MP5消費して実行。**
+
+
+
+* Condition HP 基本編
+
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinHP",HP:10}]}
+```
+**HPが10以上あれば、実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"HP",HP:10}]}
+```
+**HPが10以上あれば、HP10消費して実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"HP",HP:50,Percent:true}]}
+```
+**HPが50%以上あれば、HP50%消費して実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinHP",HP:40,Percent:true,Inverse:true},{Name:"HP",HP:10}]}
+```
+**HPが40%以下の時、HP10消費して実行。**
+
+
+
+* Condition HPMP 混成応用編
+
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinHP",HP:50,Percent:true,Inverse:true},{Name:"MP",MP:5},{Name:"HP",HP:-30}]}
+```
+**HPが50%以下の時、MP5消費し、HPを30回復して実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinMP",MP:5,Percent:true,Inverse:true},{Name:"MinHP",HP:50,Percent:true},{Name:"HP",HP:30},{Name:"HP",HP:-200}]}
+```
+**MPが5%以下で、HPが50%以上の時、HP30消費し、MPを200回復して実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinMP",MP:20,Percent:true,Inverse:true},{Name:"MinHP",HP:20,Percent:true,Inverse:true},{Name:"MP",MP:19,Percent:true},{Name:"HP",HP:19,Percent:true}]}
+```
+**MP、HPが20%以下である時、MP、HP19%消費して実行。**
+```
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"MinMP",MP:100,Percent:true},{Name:"MP",MP:100,Percent:true}]}
+```
+**MPが100%以上の時、MP100%消費して実行。**
+
 ### CallSkill
 
 * `"Kill"`  
