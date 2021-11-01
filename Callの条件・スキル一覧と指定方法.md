@@ -92,7 +92,7 @@ root #List
 | スキル名 | スキルデータ | 子タグ | 孫タグ | 必須or任意 | 内容説明 |
 | ------- | ----------- | ------ | ----- | -------- | -------- |
 | "Kill" |  |  |  | - | Mobをキルする。 |
-| "Spawn" | SpawnEntities |  |  | 必須 | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。 |
+| "Spawn" | SpawnEntities |  |  | 必須 | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。  召喚されるMobのレベルは召喚したMobのレベルと同じになる。 |
 |  | Direction |  |  | 任意 | 指定方向にMobを召喚する。これを指定しない場合はMobと同じ向きに召喚する。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
 |  | Absolute | Horizontal |  | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  |  | Vertical |  | 任意 | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
