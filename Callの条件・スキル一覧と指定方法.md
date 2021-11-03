@@ -72,81 +72,207 @@ root #List
 ## 条件一覧
 条件名とその内容、条件データについてまとめる。
 
-| 条件名 | 条件データ | 子タグ | 必須or任意 | 内容説明 |
-| ----- | --------- | ------ | --------- | ------- |
-| "HasTarget" | Target |  | 必須 | Targetを探索し、存在する場合成功する。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Half |  | 任意 | Target(0-0-0-0-1)の位置を確認し、条件に合っていれば成功する。`"up"`,`"down"`,`"front"`,`"back"`が有効。`"up"`は、Mobの上(仰角5°以上)。`"down"`は、Mobの下(仰角5°以上)。`"front`"は、Mobの前方。`"back"`は、Mobの後方を確認する。 |
-| "RandomChance" | Chance |  | 必須 | スキルを発動する確率を指定する。  double型で0.01単位で指定する。100％成功の場合はChance:1.00dと指定する |
-| "MP" | MP |  | 必須 | 現在のMPをチェックし、指定したMPより多ければ成功する。成功したとき指定したMP分が減少する。  int型。 |
-|  | Percent |  | 任意 | bool型。  `true`のとき、MPの値が%になる。  MPが30の場合、30%以上のMPがあれば成功し、30%のMPが減少する。 |
-| "HP" | HP |  | 必須 | 現在のHPをチェックし、指定したHPより多ければ成功する。成功したとき指定したHP分が減少する。  int型。 |
-|  | Percent |  | 任意 | bool型。  `true`のとき、HPの値が%になる。  HPが30の場合、30%以上のHPがあれば成功し、30%のHPが減少する。 |
-| "MinMP" | MP |  | 必須 | 現在のMPをチェックし、指定したMPより多ければ成功する。  int型。 |
-|  | Percent |  | 任意 | bool型。  `true`のとき、MPの値が%になる。  MPが30の場合、30%以上のMPがあれば成功する。 |
-| "MinHP" | HP |  | 必須 | 現在のHPをチェックし、指定したHPより多ければ成功する。  int型。 |
-|  | Percent |  | 任意 | bool型。  `true`のとき、HPの値が%になる。  HPが30の場合、30%以上のHPがあれば成功する。 |
-|  |  |  |  |  |
+#### "HasTarget"
+Targetを探索し、存在する場合成功する。  
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Target |  | ○ | [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+| Half |  | × | Target(0-0-0-0-1)の位置を確認し、条件に合っていれば成功する。`"up"`,`"down"`,`"front"`,`"back"`が有効。`"up"`は、Mobの上(仰角5°以上)。`"down"`は、Mobの下(仰角5°以上)。`"front`"は、Mobの前方。`"back"`は、Mobの後方を確認する。 |
+
+#### "RandomChance"
+スキルを発動する確率を指定する。  
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Chance |  | ○ | double型で0.01単位で指定する。100％成功の場合はChance:1.00dと指定する |
+
+#### "MP"
+現在のMPをチェックし、指定したMPより多ければ成功する。成功したとき指定したMP分が減少する。  
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| MP |  | ○ | int型。  必要・消費MPを指定する。 |
+| Percent |  | × | bool型。  `true`のとき、MPの値が%になる。  MPが30の場合、30%以上のMPがあれば成功し、30%のMPが減少する。 |
+
+#### "HP"
+現在のHPをチェックし、指定したHPより多ければ成功する。成功したとき指定したHP分が減少する。  
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| HP |  | ○ | int型。  必要・消費HPを指定する。 |
+| Percent |  | × | bool型。  `true`のとき、HPの値が%になる。  HPが30の場合、30%以上のHPがあれば成功し、30%のHPが減少する。 |
+
+#### "MinMP"
+現在のMPをチェックし、指定したMPより多ければ成功する。  
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| MP |  | ○ | int型。  必要MPを指定する。 |
+| Percent |  | × | bool型。  `true`のとき、MPの値が%になる。  MPが30の場合、30%以上のMPがあれば成功する。 |
+
+#### "MinHP"
+現在のHPをチェックし、指定したHPより多ければ成功する。  
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| HP |  | ○ | int型。  必要HPを指定する。 |
+| Percent |  | × | bool型。  `true`のとき、HPの値が%になる。  HPが30の場合、30%以上のHPがあれば成功する。 |
+
+<details>
+  <summary>テンプレート</summary>
+
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+|  |  |  |  |
+
+</details>
+
 ## スキル一覧
 スキル名とその内容、スキルデータについてまとめる。
 
-| スキル名 | スキルデータ | 子タグ | 孫タグ | 必須or任意 | 内容説明 |
-| ------- | ----------- | ------ | ----- | -------- | -------- |
-| "Kill" |  |  |  | - | Mobをキルする。 |
-| "Spawn" | SpawnEntities |  |  | 必須 | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。  召喚されるMobのレベルは召喚したMobのレベルと同じになる。 |
-|  | Direction |  |  | 任意 | 指定方向にMobを召喚する。これを指定しない場合はMobと同じ向きに召喚する。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  | Absolute | Horizontal |  | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical |  | 任意 | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
-|  | DirectionRange |  |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-|  | Target |  |  | 任意 | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Speed |  |  | 任意 | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
-|  | SpeedRange |  |  | 任意  **Speed**が必須 | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-|  | Count |  |  | 任意 | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
-|  | CountRange |  |  | 任意 | int型。CountがX、CountRangeがYの場合、X\~(X+Y)体に召喚数をばらつかせる。指定する場合はCountも指定する。 |
-|  | Rotation | Target |  | 任意 | `"Spawn"`の向き補正をする。Targetを探索し、そのエンティティへの方向に向ける。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  |  | Direction |  | 任意 | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  |  | Absolute | Horizontal | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  |  | Vertical | 任意 | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
-|  |  | DirectionRange |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-| "Step" | Direction |  |  | 任意 | 指定方向に指定速度でMobを飛ばす。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  | Absolute | Horizontal |  | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical |  | 任意 | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
-|  | DirectionRange |  |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-|  | Target |  |  | 任意 | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Speed |  |  | 任意 | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
-|  | SpeedRange |  |  | 任意  **Speed**が必須 | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-| "ChangeTurn" | Loop |  |  | 任意 | 自身のTurnをLoopで指定した数進める。現在のTurnの処理の最後に変更される。  int型の数値で指定する。 |
-|  | Random |  |  | 任意 | bool型。`true`にすると、自身のTurnを現在のTurn以外からランダムに変更する。ランダムの上限はTurn数10まで。 |
-| "MergeNBT" | NBT |  |  | 必須 | `data merge entity @s`のように実行される。MergeするNBTを指定する。 |
-| "Teleport" | Target |  |  | 必須 | Targetを探索し、そのエンティティへテレポートする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Speed |  |  | 任意 | double型。テレポートする位置を指定する。これを指定しない場合はTargetのエンティティと同じ位置にテレポートする。  Directionの方向に、指定した数値分もしくはブロックに当たるまで進んだ位置にテレポートする。 0.01単位で指定する。 |
-|  | SpeedRange |  |  | 任意  **Speed**が必須 | dounble型。テレポートする位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-|  | Direction |  |  | 任意 | 指定方向にMobをテレポートする。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはTargetのエンティティの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  | Absolute | Horizontal |  | 任意 | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical |  | 任意 | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
-|  | DirectionRange |  |  | 任意  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-|  | Message |  |  | 任意 | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
-| "Message" | Message |  |  | 必須 | Jsonテキストを指定する。tellrawとして表示されるデバッグ用スキル。 |
-| "Function" | Tags |  |  | 必須 | モブのデータファイルの演出コマンドを呼び出す。  Tagsには[データファイルへのパス](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのフォルダ説明)を使用する。  MOB管理シートからもコピーできる。  このスキルを実行時にエンティティが持っているTagsは`mob_data: Tags`に退避させているので、参照や操作をする場合にはこちらを使う。 |
-| "Casting" |  |  |  | - | スキル使用前の詠唱のような演出を表示する。 |
-| "Damage" | Damage | Physical |  | Damage:必須  Physical:任意 | 他のmobへダメージを与える。  int型。物理ダメージ値を指定する。 |
-|  |  | Fire |  | 任意 | int型。炎属性ダメージ値を指定する。 |
-|  |  | Ice |  | 任意 | int型。氷属性ダメージ値を指定する。 |
-|  |  | Lightning |  | 任意 | int型。雷属性ダメージ値を指定する。 |
-|  |  | Light |  | 任意 | int型。光属性ダメージ値を指定する。 |
-|  |  | Dark |  | 任意 | int型。闇属性ダメージ値を指定する。 |
-|  | Distance | Min |  | 任意 | double型。ダメージを与えるmobの範囲(半径)の最小を指定する。0.01単位で指定する。  これが0または未指定の場合、自身にもダメージが与えられる。 |
-|  |  | Max |  | 必須 | double型。ダメージを与えるmobの範囲(半径)の最大を指定する。0.01単位で指定する。 |
-| "ChangeMove" | Front |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(前後移動)に干渉する。(+が前方向) |
-|  | Side |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Side`の方向(左右移動)に干渉する。(+が右方向) |
-|  | Up |  |  | 任意 | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(上下移動)に干渉する。(+が上方向) |
-|  | ↑ | Add |  | 任意 | double型。方向の指定に対し加減算を行う。 |
-|  | ↑ | Limit |  | 任意 | double型。`Add`の加減算に対しての制限を指定する。 |
-|  | ↑ | Set |  | 任意 | double型。現在の値を強制的に変更する。 |
-|  | ↑ | Range |  | 任意 | double型。 AddやSetの値のばらつき度を指定する。  Add・SetがX、RangeがYの場合、X~(X+Y)となる。 |
-|  |  |  |  |  |  |
-| スキル名 | スキルデータ | 子タグ | 孫タグ | 必須or任意 | 内容説明 |
+#### "Kill"
+Mobをキルする。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+|  |  |  | - |  |
 
+#### "Spawn"
+モブを召喚する。  
+<details>
+  <summary>長いので圧縮</summary>
 
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| SpawnEntities |  |  | ○ | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。  召喚されるMobのレベルは召喚したMobのレベルと同じになる。 |
+| Direction |  |  | × | 指定方向にMobを召喚する。これを指定しない場合はMobと同じ向きに召喚する。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+| Absolute | Horizontal |  | × | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  | Vertical |  | × | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
+| DirectionRange |  |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| Target |  |  | × | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+| Speed |  |  | × | double型。召喚する位置を指定する。Directionの方向に、指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
+| SpeedRange |  |  | ×  **Speed**が必須 | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+| Count |  |  | × | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
+| CountRange |  |  | × | int型。CountがX、CountRangeがYの場合、X\~(X+Y)体に召喚数をばらつかせる。指定する場合はCountも指定する。 |
+| Rotation | Target |  | × | `"Spawn"`の向き補正をする。Targetを探索し、そのエンティティへの方向に向ける。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+|  | Direction |  | × | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+|  | Absolute | Horizontal | × | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  |  | Vertical | × | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
+|  | DirectionRange |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+
+</details>
+
+#### "Step"
+指定方向に指定速度でMobを飛ばす。
+<details>
+  <summary>長いので圧縮</summary>
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Direction |  |  | × | floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+| Absolute | Horizontal |  | × | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  | Vertical |  | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+| DirectionRange |  |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| Target |  |  | × | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+| Speed |  |  | × | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
+| SpeedRange |  |  | ×  **Speed**が必須 | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+
+</details>
+
+#### "ChangeTurn"
+自身のAI行動パターン(Turn)を変更する。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Loop |  |  | × | 自身のTurnをLoopで指定した数進める。現在のTurnの処理の最後に変更される。  int型の数値で指定する。 |
+| Random |  |  | × | bool型。`true`の場合、自身のTurnを現在のTurn以外からランダムに変更する。ランダムの上限はTurn数10まで。 |
+
+#### "MergeNBT"
+`data merge entity @s`のように実行される。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| NBT |  |  | ○ | MergeするNBTを指定する。 |
+
+#### "Teleport"
+Targetを探索し、そのエンティティへテレポートする。
+<details>
+  <summary>長いので圧縮</summary>
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Target |  |  | ○ | [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+| Speed |  |  | × | double型。テレポートする位置を指定する。これを指定しない場合はTargetのエンティティと同じ位置にテレポートする。  Directionの方向に、指定した数値分もしくはブロックに当たるまで進んだ位置にテレポートする。 0.01単位で指定する。 |
+| SpeedRange |  |  | ×  **Speed**が必須 | dounble型。テレポートする位置のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+| Direction |  |  | × | 指定方向にMobをテレポートする。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはTargetのエンティティの向きの相対向き指定となる。  0.01単位で指定する。 |
+| Absolute | Horizontal |  | × | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  | Vertical |  | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+| DirectionRange |  |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| Message |  |  | × | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
+</details>
+
+#### "Message"
+tellrawで指定したJsonテキストを表示する。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Message |  |  | ○ | Jsonテキストを指定する。 |
+
+#### "Function"
+モブのデータファイルの演出コマンドを呼び出す。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Tags |  |  | ○ | Tagsには[データファイルへのパス](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのフォルダ説明)を使用する。  MOB管理シートからもコピーできる。  このスキルを実行時にエンティティが持っているTagsは`mob_data: Tags`に退避させているので、参照や操作をする場合にはこちらを使う。 |
+
+#### "Casting"
+スキル使用前の詠唱のような演出を表示する。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+|  |  |  | - |  |
+
+#### "Damage"
+Mobやプレイヤーにダメージを与える。  
+<details>
+  <summary>長いので圧縮</summary>
+
+プレイヤーへはChenCMD氏の[MCCMD-ScoreDamage](https://github.com/ChenCMD/MCCMD-ScoreDamage)を使用する。  
+`Player`の中のデータについては[こちら](https://github.com/ChenCMD/MCCMD-ScoreDamage#細かく条件を決めてダメージを与えたい)も参照。
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Mob | Physical |  | Mob:×  Physical:× | Mobへダメージを与える。  int型。物理ダメージ値を指定する。 |
+|  | Fire |  | × | int型。炎属性ダメージ値を指定する。 |
+|  | Ice |  | × | int型。氷属性ダメージ値を指定する。 |
+|  | Lightning |  | × | int型。雷属性ダメージ値を指定する。 |
+|  | Light |  | × | int型。光属性ダメージ値を指定する。 |
+|  | Dark |  | × | int型。闇属性ダメージ値を指定する。 |
+| Player | Damage |  | × | プレイヤーへダメージを与える。  double型。  指定しない場合、自身の魔法攻撃力の値になる。 |
+|  | EPF |  | × | int型。  軽減効果のある[エンチャントプロテクションファクター](https://minecraft.gamepedia.com/Armor#Enchantments)の合計値を指定する。 |
+|  | DamageType |  | × | List型  `EPF`が未指定もしくは0未満の場合、プレイヤーのどののエンチャントを参照してEPFを自動取得するか指定する。デフォルトは`"Global"`  `"Global"`:ダメージ軽減 `"Fire"`:火炎耐性 `"Blast"`:爆発耐性 `"Projectile"`:飛び道具耐性 `"Fall"`:落下耐性 |
+|  | DisableParticle |  | × | bool型。  `true`の場合、パーティクルを表示する。 |
+|  | BypassArmor |  | × | `true`の場合、防御力/防具強度を無視する。 |
+|  | BypassResistance |  | × | bool型。  `true`の場合、耐性エフェクトを無視する。 |
+| Distance | Min |  | × | double型。ダメージを与える範囲(半径)の最小を指定する。0.01単位で指定する。  これが0または未指定の場合、自身にもダメージが与えられる。 |
+|  | Max |  | ○ | double型。ダメージを与えるエンティティの範囲(半径)の最大を指定する。0.01単位で指定する。  最大距離は128m。 |
+
+</details>
+
+#### "ChangeMove"
+自身の`Turn[0].Move`の値を変更する。
+<details>
+  <summary>長いので圧縮</summary>
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Front |  |  | × | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(前後移動)に干渉する。(+が前方向) |
+| Side |  |  | × | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Side`の方向(左右移動)に干渉する。(+が右方向) |
+| Up |  |  | × | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(上下移動)に干渉する。(+が上方向) |
+| ↑ | Add |  | × | double型。方向の指定に対し加減算を行う。 |
+| ↑ | Limit |  | × | double型。`Add`の加減算に対しての制限を指定する。 |
+| ↑ | Set |  | × | double型。現在の値を強制的に変更する。 |
+| ↑ | Range |  | × | double型。 AddやSetの値のばらつき度を指定する。  Add・SetがX、RangeがYの場合、X~(X+Y)となる。 |
+
+</details>
+
+<details>
+  <summary>テンプレート</summary>
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+|  |  |  |  |  |
+
+</details>
 
 ## おさらいとまとめ
 
@@ -330,7 +456,13 @@ root #List
 
 * `"Damage"`  
 ```
-{Name:"Damage",Damage:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Distance:{Min:2.0d,Max:8.0d}}
+{Name:"Damage",Mob:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Distance:{Min:2.0d,Max:8.0d}}
+```
+```
+{Name:"Damage",Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false},Distance:{Min:2.0d,Max:8.0d}}
+```
+```
+{Name:"Damage",Mob:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false},Distance:{Min:2.0d,Max:8.0d}}
 ```
 
 * `"ChangeMove"`  
