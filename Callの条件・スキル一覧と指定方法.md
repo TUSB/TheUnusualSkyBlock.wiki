@@ -320,6 +320,9 @@ Mobやプレイヤーにダメージを与える。
 ```
 
 * `MP`,`HP`,`MinMP`,`MinHP`  
+<details>
+  <summary>長いので圧縮</summary>
+
 ```
 {Condition:[{Name:"MP",MP:10}],Name:"ChangeTurn",Random:true}
 ```
@@ -390,6 +393,16 @@ Mobやプレイヤーにダメージを与える。
 {Name:"ChangeTurn",Random:true,Condition:[{Name:"MinMP",MP:100,Percent:true},{Name:"MP",MP:100,Percent:true}]}
 ```
 **MPが100%以上の時、MP100%消費して実行。**
+
+</details>
+
+* `"CheckNBT"`  
+```
+{Name:"CheckNBT",NBT:{OnGround:1b}}
+```
+```
+{Name:"CheckNBT",NBT:{Tags:[A]}}
+```
 
 ### CallSkill
 
