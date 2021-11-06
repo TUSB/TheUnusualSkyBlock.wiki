@@ -292,9 +292,28 @@ MobのAIを変更する。
 
 #### "ChangeState"
 Mobのステータスを変更する。  
+<details>
+  <summary>長いので圧縮</summary>
+
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
-|  |  |  |  |  |
+| Level |  |  | × | Mobのレベルを変更する。  変更した場合、ステータスもそのレベルで計算される値に変更される。 |
+| ElementFire |  |  | × | 炎属性の耐性値を変更する。 |
+| ElementIce |  |  | × | 氷属性の耐性値を変更する。 |
+| ElementLightning |  |  | × | 雷属性の耐性値を変更する。 |
+| ElementLight |  |  | × | 光属性の耐性値を変更する。 |
+| ElementDark |  |  | × | 闇属性の耐性値を変更する。 |
+| HP |  |  | × | 最大HPの基礎値を指定する。  現在HPも合わせて変化する。 |
+| MP |  |  | × | 最大MPの基礎値を指定する。  現在MPも合わせて変化する。 |
+| Attack |  |  | × | 攻撃力の基礎値を指定する。 |
+| Defence |  |  | × | 攻撃力の基礎値を指定する。 |
+| SpecialAttack |  |  | × | 攻撃力の基礎値を指定する。 |
+| SpecialDefence |  |  | × | 攻撃力の基礎値を指定する。 |
+| ↑ | Set |  | × | int型。  指定した値に変更 |
+| ↑ | Add |  | × | int型。  指定した値をだけ加算する。 |
+| ↑ | Limit |  | × | 値の上限・下限を指定する。 |
+
+</details>
 
 <details>
   <summary>テンプレート</summary>
@@ -522,4 +541,9 @@ CallDamageに指定
 * `"ChangeAI"`
 ```
 {Name:"ChangeAI",Death:[],Time:[],Damage:[],Attack:[],Passenger:[]}
+```
+
+* `"ChangeState"`  
+```
+{Name:"ChangeState",ElementIce:{Set:70},SpecialAttack:{Add:15,Limit:60}}
 ```
