@@ -17,6 +17,7 @@ root #List
 　 │     └ <子タグ>
 　 ├ Execute
 　 ├ (Position)
+　 ├ (Element)
 　 └ <スキルデータ>
      └ <子タグ>
        └ <孫タグ>
@@ -50,9 +51,8 @@ root #List
 
 #### ・`Execute`
 `Call[0]`のスキルにのみ使用する。  
-`"All"`の場合、リストの中のスキルを[0]から順番に同時に実行する。  
+未指定の場合、リストの中のスキルを[0]から順番に同時に実行する。  
 `"Random"`の場合、リストの中のスキルをランダムに1つ選択し実行する。  
-未指定の場合、`"All"`になる。
 
 #### ・`Position`
 `AI.Attack`のトリガーにのみ使える。  
@@ -278,6 +278,24 @@ Mobやプレイヤーにダメージを与える。
 
 </details>
 
+
+#### "ChangeAI"
+MobのAIを変更する。  
+変更可能なトリガーは`Death`,`Time`,`Damage`,`Attack`,`Passenger`
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Death |  |  | × | List型。  変更する`Death`のスキルの内容を記述する。 |
+| Time |  |  | × | List型。  変更する`Time`のスキルの内容を記述する。 |
+| Damage |  |  | × | List型。  変更する`Damage`のスキルの内容を記述する。 |
+| Attack |  |  | × | List型。  変更する`Attack`のスキルの内容を記述する。 |
+| Passenger |  |  | × | List型。  変更する`Passenger`のスキルの内容を記述する。 |
+
+#### "ChangeState"
+Mobのステータスを変更する。  
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+|  |  |  |  |  |
+
 <details>
   <summary>テンプレート</summary>
 
@@ -309,10 +327,14 @@ Mobやプレイヤーにダメージを与える。
 
 ### Condition,CallSkill全部乗せ  
 ```
-{Execute:"All",Name:"ChangeTurn",Random:true,Condition:[{Name:"HasTarget",Logic:"OR",Target:{Look:"player",Radius:32},Inverse:true},{Name:"RandomChance",Chance:0.45d}]},{Name:"Kill",Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
+{Name:"ChangeTurn",Random:true,Condition:[{Name:"HasTarget",Logic:"OR",Target:{Look:"player",Radius:32},Inverse:true},{Name:"RandomChance",Chance:0.45d}]},{Name:"Kill",Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:10}]]}
 ```
 ```
 {Execute:"Random",Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d,Condition:[{Name:"HasTarget",Logic:"AND",Target:{Look:"player",Radius:16}},{Name:"RandomChance",Chance:0.75d,Inverse:true}]},{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Other,Blow,Bullet,LatticeBullet],Level:1}]],Direction:[0.0f,-90.0f],Speed:0.8d,Condition:[{Name:"RandomChance",Chance:0.45d}]},{Name:"MergeNBT",NBT:{CutomName:'{"translate":"もう怒ったぞー！"}',CustomNameVisible:true}}
+```
+CallDamageに指定
+```
+{Element:[Fire,Light],Name:"Teleport",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}
 ```
 
 ### Condtion
@@ -412,6 +434,7 @@ Mobやプレイヤーにダメージを与える。
 {Name:"CheckNBT",NBT:{Tags:[A]}}
 ```
 
+
 ### CallSkill
 
 * `"Kill"`  
@@ -494,4 +517,9 @@ Mobやプレイヤーにダメージを与える。
 * `"ChangeMove"`  
 ```
 {Name:"ChangeMove",Front:{Set:1d},Side:{Add:0.05d,Limit:0.2d},Up:{Add:-0.1d,Limit:-1d}}
+```
+
+* `"ChangeAI"`
+```
+{Name:"ChangeAI",Death:[],Time:[],Damage:[],Attack:[],Passenger:[]}
 ```
