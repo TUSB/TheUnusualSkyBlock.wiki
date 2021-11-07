@@ -256,6 +256,7 @@ Mobやプレイヤーにダメージを与える。
 |  | DisableParticle |  | × | bool型。  `true`の場合、パーティクルを表示する。 |
 |  | BypassArmor |  | × | `true`の場合、防御力/防具強度を無視する。 |
 |  | BypassResistance |  | × | bool型。  `true`の場合、耐性エフェクトを無視する。 |
+| AEC |  |  | × | ダメージを与えたエンティティの位置に`AEC`を召喚する。  召喚するAECのNBTを指定する。 |
 | Distance | Min |  | × | double型。ダメージを与える範囲(半径)の最小を指定する。0.01単位で指定する。  これが0または未指定の場合、自身にもダメージが与えられる。 |
 |  | Max |  | ○ | double型。ダメージを与えるエンティティの範囲(半径)の最大を指定する。0.01単位で指定する。  最大距離は128m。 |
 
@@ -290,7 +291,7 @@ MobのAIを変更する。
 | Attack |  |  | × | List型。  変更する`Attack`のスキルの内容を記述する。 |
 | Passenger |  |  | × | List型。  変更する`Passenger`のスキルの内容を記述する。 |
 
-#### "ChangeState"
+#### "ChangeStatus"
 Mobのステータスを変更する。  
 <details>
   <summary>長いので圧縮</summary>
@@ -532,6 +533,9 @@ CallDamageに指定
 ```
 {Name:"Damage",Mob:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false},Distance:{Min:2.0d,Max:8.0d}}
 ```
+```
+{Name:"Damage",Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false},AEC:{Effects:[{Id:1b,Amplifier:2b,Duration:20}]},Distance:{Min:2.0d,Max:8.0d}}
+```
 
 * `"ChangeMove"`  
 ```
@@ -543,7 +547,7 @@ CallDamageに指定
 {Name:"ChangeAI",Death:[],Time:[],Damage:[],Attack:[],Passenger:[]}
 ```
 
-* `"ChangeState"`  
+* `"ChangeStatus"`  
 ```
 {Name:"ChangeState",ElementIce:{Set:70},SpecialAttack:{Add:15,Limit:60}}
 ```
