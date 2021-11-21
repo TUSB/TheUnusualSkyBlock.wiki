@@ -401,7 +401,11 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{I
 ```
 summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;1,0,62,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWIyMjBhNGZjOTRiYWI5NTM5MjIxZjI1NDNhYWVkMGNhZmQ0NTc1NGJlNjI4ZmZhNmQ4NWQ0Y2I3MzdmYTZhZCJ9fX0="}]}}}}}
 ```  
-続きは[I;1,0,63,0]から
+# ゴールデンアイ
+```
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"ゴールデンアイ",Id:[I;1,0,63,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI5ODU4MzM0OGUzNjYyN2VhZGJkYzkxYjdhMzEyYjZkOTBhMDVjYzQ2NjZjMGI0ODU1YmYzMjRkMTdiNWE3MyJ9fX0="}]}}}}}
+``` 
+続きは[I;1,0,64,0]から
 
 ### 装飾
 
