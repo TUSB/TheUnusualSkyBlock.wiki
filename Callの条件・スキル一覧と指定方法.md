@@ -18,6 +18,7 @@ root #List
 　 ├ Execute
 　 ├ (Position)
 　 ├ (Element)
+　 ├ (CallOnExit)
 　 └ <スキルデータ>
      └ <子タグ>
        └ <孫タグ>
@@ -67,6 +68,10 @@ List型 `Fire` `Ice` `Lightning` `Light` `Dark`のみ指定可能。
 `Call[0]`のスキルにのみ使用する。  
 未指定の場合、属性の検知はしない。  
 `Fire` `Ice`を記述した場合、炎属性、氷属性の攻撃をMobが受けた場合、スキルを実行する。
+
+#### ・`CallOnExit`
+Turnで実行するスキルの`Call[0]`のスキルにのみ使用する。  
+`true`の場合、TurnがExitするときにIntervalが0になったときと同じ動作をします。
 
 #### ・`<スキルデータ>`
 実行するスキルのデータを追加する。
@@ -126,6 +131,13 @@ Targetを探索し、存在する場合成功する。
 | 条件データ | 子タグ | 必須 | 内容説明 |
 | --------- | ------ | --------- | ------- |
 | NBT |  | ○ | チェックするNBTを指定する。 |
+
+#### "CheckBlock"
+自身の足元の座標(`~ ~ ~`)に指定したブロックがある場合、成功する。
+| 条件データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Block |  | ○ | List型。  `Water`,`Lava`,`Air`が指定可能で、複数個指定できる。 |
+
 <details>
   <summary>テンプレート</summary>
 
@@ -457,6 +469,10 @@ CallDamageに指定
 {Name:"CheckNBT",NBT:{Tags:[A]}}
 ```
 
+* `"CheckBlock"`  
+```
+{Name:"CheckBlock",Block:[Water,Lava]}
+```
 
 ### CallSkill
 
