@@ -248,6 +248,9 @@ ArmorItemsやHandItemsの指定はここ。
 スポナー設置のコマンドが出力される。  
 擬態するブロックの上にコマブロを設置し、このコマンドをコピペ実行するとスポナーが設置される。
 
+* Health  
+スポナーの破壊回数を指定する。
+
 * SpawnCount～RequiredPlayerRange  
 スポナーの基本設定をする。
 
