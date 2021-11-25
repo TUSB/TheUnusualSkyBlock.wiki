@@ -176,7 +176,7 @@ Mobをキルする。
 | Rotation | Target |  | × | `"Spawn"`の向き補正をする。Targetを探索し、そのエンティティへの方向に向ける。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 |  | Direction |  | × | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
 |  | Absolute | Horizontal | × | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical | × | `true`の場合`Direction[1]`(水平方向)が絶対向きになる。 |
+|  |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 |  | DirectionRange |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
 
 </details>
