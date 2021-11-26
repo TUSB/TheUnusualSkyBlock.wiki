@@ -45,7 +45,7 @@ root #List
 未指定の場合、ANDで処理される。
 
 #### ・`<条件データ>`
-必須。条件判定に使用するデータを指定する。  
+必須。[条件判定](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Call%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%83%BB%E3%82%B9%E3%82%AD%E3%83%AB%E4%B8%80%E8%A6%A7%E3%81%A8%E6%8C%87%E5%AE%9A%E6%96%B9%E6%B3%95#%E6%9D%A1%E4%BB%B6%E4%B8%80%E8%A6%A7)に使用するデータを指定する。  
 以上`Condition`タグの子タグの説明。
 
 ---
