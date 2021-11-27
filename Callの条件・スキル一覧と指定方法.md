@@ -511,7 +511,7 @@ CallDamageに指定
 
 * `"ChangeTurn"`  
 ```
-{Name:"ChangeTurn",Count:3}
+{Name:"ChangeTurn",Loop:3}
 ```
 ```
 {Name:"ChangeTurn",Random:true}
