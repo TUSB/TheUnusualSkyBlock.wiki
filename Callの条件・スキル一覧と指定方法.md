@@ -199,7 +199,8 @@ Mobをキルする。
 </details>
 
 #### "ChangeTurn"
-自身のAI行動パターン(Turn)を変更する。
+自身のAI行動パターン(Turn)を変更する。  
+※ [exit処理実行の優先順](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#exit処理実行の優先順) こちらも確認すると良い。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | Loop |  |  | × | 自身のTurnをLoopで指定した数進める。現在のTurnの処理の最後に変更される。  int型の数値で指定する。 |
