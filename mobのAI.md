@@ -277,3 +277,23 @@ AI
   ]
 }
 ```
+
+## 注意事項
+### Exit処理実行の優先順
+現在のTurnを終了して次のTurnに移動する処理があるが、終了する条件が  
+`Exit.Loop`,`Exit.Time`,`Exit.Condition`,`CallSkill ChangeTurn`  
+と複数個ある。  
+これらの条件を一つでも満たすと次のTurnに移動し、それ以外の条件は満たしていても無視されることがある。  
+条件がチェックされる順番は、  
+1. Condition  
+2. Time  
+3. Loop  
+4. ChangeTurn  
+
+である。  
+1例として、Exit.Loopが1、CallSkillがChangeTurn Loop:3 だった時に、ChangeTurnを使ってTurnを移動させることを想定する。  
+1つスキルが実行されることでExit.Loopの条件は満たされる。そしてChangeTurn Loop:3 により、3つTurnを移動することが予定される。  
+チェックされる順番を考えると、Exit.Loopが先にチェックされてそれは満たされているのでTurnが移動する。  
+移動したことによってExitの条件の中身も変わるため、予定されていたLoop:3 は移動してしまい、結果無視されてしまう。  
+
+Exitの条件を複数個使用するときはチェックの優先度を考えて使用するとよい。  
