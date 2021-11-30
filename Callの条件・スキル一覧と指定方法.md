@@ -539,7 +539,7 @@ CallDamageに指定
 ```
 * `"Message"`  ※ 主にデバッグ用  
 ```
-{Name:"Message",Message:'{"text":"スキルが実行されました。"}'}
+{Name:"Message",Message:'{"translate":"スキルが実行されました。"}'}
 ```
 * `"Function"`  
 ```
