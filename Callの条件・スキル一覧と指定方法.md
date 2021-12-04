@@ -493,6 +493,11 @@ CallDamageに指定
 {Name:"CheckBlock",Block:[Water,Lava]}
 ```
 
+* `"Function"`  
+```
+{Name:"Function",Tags:[Global,Neutrality,Blow,PassingTree,ItemDetectionLogs]}
+```
+
 ### CallSkill
 
 * `"Kill"`  
