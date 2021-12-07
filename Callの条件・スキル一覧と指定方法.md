@@ -13,6 +13,7 @@ root #List
 　 │   ├ Name
 　 │   ├ Inverse
 　 │   ├ Logic
+　 │   ├ (Global)
 　 │   └ <条件データ>
 　 │     └ <子タグ>
 　 ├ Execute
@@ -43,6 +44,9 @@ root #List
 #### ・`Logic`
 任意。`OR`,`AND`の2つが有効。複数個の条件があった場合のOR,AND指定をする。  
 未指定の場合、ANDで処理される。
+
+#### ・`Global`
+任意。`Call[0].Condition[0]`に指定する。`true`にすると、そのconditionの結果が、他のCallにも反映される。
 
 #### ・`<条件データ>`
 必須。[条件判定](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Call%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%83%BB%E3%82%B9%E3%82%AD%E3%83%AB%E4%B8%80%E8%A6%A7%E3%81%A8%E6%8C%87%E5%AE%9A%E6%96%B9%E6%B3%95#%E6%9D%A1%E4%BB%B6%E4%B8%80%E8%A6%A7)に使用するデータを指定する。  
