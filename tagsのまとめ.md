@@ -38,9 +38,9 @@
 剣がまとめられている。
 
 ## minecraft:blocks
-### ・beacon.json
+### ・beacon_base_blocks.json
 ビーコン起動の土台になるブロック。
-TNTのみを指定。
+TNTとバリアブロックと洞窟の空気と岩盤を指定。
 
 ### ・anvil.json
 金床のGUIを開けるブロック。  
