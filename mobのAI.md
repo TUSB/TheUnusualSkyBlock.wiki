@@ -13,8 +13,10 @@ AI
 ┃ ┣ Type
 ┃ ┣ Check
 ┃ ┗ Call
+┣ TurnCount
 ┗ Turn #List
   ┗ {
+    ┣ Index
     ┣ Target
     ┃ ┣ Look
     ┃ ┣ Radius
@@ -89,9 +91,18 @@ AI
 
 ---
 
+#### ・`TurnCount`
+`Turn`がある場合必須。Turnのリストの数を記入する。  
+CallSkillのChangeTurn.Setで使用する。  
+
 #### ・`Turn`
 任意。`HasAI`タグの付与が必要。リスト型。リスト内の行動パターンを繰り返し実行する。  
 以下子タグの説明。
+
+
+#### ・`Index`
+必須。現在のTurnリストの順番を記入する。1から採番する。  
+CallSkillのChangeTurn.Setで使用する。  
 
 ---
 
@@ -245,8 +256,10 @@ AI
 #AAAは3回だけでいい。
 {
   AI: {
+    TurnCount: 2
     Turn: [
       {
+        Index: 1
         Interval: {
           Min: 10,
           Max: 60,
@@ -262,6 +275,7 @@ AI
         Call: [{Name:"A"}]
       },
       {
+        Index: 2
         Interval: {
           Min: 20,
           Max: 35,
