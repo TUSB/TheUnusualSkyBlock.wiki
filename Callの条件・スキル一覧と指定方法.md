@@ -544,6 +544,9 @@ CallDamageに指定
 {Name:"ChangeTurn",Loop:3}
 ```
 ```
+{Name:"ChangeTurn",Set:2}
+```
+```
 {Name:"ChangeTurn",Random:true}
 ```
 
