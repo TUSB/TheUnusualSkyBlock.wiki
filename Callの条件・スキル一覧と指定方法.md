@@ -212,10 +212,12 @@ Mobをキルする。
 
 #### "ChangeTurn"
 自身のAI行動パターン(Turn)を変更する。  
+現在のTurnの処理の最後に変更される。  
 ※ [exit処理実行の優先順](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#exit処理実行の優先順) こちらも確認すると良い。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
-| Loop |  |  | × | 自身のTurnをLoopで指定した数進める。現在のTurnの処理の最後に変更される。  int型の数値で指定する。 |
+| Loop |  |  | × | 自身のTurnをLoopで指定した数進める。  int型の数値で指定する。 |
+| Set |  |  | × | 自身のTurnを指定したTurnに変更する。  int型の数値で指定する。 |
 | Random |  |  | × | bool型。`true`の場合、自身のTurnを現在のTurn以外からランダムに変更する。ランダムの上限はTurn数10まで。 |
 
 #### "MergeNBT"
