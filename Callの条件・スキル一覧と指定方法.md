@@ -347,6 +347,15 @@ Mobのステータスを変更する。
 
 </details>
 
+#### "Blink"
+自身に幻影を付与する。  
+指定属性のダメージを受けた際に、確率ですべてのダメージを無効化する。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Count |  |  | ○ | int型。  幻影でダメージを無効化する回数を指定する。 |
+| Chance |  |  | ○ | double型。  ダメージを無効化する確率を指定する。1が100%で0.0001単位で指定する。 |
+| TriggerOn |  |  | ○ | List型。  指定した属性のダメージを受けた際に無効化抽選が行われる。デフォルトは全属性。  `"Physical"`,`"Fire"`,`"Ice"`,`"Lightning"`,`"Light"`,`"Dark"`が指定可能。 |
+
 <details>
   <summary>テンプレート</summary>
 
@@ -603,4 +612,9 @@ CallDamageに指定
 * `"ChangeStatus"`  
 ```
 {Name:"ChangeState",ElementIce:{Set:70},SpecialAttack:{Add:15,Limit:60}}
+```
+
+* `"Blink"`
+```
+{Name:"Blink",Count:3,Chance:0.7859d,TriggerOn:["Fire","Ice","Lightning"]}
 ```
