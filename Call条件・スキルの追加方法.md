@@ -38,5 +38,40 @@ runの後には、1コマンドで済むならそのコマンドを書き、func
 モブのAIの編集をするときは、`oh_my_dat:`ではなく、`mob_data:`で編集してください。  
 スキルデータについては、`mob_data: Call`に記述されています。
 
+## [`Name:"Laser"`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#laser)の追加方法
+### レーザーの分岐を追加する
+`skill:enemy/laser/main/fork`ファイルに
+```
+execute if data storage mob_data: Call{Laser:"<レーザー名>"} run function skill:enemy/laser/loop/<LaserFunction>
+```
+を追加する。  
+`Laser:"<レーザー名>"`のところにCallで記述するレーザー名を書いておく。  
+runの後には、レーザーの処理を行うfunctionへコマンドで呼び出す。`<LaserFunction>`をfunctionのファイル名にする。
+
+### レーザーの処理を追加する。
+レーザーでは主に、ダメージを与える・演出を表示する・照射距離を設定する、などの処理を記述する。  
+
+#### ダメージの与え方
+> [`skill:enemy/laser/loop/test`](https://github.com/TUSB/TheUnusualSkyBlock/blob/a71553726b416fd98e2b19586c8e640805599f89/data/skill/functions/enemy/laser/loop/test.mcfunction#L2)
+```
+execute positioned ^ ^ ^0.5 as @a[gamemode=!creative,gamemode=!spectator,scores={SnowballTime=0..},dx=0,dy=0,dz=0] run function skill:enemy/laser/main/damage
+```
+プレイヤーへのセレクターには、`[scores={SnowballTime=0..}]`を追加しておくと良い。これは投てき物ダメージのクールダウン用である。  
+ダメージを与えるプレイヤーをasで指定して、`skill:enemy/laser/main/damage`を実行する。
+
+#### 演出を表示
+`makeup`名前空間に`makeup:skill/enemy/laser/loop/<LaserFunction>`ファイルを用意し、このfunctionを実行させる。レーザーが照射された線上に演出が表示される。
+
+#### 照射距離の設定
+Loop指定をするときに、1Loopにつき何mレーザーが進むかを指定する。
+> [`skill:enemy/laser/loop/test`](https://github.com/TUSB/TheUnusualSkyBlock/blob/a71553726b416fd98e2b19586c8e640805599f89/data/skill/functions/enemy/laser/loop/test.mcfunction#L8-L9)
+```
+execute store result storage mob_data: Call.Loop int 0.99999 run data get storage mob_data: Call.Loop
+execute unless data storage mob_data: Call{Loop:0} positioned ^ ^ ^0.5 if block ^ ^ ^ air run function skill:enemy/laser/loop/test
+```
+Loop回数は`Call.Loop`に保存されており、これを0.99999倍して同じところに保存すると値が1減る。(3を0.99999倍すると、2.99997だが切り捨てで2となる。)  
+`unless data storage Call{Loop:0}`でLoopが0以外のときに実行、さらに、`if block ^ ^ ^ air`で、空気のときのみレーザー処理が実行されるようになる。  
+`positionded ^ ^ ^x`で1Loopにつきxmレーザーが進むという指定ができる。
+
 ## 追加した後
 条件・スキルの名前、条件データ・スキルデータ、使用方法などをシステム班やモブ班に共有してください。
