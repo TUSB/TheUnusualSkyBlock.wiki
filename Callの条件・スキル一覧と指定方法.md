@@ -159,6 +159,8 @@ Targetを探索し、存在する場合成功する。
 
 </details>
 
+---
+
 ## スキル一覧
 スキル名とその内容、スキルデータについてまとめる。
 
@@ -356,6 +358,33 @@ Mobのステータスを変更する。
 | Chance |  |  | ○ | double型。  ダメージを無効化する確率を指定する。1が100%で0.0001単位で指定する。 |
 | TriggerOn |  |  | ○ | List型。  指定した属性のダメージを受けた際に無効化抽選が行われる。デフォルトは全属性。  `"Physical"`,`"Fire"`,`"Ice"`,`"Lightning"`,`"Light"`,`"Dark"`が指定可能。 |
 
+#### "Laser"  
+視線方向に光速(1tick)で発射されるレーザーを照射する。  
+空気中のみレーザーが通過する。
+<details>
+  <summary>長いので圧縮</summary>
+
+* 基本引数  
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Laser |  |  | ○ | 照射するレーザーの種類を指定する。 |
+| Argument |  |  | × | [`ScoreDamage`](https://github.com/ChenCMD/MCCMD-ScoreDamage#使い方)の指定をする。Callスキルの[`Damage.Player`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#damage)の指定方法を参考すること。  未指定の場合、`DamageType`は`Global`,`Projectile`となり、ダメージ値はMobの物理攻撃力値となる。 |
+| Loop |  |  | ○ | レーザーの照射距離を指定する。1Loopで何mの距離になるかはレーザーごとに変わる可能性がある。 |
+
+* 以下、各レーザーの追加引数の説明。
+<details>
+  <summary>"Test"</summary>
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Loop |  |  | ○ | 1Loopあたり0.5mの距離になる。 |
+
+</details>
+
+</details>
+
+
 <details>
   <summary>テンプレート</summary>
 
@@ -364,6 +393,8 @@ Mobのステータスを変更する。
 |  |  |  |  |  |
 
 </details>
+
+---
 
 ## おさらいとまとめ
 
@@ -617,4 +648,9 @@ CallDamageに指定
 * `"Blink"`
 ```
 {Name:"Blink",Count:3,Chance:0.7859d,TriggerOn:["Fire","Ice","Lightning"]}
+```
+
+* `"Laser"`
+```
+{Name:"Laser",Loop:50,Argument:{}}
 ```
