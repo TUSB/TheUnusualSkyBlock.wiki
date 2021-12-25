@@ -296,7 +296,7 @@ Mobやプレイヤーにダメージを与える。
 </details>
 
 #### "ChangeMove"
-自身の`Turn[0].Move`の値を変更する。
+自身の`Turn[0].Move`,`Turn[0].Rotate`の値を変更する。
 <details>
   <summary>長いので圧縮</summary>
 
@@ -305,6 +305,8 @@ Mobやプレイヤーにダメージを与える。
 | Front |  |  | × | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(前後移動)に干渉する。(+が前方向) |
 | Side |  |  | × | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Side`の方向(左右移動)に干渉する。(+が右方向) |
 | Up |  |  | × | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(上下移動)に干渉する。(+が上方向) |
+| Horizontal |  |  | × | 既存の[Rotate](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#rotate)の`Horizontal`の方向(水平方向)に干渉する。 |
+| Vertical |  |  | × | 既存の[Rotate](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#rotate)の`Vertical`の方向(垂直方向)に干渉する。 |
 | ↑ | Add |  | × | double型。方向の指定に対し加減算を行う。 |
 | ↑ | Limit |  | × | double型。`Add`の加減算に対しての制限を指定する。 |
 | ↑ | Set |  | × | double型。現在の値を強制的に変更する。 |
@@ -382,8 +384,24 @@ Mobのステータスを変更する。
 
 </details>
 
+<details>
+  <summary>"PiglinSnipe"</summary>
+ダメージは花火の爆発で与える。
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Loop |  |  | ○ | 1Loopあたり0.5mの距離になる。 |
+
 </details>
 
+</details>
+
+#### "Rotate"
+自身のRotationに値を追加する。
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Horizontal |  |  | × | float型。0.01単位で指定可能。  自身の`Rotation[0]`に値を追加する。 |
+| Vertical |  |  | × | float型。0.01単位で指定可能。  自身の`Rotation[1]`に値を追加する。 |
 
 <details>
   <summary>テンプレート</summary>
@@ -653,4 +671,9 @@ CallDamageに指定
 * `"Laser"`
 ```
 {Name:"Laser",Loop:50,Argument:{}}
+```
+
+* `"Rotate"`
+```
+{Name:"Rotate",Horizontal:60.0f,Vertical:3.5f}
 ```
