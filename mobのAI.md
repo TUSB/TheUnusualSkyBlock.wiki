@@ -111,7 +111,7 @@ CallSkillのChangeTurn.Setで使用する。
 以下子タグの説明。
 
 #### ・`Look`
-必須。どの種類のMobに敵対するかを指定。`"player"`,`"enemy"`,`"all"`,`"none'`のみ有効。`"player"`はプレイヤー、`"enemy"`はMobタグが付いているエンティティ、`"all"`は全てのMobが対象となる。
+必須。どの種類のMobに敵対するかを指定。`"Player"`,`"Enemy"`,`"All"`のみ有効。`"player"`はプレイヤー、`"enemy"`はMobタグが付いているエンティティ、`"all"`は全てのMobが対象となる。
 
 #### ・`Radius`
 必須。探索範囲(半径 m)を指定する。int型の数値が有効。
