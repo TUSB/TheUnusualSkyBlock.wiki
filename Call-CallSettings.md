@@ -61,10 +61,6 @@ CallSkillの実行者をTargetに変更する。
 | 設定データ | 子タグ | 必須 | 内容説明 |
 | --------- | ------ | --------- | ------- |
 | Target |  | ○ | [以下を参照。](#target) |
-| Direction |  | ○ | floatのリスト型。  実行向きの変更を指定方向にする。  使用しない場合は`[0f,0f]`を指定する。 |
-| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-| Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 
 #### "Anchor"
 実行基準を指定位置に変更する。
@@ -130,5 +126,5 @@ CallSkillの実行者をTargetに変更する。
 
 ・`"Anchor"`
 ```
-{Name:"Spaawn",SpawnEntities:[[{Tags:[Global,Event,Bullet,Fire,Knockback],Level:1}]],Settings:[{Name:"Anchor",Anchor:"Eyes"},{Name:"Direction",Target:{Look:"Self"},Direction:[0f,0f],Speed:0.3d}]}
+{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Bullet,Fire,Knockback],Level:1}]],Settings:[{Name:"Anchor",Anchor:"Eyes"},{Name:"Direction",Target:{Look:"Self"},Direction:[0f,0f],Speed:0.3d}]}
 ```
