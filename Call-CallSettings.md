@@ -73,14 +73,16 @@ CallSkillの実行者をTargetに変更する。
 ##### Taget
 <a id="target"></a>
 ほとんどが[`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形だが、  
-`Look`の引数が変わっている。
+`Look`の引数が変わっている。  
+`"Self"`の場合、`Radius`と`IgnoreBlocks`が必要ない。
+
 | 値 | 説明 |
 |-|-|
-| Self | 自身が対象 |
-| Player | 付近のプレイヤーが対象 |
-| Friendly | 付近の`Friendly`チームのエンティティが対象 |
-| Enemy | 自身を除く付近の`Mob`タグのエンティティが対象 |
-| All | 付近のプレイヤーもしくは`Mob`タグのエンティティが対象 |
+| "Self" | 自身が対象 |
+| "Player" | 付近のプレイヤーが対象 |
+| "Friendly" | 付近の`Friendly`チームのエンティティが対象 |
+| "Enemy" | 自身を除く付近の`Mob`タグのエンティティが対象 |
+| "All" | 付近のプレイヤーもしくは`Mob`タグのエンティティが対象 |
 
 
 <details>
