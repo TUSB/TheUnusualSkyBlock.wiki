@@ -26,6 +26,7 @@ root #List
 　 ├ Settings #List
 　 │ └ {
 　 │   ├ Name
+　 │   ├ (Global)
 　 │   └ <設定データ>
 　 ├ Execute
 　 ├ (Position)
@@ -71,6 +72,9 @@ root #List
 
 #### ・`Name`
 必須。設定名を指定する。
+
+#### ・`Global`
+任意。`Call[0].Settings[0]`に指定する。`true`にすると、そのsettingsで設定した実行基準が、他のCallにも反映される。
 
 #### ・`<設定データ>`
 必須。CallSkillを実行するための設定に使用するデータを指定する。
