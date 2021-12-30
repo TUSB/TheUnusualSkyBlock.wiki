@@ -83,7 +83,9 @@
 
 * Mob  
   * [[mobのAI]]  
-  * [[Callの条件・スキル一覧と指定方法]]  
+  * [[Call-CallSkill]]
+  * [[Call-CallCondition]]
+  * [[Call-CallSettings]]
 * 計算システム  
   * [[Calcファンクションの使い方]]
 
