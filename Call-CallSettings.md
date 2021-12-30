@@ -1,0 +1,134 @@
+# Call-CallSettings
+CallSkillのSettingsについてまとめる。
+これの中に`Target`の設定データを使用するものがあるとき、`Target`が失敗した場合CallSkillは実行されない。  
+これらはexecuteによく似た挙動をする。
+
+## 目次
+* [設定一覧](#settings_list)  
+* [設定指定例](#settings_specification_example)
+
+# 設定一覧
+<a id="settings_list"></a>
+
+#### "As"
+CallSkillの実行者をTargetに変更する。
+> execute as <Target>  と同じ
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Target |  | ○ | [以下を参照。](#target) |
+
+#### "At"
+位置・向きをTargetに合わせる。
+> execute at <Target>  と同じ
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Target |  | ○ | [以下を参照。](#target) |
+
+#### "Direction"
+位置をTargetの位置に合わせる。  
+> execute positioned as <Target>  と同じ
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Target |  | ○ | [以下を参照。](#target) |
+| Direction |  | ○ | floatのリスト型。  実行位置の変更を指定方向にする。  使用しない場合は`[0f,0f]`を指定する。 |
+| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+| Speed |  | ○ | double型。  実行位置を`Direction`で指定された方向の指定分先にする。 |
+| SpeedRange |  | × | dounble型。`Speed`のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+
+#### "Rotation"
+向きをTargetの向きに合わせる。
+> execute rotated as <Target>  と同じ
+
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Target |  | ○ | [以下を参照。](#target) |
+| Direction |  | ○ | floatのリスト型。  実行向きの変更を指定方向にする。  使用しない場合は`[0f,0f]`を指定する。 |
+| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+
+#### "Facing"
+向きをTargetの位置に合わせる。
+> execute facing entity <Targe>  と同じ
+
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Target |  | ○ | [以下を参照。](#target) |
+| Direction |  | ○ | floatのリスト型。  実行向きの変更を指定方向にする。  使用しない場合は`[0f,0f]`を指定する。 |
+| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
+|  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+
+#### "Anchor"
+実行基準を指定位置に変更する。
+> execute anchored  と同じ
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Anchor |  | ○ | `"Eyes"`の場合目の高さが基準に、`"Feet"`の場合足元が基準になる。 |
+
+##### Taget
+<a id="target"></a>
+ほとんどが[`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形だが、  
+`Look`の引数が変わっている。
+| 値 | 説明 |
+|-|-|
+| Self | 自身が対象 |
+| Player | 付近のプレイヤーが対象 |
+| Friendly | 付近の`Friendly`チームのエンティティが対象 |
+| Enemy | 自身を除く付近の`Mob`タグのエンティティが対象 |
+| All | 付近のプレイヤーもしくは`Mob`タグのエンティティが対象 |
+
+
+<details>
+  <summary>テンプレート</summary>
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+|  |  |  |  |
+
+</details>
+
+---
+
+# 設定指定例
+<a id="settings_specification_example"></a>
+`CallSettings`に記述する例をまとめる。  
+シートに直接コピペすることができます。
+
+・`"As"`
+```
+{Name:"Message",Message:'[{"text":"実行者は、"},{"selector":"@s"},{"text":" です。"}]',Settings:[{Name:"As",Target:{Look:"Player",Radius:10}}]}
+```
+
+・`"At"`
+```
+{Name:"Casting",Settings:[{Name:"At",Target:{Look:"Player",Radius:10}}]}
+```
+
+・`"Direction"`
+```
+{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Bullet,Fire,Knockback],Level:1}]],Settings:[{Name:"Direction",Target:{Look:"Self"},Direction:[0f,-90f],Absolute:{Vertical:true},Speed:3d}]}
+```
+
+・`"Rotation"`
+```
+{Name:"Step",Speed:1.3d,Settings:[{Name:"Rotation",Target:{Look:"Player",Radius:8}}]}
+```
+
+・`"Facing"`
+```
+{Name:"Laser",Laser:"Test",Loop:50,Settings:[{Name:"Facing",Target:{Look:"Friendly",Radius:26}}]}
+```
+
+・`"Anchor"`
+```
+{Name:"Spaawn",SpawnEntities:[[{Tags:[Global,Event,Bullet,Fire,Knockback],Level:1}]],Settings:[{Name:"Anchor",Anchor:"Eyes"},{Name:"Direction",Target:{Look:"Self"},Direction:[0f,0f],Speed:0.3d}]}
+```
