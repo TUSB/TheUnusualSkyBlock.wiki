@@ -107,7 +107,16 @@ tellrawで指定したJsonテキストを表示する。
 スキル使用前の詠唱のような演出を表示する。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
-|  |  |  | - |  |
+| Tags |  |  | ○ | 実行するCastingへのパスを指定する。 |
+| ExtraSettings |  |  | × | 各Castingのデータを指定する。 |
+
+<details>
+  <summary>以下、各Castingの説明</summary>
+
+・`Tags:[Cast,Normal]`  
+自身の周りに白い輪っかを3つ表示する。
+
+</details>
 
 #### "Damage"
 Mobやプレイヤーにダメージを与える。  
@@ -331,7 +340,7 @@ Mobのステータスを変更する。
 ```
 * `"Casting"`  
 ```
-{Name:"Casting"}
+{Name:"Casting",Tags:[Cast,Normal]}
 ```
 
 * `"Damage"`  
