@@ -53,23 +53,23 @@ AI
 
 #### ・`Death`
 任意。`CallOnDeath`タグの付与が必要。Mobが死亡した時に実行するスキルを指定する。  
-[[Callの条件・スキル一覧と指定方法]]
+[[mobの仕様#Call類]]
 
 #### ・`Time`
 任意。PortalCooldownの設定と`CooldownRequired`,`CallOnTimeOut`タグの付与が必要。MobのPortalCooldownが0になった時に実行するスキルを指定する。  
-[[Callの条件・スキル一覧と指定方法]]
+[[mobの仕様#Call類]]
 
 #### ・`Damage`
 任意。`CallOnDamage`タグの付与が必要。Mobがダメージを受けた時に実行するスキルを指定する。  
-[[Callの条件・スキル一覧と指定方法]]
+[[mobの仕様#Call類]]
 
 #### ・`Initial`
 任意。`CallOnInit`タグの付与が必要。Mobが召喚したときに実行されるスキルを指定する。  
-[[Callの条件・スキル一覧と指定方法]]
+[[mobの仕様#Call類]]
 
 #### ・`Attack`
 任意。`CallOnAttack`タグの付与が必要。Mobがプレイヤーに直接攻撃したとき、Mobが投てきしたエンティティ(撃った矢など)がプレイヤーに当たったときに実行されるスキルを指定する。  
-[[Callの条件・スキル一覧と指定方法]]
+[[mobの仕様#Call類]]
 
 ---
 
@@ -86,7 +86,7 @@ AI
 #### ・`Call`
 必須。条件を満たした時に実行するスキルを指定する。  
 シート状だと`Call_Passenger`  
-[[Callの条件・スキル一覧と指定方法]]  
+[[mobの仕様#Call類]]  
 以上`Passengers`の子タグの説明。
 
 ---
@@ -192,7 +192,7 @@ CallSkillのChangeTurn.Setで使用する。
 
 #### ・`Call`
 必須。実行するスキルを指定する。  
-[[Callの条件・スキル一覧と指定方法]]  
+[[mobの仕様#Call類]]  
 シート状だと`Call_Skill`  
 以上`Skill`の子タグの説明。
 
@@ -224,7 +224,7 @@ CallSkillのChangeTurn.Setで使用する。
 
 #### ・`Condition`
 任意。Conditionに成功したらこの行動パターンを終了する。  
-[[Callの条件・スキル一覧と指定方法]]  
+[[mobの仕様#Call類]]  
 シート状だと`Conditon`
 
 
