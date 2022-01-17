@@ -37,6 +37,11 @@
 ### swords.json
 剣がまとめられている。
 
+## main:blocks
+### ・no_collision.json
+当たり判定のないブロック。  
+airの代わりに使用する。
+
 ## minecraft:blocks
 ### ・beacon_base_blocks.json
 ビーコン起動の土台になるブロック。
