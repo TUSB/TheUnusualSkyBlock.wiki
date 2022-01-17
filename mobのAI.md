@@ -111,13 +111,13 @@ CallSkillのChangeTurn.Setで使用する。
 以下子タグの説明。
 
 #### ・`Look`
-必須。どの種類のMobに敵対するかを指定。`"Player"`,`"Enemy"`,`"All"`のみ有効。`"player"`はプレイヤー、`"enemy"`はMobタグが付いているエンティティ、`"All"`は全てのMobが対象となる。
+必須。どの種類のMobに敵対するかを指定。`"Player"`,`"Friendly"`,`"Enemy"`,`"All"`のみ有効。`"player"`はプレイヤー、`"Friendly"`、`"enemy"`はMobタグが付いているエンティティ、`"All"`は全てのMobが対象となる。
 
 #### ・`Radius`
 必須。探索範囲(半径 m)を指定する。int型の数値が有効。
 
 #### ・`IgnoreBlocks`
-必須。探索時にブロックを無視するかどうかを指定する。bool値のみ有効。`true`の場合、ブロックがあればその時点で探索を中断する。`false`の場合、ブロックがあっても探索を続行する。  
+必須。探索時に当たり判定のないブロック[(main:no_collision)](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#no_collisionjson)を無視するかどうかを指定する。bool値のみ有効。`true`の場合、ブロックがあればその時点で探索を中断する。`false`の場合、ブロックがあっても探索を続行する。  
 未指定の場合、`false`と同じ挙動をする。  
 以上`Target`の子タグの説明。
 
