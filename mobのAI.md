@@ -60,7 +60,7 @@ AI
 [[mobの仕様#Call類]]
 
 #### ・`Damage`
-任意。`CallOnDamage`タグの付与が必要。Mobがダメージを受けた時に実行するスキルを指定する。  
+任意。`CallOnDamage`タグの付与が必要。Mobがダメージを受けた時かつ`HitDamageTaken`が付与されているときに実行するスキルを指定する。  
 [[mobの仕様#Call類]]
 
 #### ・`Initial`
