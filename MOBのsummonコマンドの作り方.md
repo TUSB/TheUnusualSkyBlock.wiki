@@ -11,7 +11,7 @@
 ※ここからはアーマースタンドを使うものとする。
 
 ```
-/summon armor_stand ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{id:"minecraft:stick",Count:1b,tag:{}}]}
+/summon armor_stand ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{},{},{},{id:"minecraft:stick",Count:1b,tag:{}}]}
 ```
 `Spawn`タグをつける。`Silent`,`DeathTime`を付与することで、静かに一瞬でアーマースタンドを消す。  
 `ArmorItems[3]`には何かアイテムを持たせて、そのアイテムの`tag`の中にMOBの召喚データの`SpawnEntities`を書き込む
@@ -138,7 +138,7 @@ Passengersは`SpawnEntities[][0]`のMOBに重ねられる。
 }
 ```
 
-* 深淵様のsummonコマンド例 Level:1000
+* 深淵様[DebugRoom,Ground,Blow,Sinensama]のsummonコマンド例 Level:1000
 ```
-/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{id:"minecraft:stick",Count:1b,tag:{SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama],Level:1000}]]}}]}
+/summon villager ~ ~ ~ {NoAI:1b,Silent:1b,DeathTime:19s,Tags:[Spawn],ArmorItems:[{},{},{},{id:"minecraft:stick",Count:1b,tag:{SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama],Level:1000}]]}}]}
 ```
