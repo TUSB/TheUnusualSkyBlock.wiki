@@ -12,6 +12,8 @@
   * [2-2. 召喚コマンドを取得する。](#2-2)
   * [2-3. Minecraftに召喚する。](#2-3)
 * [3. 作成終了後](#3)
+* [4. 上級者向け](#4)
+  * [4-1. Passengerの設定](#4-1)
 
 <a id="1"></a>
 ## 1. スプレッドシートでMobを作成する。
@@ -77,3 +79,42 @@ A. Mobの基本情報をしっかり設定していますか？ツールを使�
 * `進捗` - 現在のMobの状況にあったものを選択しておく。
 
 完成したら、生成されたファイルたちをcommitする。
+
+---
+
+<a id="4"></a>
+## 4. 上級者向け
+もう一歩先の複雑なMobの作成方法。
+<a id="4-1"></a>
+### 4-1. Passengerの設定
+上に乗っけるMobがどんなものかで変わる。
+
+* AIがない場合  
+MOB管理シートのベース列に直接NBTで記述。
+
+* AIがある場合  
+スポナー管理シートのP2列より右側を使用する。  
+
+例となるモブに、ブタ、ウシ、ヒツジを使用する。 
+
+1. Passengersでタワーを作るとき  
+![4-1. Passengerの設定](https://media.discordapp.net/attachments/927178445010649131/933278905719218187/unknown.png)
+
+NBTてき表現:
+```
+pig {Passengers[{cow,Passenger[{sheep}]}]}
+```
+スプレッドシートのP1,P2に上に乗っけるMobを記述して、C1にチェックを付ける。  
+![4-1. Passengerの設定](https://media.discordapp.net/attachments/927178445010649131/933280824336482325/unknown.png)  
+Cxにチェックを付けると、そこまでで一つのPassengerにまとめられる。
+
+2. 同じPassengerに2体まとめる。  
+![4-1. Passengerの設定](https://cdn.discordapp.com/attachments/927178445010649131/933282835622662164/unknown.png)
+
+NBTてき表現:
+```
+pig {Passengers[{cow},{sheep}]}
+```
+スプレッドシートのP1,P2に上に乗っけるMobを記述して、C1にチェックを付けない。  
+![4-1. Passengerの設定](https://media.discordapp.net/attachments/927178445010649131/933283190678884352/unknown.png)  
+Cxにチェックを付けると、そこまでで一つのPassengerにまとめられる。
