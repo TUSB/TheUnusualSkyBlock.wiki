@@ -3,7 +3,9 @@
 
 ## 条件の追加方法
 ### 条件の分岐を追加する。
-`enemy:ai/call/condition/`ファイルの`条件フラグ`の下に
+![条件分岐追加フォルダ](https://media.discordapp.net/attachments/927178445010649131/933568042644955236/unknown.png)  
+![条件分岐追加ファイル](https://media.discordapp.net/attachments/927178445010649131/933568132176576563/unknown.png)  
+`enemy:ai/call/condition/condition/`ファイルの`条件フラグ`の下に
 ```
 execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run function enemy:ai/call/condition/<条件判定ファイル名>
 ```
@@ -12,7 +14,8 @@ execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run functio
 `<条件判定ファイル名>`は適切な名前を付けておく。
 
 ### 条件判定ファイルを作成する。  
-`enemy:ai/call/condition/`フォルダの中に、`<条件ファイル名>"`で付けた名前のファイルもしくはフォルダを作成する。  
+![条件判定ファイル](https://media.discordapp.net/attachments/927178445010649131/933568748701511710/unknown.png)  
+`enemy:ai/call/condition/condition/`フォルダの中に、`<条件ファイル名>"`で付けた名前のファイルもしくはフォルダを作成する。  
 あとは条件の内容を自由に作成しましょう。  
 ファイルの最後に、条件に成功した場合は`_ Calc`を`1`に設定し、条件に失敗した場合は`_ Calc`を`0`に設定する。
 
@@ -21,6 +24,8 @@ execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run functio
 
 ## スキルの追加方法
 ### スキルの分岐を追加する。
+![スキル追加分岐フォルダ](https://media.discordapp.net/attachments/927178445010649131/933569251363655810/unknown.png)  
+![スキル追加分岐ファイル](https://media.discordapp.net/attachments/927178445010649131/933569486915780710/unknown.png)  
 `enemy:ai/call/call`ファイルに
 ```
 execute if data storage mob_data: Call{Name:"<スキル名>"} run
@@ -31,6 +36,7 @@ runの後には、1コマンドで済むならそのコマンドを書き、func
 
 ### スキルファイルを作成する。  
 スキルが上の分岐ファイル内で完結しているなら追加しなくてもよい。  
+![スキルファイル追加](https://media.discordapp.net/attachments/927178445010649131/933570679591305226/unknown.png)  
 `skill:enemy/`フォルダの中に、`Name:"<スキル名>"`で付けた名前のファイルもしくはフォルダを作成する。  
 あとはスキルの内容を自由に作成しましょう。  
 
@@ -40,6 +46,7 @@ runの後には、1コマンドで済むならそのコマンドを書き、func
 
 ## [`Name:"Laser"`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#laser)の追加方法
 ### レーザーの分岐を追加する
+![レーザー追加フォルダ](https://media.discordapp.net/attachments/927178445010649131/933571172057088030/unknown.png)  
 `skill:enemy/laser/main/fork`ファイルに
 ```
 execute if data storage mob_data: Call{Laser:"<レーザー名>"} run function skill:enemy/laser/loop/<LaserFunction>
