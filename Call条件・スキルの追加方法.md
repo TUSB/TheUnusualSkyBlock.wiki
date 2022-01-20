@@ -1,7 +1,22 @@
 # Call条件・スキルの追加方法
 スキルを発動する条件とスキルの追加する方法をまとめる。
 
+## 目次
+
+* [条件の追加方法](#1)
+  * [条件の分岐を追加する](#1-1)
+  * [条件判定ファイルを作成する](#1-2)
+* [スキルの追加方法](#2)
+  * [スキルの分岐を追加する](#2-1)
+  * [スキルファイルを作成する](#2-2)
+* [`NameLaser`の追加方法](#3)
+  * [レーザーの分岐を追加する](#3-1)
+  * [レーザーの処理を追加する](#3-2)
+* [追加した後](#4)
+
+<a id="1"></a>
 ## 条件の追加方法
+<a id="1-1"></a>
 ### 条件の分岐を追加する。
 ![条件分岐追加フォルダ](https://media.discordapp.net/attachments/927178445010649131/933568042644955236/unknown.png)  
 ![条件分岐追加ファイル](https://media.discordapp.net/attachments/927178445010649131/933568132176576563/unknown.png)  
@@ -13,6 +28,7 @@ execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run functio
 `Name:"<条件名>"`のところに`Call[].Condition[].Name`で記述する条件名を書いておく。  
 `<条件判定ファイル名>`は適切な名前を付けておく。
 
+<a id="1-2"></a>
 ### 条件判定ファイルを作成する。  
 ![条件判定ファイル](https://media.discordapp.net/attachments/927178445010649131/933568748701511710/unknown.png)  
 `enemy:ai/call/condition/condition/`フォルダの中に、`<条件ファイル名>"`で付けた名前のファイルもしくはフォルダを作成する。  
@@ -22,8 +38,10 @@ execute if data storage mob_data: Call.Condition{Name:"<条件名>"} run functio
 #### 注意点 
 条件データについては、`mob_data: Condition`に記述されています。  
 
+<a id="2"></a>
 ## スキルの追加方法
-### スキルの分岐を追加する。
+<a id="2-1"></a>
+### スキルの分岐を追加する
 ![スキル追加分岐フォルダ](https://media.discordapp.net/attachments/927178445010649131/933569251363655810/unknown.png)  
 ![スキル追加分岐ファイル](https://media.discordapp.net/attachments/927178445010649131/933569486915780710/unknown.png)  
 `enemy:ai/call/call`ファイルに
@@ -34,7 +52,8 @@ execute if data storage mob_data: Call{Name:"<スキル名>"} run
 `Name:"<スキル名>"`のところにCallで記述するスキル名を書いておく。  
 runの後には、1コマンドで済むならそのコマンドを書き、functionにつなげるならfunctionコマンドでスキルファイルを呼び出す。
 
-### スキルファイルを作成する。  
+<a id="2-3"></a>
+### スキルファイルを作成する
 スキルが上の分岐ファイル内で完結しているなら追加しなくてもよい。  
 ![スキルファイル追加](https://media.discordapp.net/attachments/927178445010649131/933570679591305226/unknown.png)  
 `skill:enemy/`フォルダの中に、`Name:"<スキル名>"`で付けた名前のファイルもしくはフォルダを作成する。  
@@ -44,7 +63,9 @@ runの後には、1コマンドで済むならそのコマンドを書き、func
 モブのAIの編集をするときは、`oh_my_dat:`ではなく、`mob_data:`で編集してください。  
 スキルデータについては、`mob_data: Call`に記述されています。
 
+<a id="3"></a>
 ## [`Name:"Laser"`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Callの条件・スキル一覧と指定方法#laser)の追加方法
+<a id="3-1"></a>
 ### レーザーの分岐を追加する
 ![レーザー追加フォルダ](https://media.discordapp.net/attachments/927178445010649131/933571172057088030/unknown.png)  
 `skill:enemy/laser/main/fork`ファイルに
@@ -55,7 +76,8 @@ execute if data storage mob_data: Call{Laser:"<レーザー名>"} run function s
 `Laser:"<レーザー名>"`のところにCallで記述するレーザー名を書いておく。  
 runの後には、レーザーの処理を行うfunctionへコマンドで呼び出す。`<LaserFunction>`をfunctionのファイル名にする。
 
-### レーザーの処理を追加する。
+<a id="3-2"></a>
+### レーザーの処理を追加する
 レーザーでは主に、ダメージを与える・演出を表示する・照射距離を設定する、などの処理を記述する。  
 
 #### ダメージの与え方
@@ -80,5 +102,6 @@ Loop回数は`Call.Loop`に保存されており、これを0.99999倍して同�
 `unless data storage Call{Loop:0}`でLoopが0以外のときに実行、さらに、`if block ^ ^ ^ air`で、空気のときのみレーザー処理が実行されるようになる。  
 `positionded ^ ^ ^x`で1Loopにつきxmレーザーが進むという指定ができる。
 
+<a id="4"></a>
 ## 追加した後
 条件・スキルの名前、条件データ・スキルデータ、使用方法などをシステム班やモブ班に共有してください。
