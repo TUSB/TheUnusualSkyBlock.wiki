@@ -266,6 +266,14 @@ Mobのステータスを変更する。
 | Horizontal |  |  | × | float型。0.01単位で指定可能。  自身の`Rotation[0]`に値を追加する。 |
 | Vertical |  |  | × | float型。0.01単位で指定可能。  自身の`Rotation[1]`に値を追加する。 |
 
+#### "Heal"
+自身の魔法攻撃値で周囲のMobのHPを回復させる
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Multiplier |  |  | × | double型。  HP回復量にかける倍率を指定する。  小数第4位まで有効。デフォルトは1倍 |
+| Range |  |  | × | int型。  HP回復をする範囲の半径。1mずつ指定でき、最大32mまで指定できる。デフォルトは8m |
+
 <details>
   <summary>テンプレート</summary>
 
@@ -394,3 +402,9 @@ Mobのステータスを変更する。
 ```
 {Name:"Rotate",Horizontal:60.0f,Vertical:3.5f}
 ```
+
+* `"Heal"`
+```
+{Name:"Heal",Range:8,Multiplier:1.0d}
+```
+
