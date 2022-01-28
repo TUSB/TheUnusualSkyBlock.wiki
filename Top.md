@@ -43,6 +43,7 @@ TUSBv13は 仕様→プレイヤー&アイテム(ここから先は不明 →mob
 * [ディメンション概要](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Dimension-Overview)
   * [[通常世界についての全体図]]
   * [[地下世界についての全体図]]
+* [[特殊床]]
 
 ### mobステータス mob行動 関連
 * [[mobの仕様]]
