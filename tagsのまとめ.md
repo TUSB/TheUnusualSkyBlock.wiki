@@ -8,13 +8,13 @@
 特殊床のブロックがまとめられている。
 
 ## entity:entity_types
-### ・living.json
+### living.json
 非アンデットのモブがまとめられている。
 
-### ・projectiles.json
+### projectiles.json
 飛翔物のエンティティがまとめられている。
 
-### ・undead.json
+### undead.json
 アンデットのモブがまとめられている。
 
 ## item:blocks
@@ -38,20 +38,20 @@
 剣がまとめられている。
 
 ## main:blocks
-### ・no_collision.json
+### no_collision.json
 当たり判定のないブロック。  
 airの代わりに使用する。
 
 ## minecraft:blocks
-### ・beacon_base_blocks.json
+### beacon_base_blocks.json
 ビーコン起動の土台になるブロック。
 TNTとバリアブロックと洞窟の空気と岩盤を指定。
 
-### ・anvil.json
+### anvil.json
 金床のGUIを開けるブロック。  
 何も指定しない。
 
-### ・soul_speed_blocks.json
+### soul_speed_blocks.json
 エンチャント：ソウルスピードで加速するブロック。  
 ソウル系ブロック、砂、各色のコンクリートパウダーがまとめられている。
 
@@ -61,3 +61,8 @@ TNTとバリアブロックと洞窟の空気と岩盤を指定。
 
 ### load.json
 ワールドが最初にロードされたときに実行するfunctionが指定されている。
+
+## skill:items
+### wild_cooking.json
+ワイルドクッキングで使われているアイテム集。
+
