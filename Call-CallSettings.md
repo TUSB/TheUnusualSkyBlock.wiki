@@ -1,7 +1,8 @@
 # Call-CallSettings
 CallSkillのSettingsについてまとめる。
 これの中に`Target`の設定データを使用するものがあるとき、`Target`が失敗した場合CallSkillは実行されない。  
-これらはexecuteによく似た挙動をする。
+これらはexecuteによく似た挙動をする。  
+`Settings:[0]`から順番に実行されていく。
 
 ## 目次
 * [設定一覧](#settings_list)  
