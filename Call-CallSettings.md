@@ -28,7 +28,7 @@ CallSkillの実行者をTargetに変更する。
 
 #### "Direction"
 位置をTargetの位置に合わせる。  
-> execute positioned as <Target>  と同じ
+> execute positioned  と同じ
 
 | 設定データ | 子タグ | 必須 | 内容説明 |
 | --------- | ------ | --------- | ------- |
@@ -42,7 +42,7 @@ CallSkillの実行者をTargetに変更する。
 
 #### "Rotation"
 向きをTargetの向きに合わせる。
-> execute rotated as <Target>  と同じ
+> execute rotated  と同じ
 
 
 | 設定データ | 子タグ | 必須 | 内容説明 |
