@@ -271,6 +271,21 @@ ArmorItemsやHandItemsの指定はここ。
 チェックを入れると`SpawnParticles`タグが付与される。  
 召喚時の湯気が表示されるようになる。
 
+* 村人取引  
+[v13 アイテム - 村人取引](https://docs.google.com/spreadsheets/d/1-O_TOwbs37YKWypL-F9jslmdExLHbMqJ_5l07MgdL0c/edit#gid=238582634)シートの村人データを選択する。
+
+* profession  
+村人の職業を指定する。
+
+* type  
+村人のバイオームタイプを指定する。
+
+* 取引回数  
+村人が消えるまでの取引回数を指定する。
+
+* Offers  
+村人取引で指定した村人の`Offers`データが自動で記入される。
+
 * Death～Time_Exit  
 モブのAIを指定する。  
 各項目の説明や指定方法は、[[mobのAI]]を参照。
