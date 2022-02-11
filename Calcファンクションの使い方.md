@@ -17,12 +17,15 @@
   * [特定方向角取得](#angle)
 * [各種セット](#set)
   * [視点ランダム](#random_rotation)  
+  * [頭の向きランダム](#random_pose_head)
 * [ターゲット特定](#target)  
   * [遠距離ターゲット特定](#caster)
+* [フリップ操作](#flip)
+  * [角度範囲変更](#round)
+  * [各種フリップ](#flip-main)
 
-
-## 乱数生成
 <a id="random"></a>
+# 乱数生成
 * 使用用途  
 0~65535の乱数を取得する。  
 functionからはstore resultで取得、チャット・コマンドブロックからは `$RndMWC Random`を参照する(**変更禁止**)。  
@@ -30,29 +33,29 @@ functionからはstore resultで取得、チャット・コマンドブロック
 `function calc:random`  
 `execute store result score _ _ run function calc:random`
 
-## 投てき物速度方向指定
 <a id="random"></a>
+# 投てき物速度方向指定
 * 使用用途
 このfunctionを実行したエンティティの`Pos`を`Motion`に代入する。  
 NoGravityを付与していると2tick後に解除されるが、`NoGravity`をTagsに入れておくとその後再付与される。  
 * 使用方法  
-##### 投てき物を近くのプレイヤーに向かって飛ばす。
+#### 投てき物を近くのプレイヤーに向かって飛ばす。
 `execute as <projectile> facing entity @a[limit=1,sort=nearest] positioned 0.0 0.0 0.0 positioned ^ ^ ^1.15 run function calc:throw_projectile/`
 
-## 幾何学計算
 <a id="geometry"></a>
-### 距離取得
+# 幾何学計算
 <a id="geometry_distance"></a>
+## 距離取得
 * 使用用途  
 エンティティ間の距離を取得する。  
 store resultや`_ Ret`の参照で取得することができる。
 * 使用方法  
 基準となるエンティティをasに、距離を取りたいエンティティをatに指定してfunctionを実行する。  
-##### モブを基準に、プレイヤーとの距離を計算する。
+#### モブを基準に、プレイヤーとの距離を計算する。
 `execute as @e[type=Mob,limit=1] at @a[limit=1,sort=nearest] store result score _ _ run function calc:geometry/distance/`
 
-### 前方探索
 <a id="geometry_search_forward"></a>
+## 前方探索
 * 使用用途  
 エンティティの視点方向前方に(Blockがある|モブがいる)かを確認する。  
 探索を終了した地点には`0-0-0-0-0`が存在する。  
@@ -74,19 +77,19 @@ SearchForward:{
 ・`Align`  
 `1b`のとき`0-0-0-0-0`の位置が`align xyz positioned ~0.5 ~ ~0.5`と同じように調整される。
 
-##### 目線の高さから5mのうちブロックに当たるまで探索する。
+#### 目線の高さから5mのうちブロックに当たるまで探索する。
 ```
 data modify storage calc: SearchForward set value {Loop:5,Stop:[Block]}
 execute anchored eyes positioned ^ ^ ^ anchored feet run function calc:geometry/search_forward/
 ```
 
-### UUIDエンティティのtp・返却
 <a id="geometry_uuid_entity"></a>
+## UUIDエンティティのtp・返却
 `funciton calc:geometry/tp_00000`、`function calc:geometry/tp_00001`を実行すると、実行位置にUUIDエンティティがtpする。  
 `execute as <UUIDエンティティ> run funciton calc:geometry/return_marker`を実行すると、UUIDエンティティが`area:control_area 5 5 5`にtpする。
 
-## 総和・総積計算
 <a id="list"></a>
+# 総和・総積計算
 * 使用用途  
 与えられた数値の総和・総積を計算する。  
 store resultや`_ Ret`の参照で取得することができる。  
@@ -95,20 +98,20 @@ store resultや`_ Ret`の参照で取得することができる。
 ```
 List: List 計算するための数字群
 ```
-##### 基本コマンド
+#### 基本コマンド
 `function calc:list/%1%/%2%`  
 ・ `%1%`  
 計算方法を指定する。`sum`(総和)、`product`(総積)を指定できる。  
 ・ `%2%`  
 返り値の精度を指定する。`x1`(1倍)、`x100`(100倍)を指定できる。  
-##### 以下の数列の総和を100倍で取得する。
+#### 以下の数列の総和を100倍で取得する。
 ```
 data modify storage calc: List set value [2,7,1,9,5,6]
 execute store result score _ _ run function calc:list/sum/x100
 ```
 
-## 累乗計算
 <a id="power"></a>
+# 累乗計算
 * 使用用途  
 底と指数を指定することで、累乗計算をする。  
 store resultや`_ Calc`の参照で取得することができる。  
@@ -120,14 +123,14 @@ Power: {
   value: int 指数
 }
 ```
-##### 2の10乗を計算する
+#### 2の10乗を計算する
 ```
 data modify storage calc: Power set value {Base:2,value:10}
 function calc:power/
 ```
 
-## bit演算
 <a id="bit"></a>
+# bit演算
 * 使用用途  
 特定桁のフラグを立てたり落としたり、上からN番目に出てくるBitの桁を計算したりする。  
 store resultや`_ Ret`の参照で取得することができる。  
@@ -148,19 +151,19 @@ Bit: {
 | 2 | FlagsのDigit桁のフラグを落とす | Flags,Digit | フラグを落とした後のFlags |
 | 3 | Flagsの上からNumber番目に出てくるBitの桁を返す | Flags,Number | Number番目に出てきたBitの桁 |
 
-##### Flags`110001001`の3桁目にフラグを立てる。
+#### Flags`110001001`の3桁目にフラグを立てる。
 ```
 data modify storage Bit set value {Flags:393,Digit:3,Operation:1}
 function calc:bit/
 ```
-##### Flags`110011101`の上から5番目に出てくるBitの桁を取得する。
+#### Flags`110011101`の上から5番目に出てくるBitの桁を取得する。
 ```
 data modify storage Bit set value {Flags:413,Number:5,Operation:3}
 function calc:bit/
 ```
 
-## テキスト表示
 <a id="show_text"></a>
+# テキスト表示
 * 使用用途  
 サブタイトル・アクションバーに指定文字列を表示する。  
 プレイヤーが設定できる"テキスト現在位置"の設定位置に表示する。  
@@ -170,44 +173,59 @@ function calc:bit/
 TextLength : int 指定文字列の長さを指定
 Text : String 表示させる文字列を指定  JSONテキストでもよい
 ```
-##### 基本コマンド
+#### 基本コマンド
 `function calc:show_text/%1%`  
 ・ `%1%`  
 表示する場所を指定する。`subtitle`、`actionbar`を指定できる。
 
-##### subtitleに"TEST"と表示させる。
+#### subtitleに"TEST"と表示させる。
 ```
 data modify storage calc: Text set value '{"translate":"TEST"}'
 data modify storage calc: TextLength set value 4
 function calc:show_text/subtitle
 ```
 
-## 各種取得
 <a id="get"></a>
-### 特定方向角取得
+# 各種取得
 <a id="angle"></a>
+## 特定方向角取得
 * 使用用途  
 asで指定したエンティティが別のエンティティや座標に視線を向けているときのRotationを取得する。  
-取得したデータはストレージの`calc: Rotaion`に記録される。  
+取得したデータはストレージの`calc: Rotaion.<1~3>`に記録される。  
+格納先に指定した番号にデータが記録される。
 * 使用方法  
+#### 基本コマンド
+`function calc:get/angle/%1%`  
+・ `%1%`  
+格納するデータの番号を指定する。1から3が使用可能。
 ```
-execute as <SourceEntity> at <Destination> run function calc:get/angle
-execute as <SourceEntity> positioned xyz run function calc:get/angle
+execute as <SourceEntity> at <Destination> run function calc:get/angle/1
+data get storage calc: Rotation.1
+
+execute as <SourceEntity> positioned xyz run function calc:get/angle/3
+data get storage calc: Rotation.3
 ```
 
-## 各種セット
 <a id="set"></a>
-### 視点ランダム
+# 各種セット
 <a id="random_rotation"></a>
+## 視点ランダム
 * 使用用途  
 asで指定したエンティティのRotationをランダムに指定する。  
 * 使用方法  
 `execute as <entity> run function calc:set/random_rotation`
 
-## ターゲット特定
+<a id="random_pose_head"></a>
+## 頭の向きランダム
+*　使用用途  
+asで指定した防具たての`Pose.Head`をランダムな向きにする。  
+* 使用方法  
+`execute as @e[type=armor_stand] run functino calc:set/random_pose_head`
+
 <a id="target"></a>
-### 遠距離ターゲット特定
+# ターゲット特定
 <a id="caster"></a>
+## 遠距離ターゲット特定
 * 使用用途  
 10mずつ視線上にいる一番近いMobを特定する。  
 特定された敵には`CasterTarget`タグが付与される。
@@ -219,4 +237,62 @@ Depth : int 探索する最長距離を指定する。Depth*10mまで探索す�
 ```
 data modify storage calc: Depth set value 10
 function calc:target/caster/catch
+```
+
+<a id="flip"></a>
+# フリップ操作
+<a id="round"></a>
+## 角度範囲変更
+* 使用用途  
+`Rotation.<1..3>[0]`の角度の範囲を0\~360に、`Rotation.<1..3>[1]`の角度の範囲を-90\~90に変更する。  
+* 使用方法
+`calc:`ストレージにデータを指定する。
+```
+Rotation: {
+  <1..3>: [     : 使用するデータ。
+    XRotation,  : float 水平方向の角度。
+    YRotation   : float 垂直方向の角度。
+  ]
+}
+```
+#### 基本コマンド
+`function calc:flip/round/%1%`  
+・ `%1%`  
+使用するデータを指定する。1から3が使用可能。
+```
+data modify storage calc: Rotation.2 set value [-60.0f,-40.0f]
+function calc:flip/round/2
+# -> calc: Rotation.2:[300.0f,-40.0f]
+```
+
+<a id="flip-main"></a>
+## 各種フリップ
+* 使用用途  
+複数のRotationデータを用いて角度を求める。  
+* 使用方法
+`calc:`ストレージにデータを指定する。
+```
+Rotation: {
+  <1..3>: [     : 使用するデータ。
+    XRotation,  : float 水平方向の角度。
+    YRotation   : float 垂直方向の角度。
+  ]
+}
+```
+#### base0flip3
+Rotation.3のデータを操作する。  
+[0]は180°反転、[1]は上下反転する。  
+結果にはroundで範囲変更されたものになる。
+```
+data modify storage calc: Rotation.3 set value [-40.0f,30.0f]
+function calc:flip/base0flip3
+# -> calc: Rotation.3:[140.0f,-30.0f]
+```
+##### base2flip1to3
+Rotation.2のデータとRotation.1のデータを使用して計算した結果をRotation.3に反映する。  
+大雑把な計算は以下の通りになる。  
+`Rotation.3 = (Rotation.2 * 2) - Rotation.1`
+```
+function calc:flip/base2flip1to3
+# 計算例は省略
 ```
