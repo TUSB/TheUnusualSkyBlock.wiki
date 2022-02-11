@@ -110,3 +110,13 @@
 | 種類 | 名前 | 説明 |
 |-|-|-|
 | Tags | SkillSnowball | `SkillSnowball`タグが付与された雪玉の騎乗元に付与する。 |
+
+# LimitedTrades
+* 交易回数が有限の村人に付与する。  
+* `DeathLootTableSeed`が0lになったときに自身がkillされる。
+
+### 必要なデータ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Entity_NBT | DeathLootTable | 指定するルートテーブルは任意だが、これがないとSeedが消えてしまう。 |
+| Entity_NBT | DeathLootTableSeed | Long型。  交易回数を指定する。 |
