@@ -79,7 +79,7 @@ SearchForward:{
 
 #### 目線の高さから5mのうちブロックに当たるまで探索する。
 ```
-data modify storage calc: SearchForward set value {Loop:5,Stop:[Block]}
+data modify storage calc: SearchForward set value {Loop:5d,Stop:[Block]}
 execute anchored eyes positioned ^ ^ ^ anchored feet run function calc:geometry/search_forward/
 ```
 
