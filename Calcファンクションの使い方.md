@@ -150,6 +150,7 @@ Bit: {
 | 1 | FlagsのDigit桁にフラグを立てる | Flags,Digit | フラグを立てた後のFlags |
 | 2 | FlagsのDigit桁のフラグを落とす | Flags,Digit | フラグを落とした後のFlags |
 | 3 | Flagsの上からNumber番目に出てくるBitの桁を返す | Flags,Number | Number番目に出てきたBitの桁 |
+| 4 | FlagsのDigit桁のフラグを返す | Flags,Digit | Digit桁のフラグの状態(0 or 1) |
 
 #### Flags`110001001`の3桁目にフラグを立てる。
 ```
@@ -159,6 +160,11 @@ function calc:bit/
 #### Flags`110011101`の上から5番目に出てくるBitの桁を取得する。
 ```
 data modify storage Bit set value {Flags:413,Number:5,Operation:3}
+function calc:bit/
+```
+#### Flags`110011101`の4桁目のフラグを取得する。
+```
+data modify storage Bit set value {Flags:413,Digit:4,Operation:4}
 function calc:bit/
 ```
 
