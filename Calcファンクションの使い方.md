@@ -40,7 +40,7 @@ functionからはstore resultで取得、チャット・コマンドブロック
 NoGravityを付与していると2tick後に解除されるが、`NoGravity`をTagsに入れておくとその後再付与される。  
 * 使用方法  
 #### 投てき物を近くのプレイヤーに向かって飛ばす。
-`execute as <projectile> facing entity @a[limit=1,sort=nearest] positioned 0.0 0.0 0.0 positioned ^ ^ ^1.15 run function calc:throw_projectile/`
+`execute as <projectile> facing entity @a[limit=1,sort=nearest] feet positioned 0.0 0.0 0.0 positioned ^ ^ ^1.15 run function calc:throw_projectile/`
 
 <a id="geometry"></a>
 # 幾何学計算
