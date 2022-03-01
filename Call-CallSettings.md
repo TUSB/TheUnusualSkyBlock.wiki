@@ -55,6 +55,7 @@ CallSkillの実行者をTargetに変更する。
 |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 | Flip |  | x | bool型。  `true`の場合反対の向きに合わせる。 |
 
+実行順番は、`Target`→`Flip`→`Direction`となる。
 
 #### "Facing"
 向きをTargetの位置に合わせる。
