@@ -73,7 +73,7 @@ AI
 [[mobの仕様#Call類]]
 
 #### ・`Block`
-任意。`CallOnBlock`タグの付与が必要。SmartMotionを使用したうえで、Breakモードでブロックに当たって消滅した際に実行されるスキルを指定する。  
+任意。`CallOnBlock`タグの付与が必要。SmartMotionを使用したうえで、ブロックに当たった際に実行されるスキルを指定する。  
 [[mobの仕様#Call類]]
 
 ---
