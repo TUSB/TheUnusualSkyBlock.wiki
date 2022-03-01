@@ -99,8 +99,14 @@
 アイテムに`{Item:{tag:{NeverRemain:true}}}`のNBTが付与されているとき、初期化処理時にkillされる。
 
 # Skill
-* スキルに使用する飛翔物に付与する。  
-* ダメージを与えた時に、スキルの処理を実行するために必要。`player:trigger/projectile/skill`に処理を追加する。
+* スキルに使用するエンティティに必ず付与する。
+* `skill:tick`に処理を追加する
+* ダメージを与えた時に、スキルの処理を実行するためにも必要。`player:trigger/projectile/skill`に処理を追加する。
+
+### 必要なデータ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Tags | NativeSkill | `main:task/native`からの呼び出し |
 
 # SkillSnowball
 * 飛翔物スキルの演出に使用する雪玉に付与する。  
@@ -120,3 +126,11 @@
 |-|-|-|
 | Entity_NBT | DeathLootTable | 指定するルートテーブルは任意だが、これがないとSeedが消えてしまう。 |
 | Entity_NBT | DeathLootTableSeed | Long型。  交易回数を指定する。 |
+
+# SmartMotion
+* いろは丸氏のSmartMotionを呼び出すために必要。
+
+### 必要なデータ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Tags | NativeSkill | `main:task/native`からの呼び出し |
