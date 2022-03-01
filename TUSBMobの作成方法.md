@@ -14,6 +14,8 @@
 * [3. 作成終了後](#3)
 * [4. 上級者向け](#4)
   * [4-1. Passengerの設定](#4-1)
+  * [4-2. 交易の設定](#4-2)
+  * [4-3. SmartMotionの設定](#4-3)
 
 <a id="1"></a>
 ## 1. スプレッドシートでMobを作成する。
@@ -118,3 +120,28 @@ pig {Passengers[{cow},{sheep}]}
 スプレッドシートのP1,P2に上に乗っけるMobを記述して、C1にチェックを付けない。  
 ![4-1. Passengerの設定](https://media.discordapp.net/attachments/927178445010649131/933283190678884352/unknown.png)  
 Cxにチェックを付けると、そこまでで一つのPassengerにまとめられる。
+
+<a id="4-2"></a>
+### 4-2. 交易の設定
+[v13 アイテム - 村人取引](https://docs.google.com/spreadsheets/d/1-O_TOwbs37YKWypL-F9jslmdExLHbMqJ_5l07MgdL0c/edit#gid=238582634)で指定した交易設定をMobに反映させることができる。  
+![4-2. 交易の設定](https://media.discordapp.net/attachments/927178445010649131/948082059002380319/unknown.png)  
+1. 村人取引の列に上記のページで作成したデータ名を指定。
+2. profession,type列で村人の見た目を指定。
+3. 一定回数取引したら消滅させる場合、取引回数列で回数を指定。
+
+<a id="4-3"></a>
+### 4-3. SmartMotionの設定
+https://github.com/Irohamaru/SmartMotion についての設定をすることができる。  
+
+![4-3. SmartMotionの設定](https://media.discordapp.net/attachments/927178445010649131/948082827960934430/unknown.png)  
+
+SmartMotion列では、SmartMotionを使用したときの動作種類を指定することができる。  
+
+| 種類 | 説明 |
+| - | - |
+| Break | ブロックに当たったら消滅 |
+| Stick | ブロックに当たったら停止 |
+| Slide | ブロックに当たった際の処理無し(SmartMotionタグのみを付与) |
+| Bounce | ブロックに当たったら跳ね返り |
+
+SmartMotionの有効化や速度についてはCallSkillで操作する。[CallSkill-SmartMotion](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Call-CallSkill#smartmotion)を参照。
