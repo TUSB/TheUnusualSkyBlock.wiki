@@ -207,9 +207,9 @@ Mobのステータスを変更する。
 | Defence |  |  | × | 攻撃力の基礎値を指定する。 |
 | SpecialAttack |  |  | × | 攻撃力の基礎値を指定する。 |
 | SpecialDefence |  |  | × | 攻撃力の基礎値を指定する。 |
-| ↑ | Set |  | × | int型。  指定した値に変更 |
-| ↑ | Add |  | × | int型。  指定した値をだけ加算する。 |
-| ↑ | Limit |  | × | 値の上限・下限を指定する。 |
+| ↑(上記スキルデータ全て) | Set |  | × | int型。  指定した値に変更 |
+| ↑(上記スキルデータ全て) | Add |  | × | int型。  指定した値をだけ加算する。 |
+| ↑(上記スキルデータ全て) | Limit |  | × | 値の上限・下限を指定する。 |
 
 </details>
 
@@ -273,6 +273,27 @@ Mobのステータスを変更する。
 | ----------- | ------ | ----- | ---- | -------- |
 | Multiplier |  |  | × | double型。  HP回復量にかける倍率を指定する。  小数第4位まで有効。デフォルトは1倍 |
 | Range |  |  | × | int型。  HP回復をする範囲の半径。1mずつ指定でき、最大32mまで指定できる。デフォルトは8m |
+
+#### "SmartMotion"
+エンティティをMotion移動させる
+<details>
+  <summary>長いので圧縮</summary>
+
+いろは丸氏の[Irohamaru/SmartMotion](https://github.com/Irohamaru/SmartMotion)を使用する。  
+各引数に関する詳しい説明は、[ここを参照](https://github.com/Irohamaru/SmartMotion#readme)すること。  
+SmartMotionの動作種類については、Mobシートで指定すること。
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| TP |  |  | × | boolen型。  テレポートするとき、もしくはSmartMotionを有効化するときに`true`にする。 |
+| Start |  |  | x | boolen型。  `true`にするとSmartMotionを有効化する。 |
+| Stop |  |  | x | boolen型。  `true`にするとSmartMotionを無効化する。 |
+| Speed |  |  | x | 移動速度を指定する。  (0～1000の範囲、100=1block/tick) |
+| Gravity |  |  | x | 重力を指定する。  (0～1000の範囲、100=1block/tick) |
+| ↑(Speed,Gravity) | Set |  | x | int型。  指定した値に設定する。 |
+| ↑(Speed,Gravity) | Add |  | x | int型。  指定した値を加算する。 |
+
+</details>
 
 <details>
   <summary>テンプレート</summary>
@@ -408,3 +429,7 @@ Mobのステータスを変更する。
 {Name:"Heal",Range:8,Multiplier:1.0d}
 ```
 
+* `"SmartMotion"`
+```
+{Name:"SmartMotion",TP:1b,Speed:{Set:300}}
+```
