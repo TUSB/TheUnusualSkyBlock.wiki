@@ -9,6 +9,7 @@ AI
 ┣ Damage
 ┣ Initial
 ┣ Attack
+┣ Block
 ┣ Passenger
 ┃ ┣ Type
 ┃ ┣ Check
@@ -69,6 +70,10 @@ AI
 
 #### ・`Attack`
 任意。`CallOnAttack`タグの付与が必要。Mobがプレイヤーに直接攻撃したとき、Mobが投てきしたエンティティ(撃った矢など)がプレイヤーに当たったときに実行されるスキルを指定する。  
+[[mobの仕様#Call類]]
+
+#### ・`Block`
+任意。`CallOnBlock`タグの付与が必要。SmartMotionを使用したうえで、Breakモードでブロックに当たって消滅した際に実行されるスキルを指定する。  
 [[mobの仕様#Call類]]
 
 ---
