@@ -272,6 +272,10 @@ ArmorItemsやHandItemsの指定はここ。
 チェックを入れると`SpawnParticles`タグが付与される。  
 召喚時の湯気が表示されるようになる。
 
+* ダメージ判定  
+投てき物以外にダメージ判定を持たせるときにチェックを入れる。  
+雪玉には自動で付与される。矢にチェックを入れてはいけない。
+
 * 村人取引  
 [v13 アイテム - 村人取引](https://docs.google.com/spreadsheets/d/1-O_TOwbs37YKWypL-F9jslmdExLHbMqJ_5l07MgdL0c/edit#gid=238582634)シートの村人データを選択する。
 
