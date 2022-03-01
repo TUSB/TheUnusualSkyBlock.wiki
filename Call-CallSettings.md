@@ -53,6 +53,8 @@ CallSkillの実行者をTargetに変更する。
 | DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
 | Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
+| Flip |  | x | bool型。  `true`の場合反対の向きに合わせる。 |
+
 
 #### "Facing"
 向きをTargetの位置に合わせる。
