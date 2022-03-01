@@ -286,8 +286,8 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | TP |  |  | × | boolen型。  テレポートするとき、もしくはSmartMotionを有効化するときに`true`にする。 |
-| Start |  |  | x | boolen型。  `true`にするとSmartMotionを有効化する。 |
-| Stop |  |  | x | boolen型。  `true`にするとSmartMotionを無効化する。 |
+| Start |  |  | x | bool型。  `true`にするとSmartMotionを有効化する。 |
+| Stop |  |  | x | bool型。  `true`にするとSmartMotionを無効化する。 |
 | Speed |  |  | x | 移動速度を指定する。  (0～1000の範囲、100=1block/tick) |
 | Gravity |  |  | x | 重力を指定する。  (0～1000の範囲、100=1block/tick) |
 | ↑(Speed,Gravity) | Set |  | x | int型。  指定した値に設定する。 |
