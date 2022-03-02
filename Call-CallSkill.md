@@ -169,10 +169,10 @@ Mobやプレイヤーにダメージを与える。
 | Up |  |  | × | 既存の[Move](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#move)の`Front`の方向(上下移動)に干渉する。(+が上方向) |
 | Horizontal |  |  | × | 既存の[Rotate](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#rotate)の`Horizontal`の方向(水平方向)に干渉する。 |
 | Vertical |  |  | × | 既存の[Rotate](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#rotate)の`Vertical`の方向(垂直方向)に干渉する。 |
-| ↑ | Add |  | × | double型。方向の指定に対し加減算を行う。 |
-| ↑ | Limit |  | × | double型。`Add`の加減算に対しての制限を指定する。 |
-| ↑ | Set |  | × | double型。現在の値を強制的に変更する。 |
-| ↑ | Range |  | × | double型。 AddやSetの値のばらつき度を指定する。<br>Add・SetがX、RangeがYの場合、X~(X+Y)となる。 |
+| ↑(上記スキルデータ全て) | Add |  | × | double型。方向の指定に対し加減算を行う。 |
+| ↑(上記スキルデータ全て) | Limit |  | × | double型。`Add`の加減算に対しての制限を指定する。 |
+| ↑(上記スキルデータ全て) | Set |  | × | double型。現在の値を強制的に変更する。 |
+| ↑(上記スキルデータ全て) | Range |  | × | double型。 AddやSetの値のばらつき度を指定する。<br>Add・SetがX、RangeがYの場合、X~(X+Y)となる。 |
 
 </details>
 
