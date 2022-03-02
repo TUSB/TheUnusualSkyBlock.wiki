@@ -179,7 +179,7 @@ Mobやプレイヤーにダメージを与える。
 
 #### "ChangeAI"
 MobのAIを変更する。  
-変更可能なトリガーは`Death`,`Time`,`Damage`,`Attack`,`Passenger`
+変更可能なトリガーは`Death`,`Time`,`Damage`,`Attack`,`Passenger`,`Block`
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | Death |  |  | × | List型。  変更する`Death`のスキルの内容を記述する。 |
@@ -187,6 +187,7 @@ MobのAIを変更する。
 | Damage |  |  | × | List型。  変更する`Damage`のスキルの内容を記述する。 |
 | Attack |  |  | × | List型。  変更する`Attack`のスキルの内容を記述する。 |
 | Passenger |  |  | × | List型。  変更する`Passenger`のスキルの内容を記述する。 |
+| Block |  |  | × | List型。  変更する`Block`のスキルの内容を記述する。 |
 
 #### "ChangeStatus"
 Mobのステータスを変更する。  
