@@ -124,6 +124,7 @@ Cxにチェックを付けると、そこまでで一つのPassengerにまとめ
 <a id="4-2"></a>
 ### 4-2. 交易の設定
 [v13 アイテム - 村人取引](https://docs.google.com/spreadsheets/d/1-O_TOwbs37YKWypL-F9jslmdExLHbMqJ_5l07MgdL0c/edit#gid=238582634)で指定した交易設定をMobに反映させることができる。  
+取引テータの作成方法は[こちらを参照](https://github.com/TUSB/TheUnusualSkyBlock/wiki/%E6%9D%91%E4%BA%BA%E5%8F%96%E5%BC%95%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)すること。  
 ![4-2. 交易の設定](https://media.discordapp.net/attachments/927178445010649131/948082059002380319/unknown.png)  
 1. 村人取引の列に上記のページで作成したデータ名を指定。
 2. profession,type列で村人の見た目を指定。
