@@ -173,3 +173,30 @@ CallDamageに指定
 CustomNameに`自身の名前 Lv10`のようにレベルが表示される。  
 透明化の効果を持っているモブは表示されない(仕様)。  
 反転の名前(`Grumm`など)やレベルを表示させたくない場合は、シートのベース列のTagsに`HideLevel`タグを追加する。
+
+# カスタムDeathLootTable
+死亡時に落とすアイテムを設定する。複数設定でき、それぞれに確率と個数を設定することができる。  
+`HasLootTable`タグを持っている場合、死亡処理で実行される。
+
+```
+LootTable #List
+└ {
+　 ├ Name
+　 ├ Chance
+　 ├ Count
+　 └ CountRange
+```
+
+#### Name
+必須。ルートテーブルのパスを指定する。
+
+#### Chance
+必須。double型。0~1の範囲で確率を指定する。
+
+#### Count
+必須。int型。落とすアイテムの数を指定する。  
+ここで個数設定をするため、ルートテーブル内での個数は無視される。
+
+#### CountRange
+任意。int型。指定することで、アイテムの個数を`Count ~ CountRange`にすることができる。  
+CountとCountRangeの数値の合計が99を超えないようにする。
