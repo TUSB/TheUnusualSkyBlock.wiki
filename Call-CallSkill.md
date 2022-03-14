@@ -297,6 +297,14 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 
 </details>
 
+#### "Reraise"
+死亡をキャンセルする。  
+既に付与されているときは失敗する。
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| RaiseCount |  |  | o | int型。  復活回数を指定する。未指定の場合1回になる。 |
+
 <details>
   <summary>テンプレート</summary>
 
@@ -434,4 +442,9 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 * `"SmartMotion"`
 ```
 {Name:"SmartMotion",OnBlock:"Bounce",TP:true,Start:true,Speed:{Set:300},Gravity:{Set:50}}
+```
+
+* `"Reraise"`
+```
+{Name:"Reraise",RaiseCount:3}
 ```
