@@ -42,3 +42,5 @@ python -m pip install pandas
 python -m pip install oauth2client
 ```
 の3つを実行し、モジュールをインストールする。  
+vscodeで実行したい`.py`ファイルを開き、F5キーを押すと実行できる。  
+始めて実行する場合は実行構成の設定が必要。
