@@ -258,6 +258,18 @@ Mobのステータスを変更する。
 
 </details>
 
+<details>
+  <summary>"FrozenLaser"</summary>
+
+ダメージはない。  
+プレイヤーに当たったときに周囲2.5mのプレイヤーへ[凍結](https://github.com/TUSB/TheUnusualSkyBlock/wiki/特殊デバフ#凍結)デバフとウィザー(10s Amplifier:1)を与える。
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Loop |  |  | ○ | 1Loopあたり0.5mの距離になる。 |
+
+</details>
+
 </details>
 
 #### "Rotate"
@@ -426,7 +438,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 
 * `"Laser"`
 ```
-{Name:"Laser",Loop:50,Argument:{}}
+{Name:"Laser",Loop:50,Laser:"",Argument:{}}
 ```
 
 * `"Rotate"`
