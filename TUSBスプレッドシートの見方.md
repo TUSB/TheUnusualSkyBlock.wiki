@@ -275,6 +275,10 @@ Mobの英名を記述する。
 モブに付与するNBTを記述する。  
 CustomNameやポーションのエフェクトの指定はここ。
 
+* 見た目  
+モブの見た目NBTを記述する。  
+ArmorItemsやHandItemsの指定はここ。  
+
 * PortalCooldown  
 PortalCooldownの値を記述する。  
 ここを書くと`CooldownRequired`タグが付与される。
@@ -282,21 +286,29 @@ PortalCooldownの値を記述する。
 * DeathLootTable  
 モブの[DeathLootTable](https://github.com/TUSB/TheUnusualSkyBlock/wiki/LootTable)を指定する。
 
-* 見た目  
-モブの見た目NBTを記述する。  
-ArmorItemsやHandItemsの指定はここ。  
+* カスタム_参照  
+モブのカスタムDeathLootTableで落とすアイテムをアイテムシートから参照する場合、ここで選択する。
 
-* モブ  
-チェックを入れると`Mob`タグが付与される。  
-プレイヤースキルが当たるようになり、各種ステータスの設定ができるようになる。
+* カスタムLoot  
+`カスタム_参照`で選択したアイテムのLootTableパスが表示される。
 
-* 演出  
-チェックを入れると`SpawnParticles`タグが付与される。  
-召喚時の湯気が表示されるようになる。
+* カスタムItem  
+モブのカスタムDeathLootTableで落とすアイテムを指定する。
 
-* ダメージ判定  
-投てき物以外にダメージ判定を持たせるときにチェックを入れる。  
-雪玉には自動で付与される。矢にチェックを入れてはいけない。
+* カスタムtag  
+`カスタムItem`で指定したアイテムのNBTを記述する。
+
+* Count  
+アイテムを落とす数を指定する。  
+`カスタム_参照`の場合、個数が上書きされる。  
+`カスタムItem`の場合、未指定だと1個になる。
+
+* CountRange  
+アイテムを落とす数をCount ~ CountRange にする。  
+CountとCountRangeを足した数が99を超えないようにする。
+
+* Chance  
+アイテムを落とす確率を 0 ~ 1.0 の間で指定する。
 
 * 村人取引  
 [v13 アイテム - 村人取引](https://docs.google.com/spreadsheets/d/1-O_TOwbs37YKWypL-F9jslmdExLHbMqJ_5l07MgdL0c/edit#gid=238582634)シートの村人データを選択する。
@@ -313,7 +325,26 @@ ArmorItemsやHandItemsの指定はここ。
 * Offers  
 村人取引で指定した村人の`Offers`データが自動で記入される。
 
-* Death～Time_Exit  
+* モブ  
+チェックを入れると`Mob`タグが付与される。  
+プレイヤースキルが当たるようになり、各種ステータスの設定ができるようになる。
+
+* 演出  
+チェックを入れると`SpawnParticles`タグが付与される。  
+召喚時の湯気が表示されるようになる。
+
+* ダメージ判定  
+投てき物以外にダメージ判定を持たせるときにチェックを入れる。  
+雪玉には自動で付与される。矢にチェックを入れてはいけない。
+
+* SmartMotion  
+モブのSmartMotionでの動作を指定する。  
+`"Break"` ブロックに当たると消える。  
+`"Stick"` ブロックに当たるとくっつく。  
+`"Bounce"` ブロックに当たると跳ね返る。  
+`"Slide"` ブロックに当たった際の動作なし。
+
+* Initialize～Condition  
 モブのAIを指定する。  
 各項目の説明や指定方法は、[[mobのAI]]を参照。
 
