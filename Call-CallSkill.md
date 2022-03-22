@@ -141,7 +141,7 @@ Mobやプレイヤーにダメージを与える。
 |  | Lightning |  | × | int型。雷属性ダメージ値を指定する。 |
 |  | Light |  | × | int型。光属性ダメージ値を指定する。 |
 |  | Dark |  | × | int型。闇属性ダメージ値を指定する。 |
-| Player | Damage |  | × | プレイヤーへダメージを与える。  double型。<br>指定しない場合、自身の魔法攻撃力の値になる。 |
+| Player | Damage |  | × | プレイヤーおよび`Friendly`チームのエンティティへダメージを与える。  double型。<br>指定しない場合、自身の魔法攻撃力の値になる。 |
 |  | EPF |  | × | int型。  軽減効果のある[エンチャントプロテクションファクター](https://minecraft.gamepedia.com/Armor#Enchantments)の合計値を指定する。 |
 |  | DamageType |  | × | List型  `EPF`が未指定もしくは0未満の場合、プレイヤーのどののエンチャントを参照してEPFを自動取得するか指定する。<br>デフォルトは`"Global"`  `"Global"`:ダメージ軽減 `"Fire"`:火炎耐性 `"Blast"`:爆発耐性 `"Projectile"`:飛び道具耐性 `"Fall"`:落下耐性 |
 |  | DisableParticle |  | × | bool型。  `true`の場合、パーティクルを表示する。 |
