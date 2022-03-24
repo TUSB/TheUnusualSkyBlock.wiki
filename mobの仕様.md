@@ -1,15 +1,22 @@
+## 目次
+
+* [ステータス](#status)
+* [行動AI](#behavior_ai)
+* [Mob情報のストレージ管理](#mob_storage)
+* [CustomNameへのレベル表示](#customname)
+* [カスタムDeathLootTable](#death_loot)
+
+<a id="status"></a>
 # ステータス
 * [[mobのステータス]]
 
+<a id="behavior_ai"></a>
 # 行動AI
 * [[mobのAI]]
 ## Call類
 ### 指定方法
 `AI.Death`,`AI.Time`,`AI.Damage`,`AI.Initial`,`AI.Attack`,`AI.Passenger.Call`,`AI.Block`,`AI.Turn[].Skill[].Call`で指定する。  
 リスト形式になっており、`Execute`タグでどのように実行させるかを変えられる。10個までスキルを登録できる。
-
-<details>
-  <summary>構造説明 (展開して詳しい内容を表示)</summary>
 
 ```
 root #List
@@ -114,8 +121,6 @@ Turnで実行するスキルの`Call[0]`のスキルにのみ使用する。
 #### ・`<孫タグ>`
 子タグの下のデータ。
 
-</details>
-
 Mobが実行できるスキルの詳細設定一覧  
 * [[Call-CallSkill]]  
 * [[Call-CallCondition]]
@@ -165,15 +170,18 @@ CallDamageに指定
 [{Execute:"If",Condition:[{Name:"RandomChance",Chance:0.33}],Name:"Message",Message:'{"text":"A 33%"}'},{Condition:[{Name:"RandomChance",Chance:0.33}],Name:"Message",Message:'{"text":"B 33%"}'},{Name:"Message",Message:'{"text":"C 33%"}'}]
 ```
 
+<a id="mob_storage"></a>
 # Mob情報のストレージ管理
 * [[トロッコスポナーに対してのプロセス]]
 * [[MOBのフォルダ説明]]
 
+<a id="customname"></a>
 # CustomNameへのレベル表示
 CustomNameに`自身の名前 Lv10`のようにレベルが表示される。  
 透明化の効果を持っているモブは表示されない(仕様)。  
 反転の名前(`Grumm`など)やレベルを表示させたくない場合は、シートのベース列のTagsに`HideLevel`タグを追加する。
 
+<a id="death_loot"></a>
 # カスタムDeathLootTable
 死亡時に落とすアイテムを設定する。複数設定でき、それぞれに確率と個数を設定することができる。  
 `HasLootTable`タグを持っている場合、死亡処理で実行される。
