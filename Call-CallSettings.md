@@ -42,7 +42,8 @@ CallSkillの実行者をTargetに変更する。
 | SpeedRange |  | × | dounble型。`Speed`のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 
 #### "Rotation"
-向きをTargetの向きに合わせる。
+向きをTargetの向きに合わせる。  
+または指定した向きに合わせる。
 > execute rotated  と同じ
 
 
