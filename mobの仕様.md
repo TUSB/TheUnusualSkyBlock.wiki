@@ -109,7 +109,8 @@ List型 `Fire` `Ice` `Lightning` `Light` `Dark`のみ指定可能。
 `Fire` `Ice`を記述した場合、炎属性、氷属性の攻撃をMobが受けた場合、スキルを実行する。
 
 #### ・`CallOnExit`
-Turnで実行するスキルの`Call[0]`のスキルにのみ使用する。  
+Turnで実行するスキルに設定する。  
+`Call[0]`に`CallOnExit`がある場合、動作する。  
 `true`の場合、TurnがExitするときにIntervalが0になったときと同じ動作をします。
 
 #### ・`<スキルデータ>`
