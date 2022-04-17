@@ -18,28 +18,16 @@ Mobをキルする。
 
 #### "Spawn"
 モブを召喚する。  
-<details>
-  <summary>長いので圧縮</summary>
 
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | SpawnEntities |  |  | ○ | [SpawnEntities](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのsummonコマンドの作り方#MOBの召喚データ)で指定したMobを召喚する。<br>  召喚されるMobのレベルは召喚したMobのレベルと同じになる。 |
-| Direction |  |  | × | 指定方向にMobを召喚する。<br>これを指定しない場合はMobと同じ向きに召喚する。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、<br>デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-| Absolute | Horizontal |  | × | Directionの方向決定方法を指定する。<br>`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  | Vertical |  | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
-| DirectionRange |  |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。<br>0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-| Speed |  |  | × | double型。召喚する位置を指定する。Directionの方向に、<br>指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
-| SpeedRange |  |  | ×  **Speed**が必須 | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。<br>  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 | Count |  |  | × | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
 | CountRange |  |  | × | int型。CountがX、CountRangeがYの場合、X\~(X+Y)体に召喚数をばらつかせる。指定する場合はCountも指定する。 |
-| Rotation | Direction |  | × | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、<br>デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
-|  | Absolute | Horizontal | × | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
-|  | DirectionRange |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。<br>0以上の指定をする。<br>  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
 
-※Targetへ方向を向ける引数は無くなったため、必要な場合はSettingsを使用してください。
-
-</details>
+※召喚位置を設定する引数や召喚するMobの向きを設定する引数は無くなったため、必要な場合はSettingsを使用してください。  
+位置：`At`,`Direction`  
+向き：`Rotation`,"Facing"
 
 #### "Step"
 指定方向に指定速度でMobを飛ばす。
@@ -338,16 +326,20 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 ```
 * `"Spawn"`  
 ```
-{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.0d,SpeedRange:8.0d,Count:2,CountRange:3}
+{Settings:[{Name:"Direction",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.0d,SpeedRange:8.0d}]Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Count:2,CountRange:3}
 ```
 ```
-{Settings:[{Name:"Facing",Target:{Look:"player",Radius:16}}],Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Speed:2.0d,SpeedRange:4.0d,Count:1,CountRange:2}
+{Settings:[{Name:"Direction",Target:{Look:"player",Radius:16}Speed:2.0d,SpeedRange:4.0d,}],Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Count:1,CountRange:2}
 ```
 ```
-{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,ArrowRain],Level:1}]],Direction:[0f,-90f],Speed:8d,Rotation:{Target:{Look:"player",Radius:24}}}
+{Settings:[{Name:"Direction",Direction:[0f,-90f],Speed:8d,},{Name:"Facing",Target:{Look:"player",Radius:24}}],Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,ArrowRain],Level:1}]]}
 ```
 ```
-{Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,ArrowRain],Level:1}]],Direction:[0f,-90f],Speed:8d,Rotation:{Direction:[0f,45f],DirectionRange:[360f,0f]}}
+{Settings:[{Name:"Direction",Direction:[0f,-90f],Speed:8d},{Name:"Rotation",Direction:[0f,45f],DirectionRange:[360f,0f]}],Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,ArrowRain],Level:1}]]}
+```
+※ 多重Spawnの例
+```
+{Settings:[{Name:"Direction",Direction:[-30f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d},{Name:"Facing",Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true}},{Name:"Rotation",Direction:[-30f,-5f]}],Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]]},{Settings:[{Name:"Direction",Direction:[-15f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d},{Name:"Facing",Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true}},{Name:"Rotation",Direction:[-15f,-5f]}],Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]]},{Settings:[{Name:"Direction",Direction:[0f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d},{Name:"Facing",Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true}},{Name:"Rotation",Direction:[0f,-5f]}],Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]]},{Settings:[{Name:"Direction",Direction:[15f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d},{Name:"Facing",Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true}},{Name:"Rotation",Direction:[15f,-5f]}],Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]]},{Settings:[{Name:"Direction",Direction:[30f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d},{Name:"Facing",Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true}},{Name:"Rotation",Direction:[30f,-5f]}],Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]]}
 ```
 
 * `"Step"`  
