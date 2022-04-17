@@ -21,7 +21,8 @@ AI
     ┣ Target
     ┃ ┣ Look
     ┃ ┣ Radius
-    ┃ ┗ IgnoreBlocks
+    ┃ ┣ IgnoreBlocks
+    ┃ ┗ Rotation
     ┣ Move
     ┃ ┣ Front
     ┃ ┣ Side
@@ -116,15 +117,20 @@ CallSkillのChangeTurn.Setで使用する。
 以下子タグの説明。
 
 #### ・`Look`
-必須。どの種類のMobに敵対するかを指定。`"Player"`,`"Friendly"`,`"Enemy"`,`"All"`のみ有効。`"player"`はプレイヤー、`"Friendly"`はプレイヤー含むFriendlyチームに入っているエンティティ、`"enemy"`はMobタグが付いているエンティティ、`"All"`は全てのMobが対象となる。
+必須。どの種類のMobに敵対するかを指定。`"Player"`,`"Friendly"`,`"Enemy"`,`"All"`,`"Fixed"`のみ有効。  
+`"player"`はプレイヤー、`"Friendly"`はプレイヤー含むFriendlyチームに入っているエンティティ、`"enemy"`はMobタグが付いているエンティティ、`"All"`は全てのMobが対象となる。  
+`"Fixed"`は自身の向きに対し相対的に固定の向きを見る。`Rotation`でどの方向を見るかを指定する。またこの場合`Radius`と`IgnoreBlocks`の指定が必要ない。
 
 #### ・`Radius`
-必須。探索範囲(半径 m)を指定する。int型の数値が有効。
+`Look`が`Fixed`以外ならば必須。探索範囲(半径 m)を指定する。int型の数値が有効。
 
 #### ・`IgnoreBlocks`
-必須。探索時に当たり判定のないブロック[(main:no_collision)](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#no_collisionjson)を無視するかどうかを指定する。bool値のみ有効。`true`の場合、ブロックがあればその時点で探索を中断する。`false`の場合、ブロックがあっても探索を続行する。  
+`Look`が`Fixed`以外ならば必須。探索時に当たり判定のないブロック[(main:no_collision)](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#no_collisionjson)を無視するかどうかを指定する。bool値のみ有効。`true`の場合、ブロックがあればその時点で探索を中断する。`false`の場合、ブロックがあっても探索を続行する。  
 未指定の場合、`false`と同じ挙動をする。  
 以上`Target`の子タグの説明。
+
+#### ・`Rotation`
+`Look`が`Fixed`ならば必須。`"LeftUp"`,`"LeftDown"`,`"RightUp"`,`"RightDown"`が有効。値の通りの方向を向く。
 
 ---
 
