@@ -27,7 +27,7 @@ Mobをキルする。
 
 ※召喚位置を設定する引数や召喚するMobの向きを設定する引数は無くなったため、必要な場合はSettingsを使用してください。  
 位置：`At`,`Direction`  
-向き：`Rotation`,"Facing"
+向き：`Rotation`,`"Facing"`
 
 #### "Step"
 指定方向に指定速度でMobを飛ばす。
