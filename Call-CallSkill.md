@@ -28,16 +28,16 @@ Mobをキルする。
 | Absolute | Horizontal |  | × | Directionの方向決定方法を指定する。<br>`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  | Vertical |  | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 | DirectionRange |  |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。<br>0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-| Target |  |  | × | Targetを探索し、そのエンティティへの方向にする。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 | Speed |  |  | × | double型。召喚する位置を指定する。Directionの方向に、<br>指定した数値分進んだ位置に召喚する。 0.01単位で指定する。 |
 | SpeedRange |  |  | ×  **Speed**が必須 | dounble型。召喚する位置のばらつき度を指定する。0以上の指定をする。<br>  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 | Count |  |  | × | int型。同時召喚数。Count、CountRange指定なしのときは1体となる。 |
 | CountRange |  |  | × | int型。CountがX、CountRangeがYの場合、X\~(X+Y)体に召喚数をばらつかせる。指定する場合はCountも指定する。 |
-| Rotation | Target |  | × | `"Spawn"`の向き補正をする。Targetを探索し、そのエンティティへの方向に向ける。  [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-|  | Direction |  | × | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、<br>デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
+| Rotation | Direction |  | × | 指定方向へと向ける。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、<br>デフォルトはMobの向きの相対向き指定となる。  0.01単位で指定する。 |
 |  | Absolute | Horizontal | × | Directionの方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 |  | DirectionRange |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。<br>0以上の指定をする。<br>  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+
+※Targetへ方向を向ける引数は無くなったため、必要な場合はSettingsを使用してください。
 
 </details>
 
@@ -52,9 +52,10 @@ Mobをキルする。
 | Absolute | Horizontal |  | × | Directionの方向決定方法を指定する。<br>`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  | Vertical |  | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 | DirectionRange |  |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。<br>0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
-| Target |  |  | × | Targetを探索し、そのエンティティへの方向にする。 [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
 | Speed |  |  | × | double型。飛ばす速度を指定する。 0.01単位で指定する。 |
 | SpeedRange |  |  | ×  **Speed**が必須 | dounble型。飛ばす速度のばらつき度を指定する。0以上の指定をする。<br>  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+
+※Targetへ方向を向ける引数は無くなったため、必要な場合はSettingsを使用してください。
 
 </details>
 
@@ -75,21 +76,14 @@ Mobをキルする。
 | NBT |  |  | ○ | MergeするNBTを指定する。 |
 
 #### "Teleport"
-Targetを探索し、そのエンティティへテレポートする。
-<details>
-  <summary>長いので圧縮</summary>
+指定した位置へエンティティへテレポートする。  
+テレポート座標に[`#main:no_collision`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#mainblocks)のブロックがある場合、そのブロックがない位置まで調整される。
 
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
-| Target |  |  | ○ | [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
-| Speed |  |  | × | double型。テレポートする位置を指定する。これを指定しない場合はTargetのエンティティと同じ位置にテレポートする。<br>  Directionの方向に、指定した数値分もしくはブロックに当たるまで進んだ位置にテレポートする。 0.01単位で指定する。 |
-| SpeedRange |  |  | ×  **Speed**が必須 | dounble型。テレポートする位置のばらつき度を指定する。0以上の指定をする。<br>  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
-| Direction |  |  | × | 指定方向にMobをテレポートする。  floatのリスト型。  Direction[0]は水平方向、Direction[1]は垂直方向(-が上、+が下)で、<br>デフォルトはTargetのエンティティの向きの相対向き指定となる。  0.01単位で指定する。 |
-| Absolute | Horizontal |  | × | Directionの方向決定方法を指定する。<br>`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
-|  | Vertical |  | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
-| DirectionRange |  |  | ×  **Direction**が必須 | floatのリスト型。  各方向のばらつき度を指定する。<br>0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
 | Message |  |  | × | bool型。`true`の場合、「＊ \<MOB\> はテレポートした！」のメッセージが表示される。 |
-</details>
+
+※テレポートさせる位置を指定する引数は削除されたため、必要な場合はSettingsを使用してください。
 
 #### "Message"
 tellrawで指定したJsonテキストを表示する。
@@ -333,6 +327,8 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 `CallSkill`に記述する例をまとめる。  
 シートに直接コピペすることができます。
 
+**必ずしも最新の仕様での記述でない可能性があります。**
+
 * `"Kill"`  
 ```
 {Name:"Kill"}
@@ -345,7 +341,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 {Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.0d,SpeedRange:8.0d,Count:2,CountRange:3}
 ```
 ```
-{Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Target:{Look:"player",Radius:16},Speed:2.0d,SpeedRange:4.0d,Count:1,CountRange:2}
+{Settings:[{Name:"Facing",Target:{Look:"player",Radius:16}}],Name:"Spawn",SpawnEntities:[[{Tags:[DebugRoom,Ground,Blow,Sinensama,SpawnParticles],Level:100}]],Speed:2.0d,SpeedRange:4.0d,Count:1,CountRange:2}
 ```
 ```
 {Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,ArrowRain],Level:1}]],Direction:[0f,-90f],Speed:8d,Rotation:{Target:{Look:"player",Radius:24}}}
@@ -353,17 +349,13 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 ```
 {Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,ArrowRain],Level:1}]],Direction:[0f,-90f],Speed:8d,Rotation:{Direction:[0f,45f],DirectionRange:[360f,0f]}}
 ```
-※ 多重Spawnの例
-```
-{Execute:"All",Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[-30f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[-30f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[-15f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[-15f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[0f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[0f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[15f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[15f,-5f]}},{Name:"Spawn",Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:16.0d,IgnoreBlocks:true}}],SpawnEntities:[[{Tags:[Global,Event,Shoot,EnemyBullet,5WayArrow],Level:1}]],Direction:[30f,-5f],Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Speed:0.2d,Rotation:{Target:{Look:"player",Radius:24.0d,IgnoreBlocks:true},Direction:[30f,-5f]}}
-```
 
 * `"Step"`  
 ```
 {Name:"Step",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:0.3d,SpeedRange:0.2d}
 ```
 ```
-{Name:"Step",Target:{Look:"player",Radius:16},Speed:0.08d,SpeedRange:1.2d}
+{Settings:[{Name:"Facing",Target:{Look:"player",Radius:16}}],Name:"Step",Speed:0.08d,SpeedRange:1.2d}
 ```
 
 * `"ChangeTurn"`  
@@ -384,10 +376,10 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 
 * `"Teleport"`  
 ```
-{Name:"Teleport",Target:{Look:"player",Radius:16},Direction:[-180f,-35f],Speed:6.0d,SpeedRange:2.0d,Message:true}
+{Settings:[{Name:"At",Target:{Look:"player",Radius:16}},{Name:"Direction",Direction:[-180f,-35f],Speed:6.0d,SpeedRange:2.0d}],Name:"Teleport",Message:true}
 ```
 ```
-{Name:"Teleport",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}
+{Settings:[{Name:"Direction",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}],Name:"Teleport"}
 ```
 * `"Message"`  ※ 主にデバッグ用  
 ```
