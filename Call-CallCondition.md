@@ -14,7 +14,7 @@ CallSkillのConditionについてまとめる。
 Targetを探索し、存在する場合成功する。  
 | 条件データ | 子タグ | 必須 | 内容説明 |
 | --------- | ------ | --------- | ------- |
-| Target |  | ○ | [`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形。 |
+| Target |  | ○ | [`CallSettingsのTarget`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Call-CallSettings#taget)と同じ形。 |
 | Half |  | × | Target(0-0-0-0-1)の位置を確認し、条件に合っていれば成功する。`"up"`,`"down"`,`"front"`,`"back"`が有効。`"up"`は、Mobの上(仰角5°以上)。`"down"`は、Mobの下(仰角5°以上)。`"front`"は、Mobの前方。`"back"`は、Mobの後方を確認する。 |
 
 #### "RandomChance"
