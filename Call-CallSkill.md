@@ -192,7 +192,10 @@ Mobのステータスを変更する。
 | SpecialDefence |  |  | × | 攻撃力の基礎値を指定する。 |
 | ↑(上記スキルデータ全て) | Set |  | × | int型。  指定した値に変更 |
 | ↑(上記スキルデータ全て) | Add |  | × | int型。  指定した値をだけ加算する。 |
-| ↑(上記スキルデータ全て) | Limit |  | × | 値の上限・下限を指定する。 |
+| ↑(上記スキルデータ全て) | Range |  | × | int型。  0～`Range` の範囲の数値を加算する。 |
+| ↑(上記スキルデータ全て) | Limit |  | × | int型。  値の上限・下限を指定する。 |
+
+結果 = Set + Add (+ 0～Range)
 
 </details>
 
@@ -288,6 +291,10 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 | Gravity |  |  | x | 重力を指定する。  (0～1000の範囲、100=1block/tick) |
 | ↑(Speed,Gravity) | Set |  | x | int型。  指定した値に設定する。 |
 | ↑(Speed,Gravity) | Add |  | x | int型。  指定した値を加算する。 |
+| ↑(Speed,Gravity) | Range |  | x | int型。  0～`Range` の範囲の数値を加算する。 |
+| ↑(Speed,Gravity) | Limit |  | x | int型。  値の上限・下限を指定する。 |
+
+結果 = Set + Add (+ 0～Range)
 
 </details>
 
