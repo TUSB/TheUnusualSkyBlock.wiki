@@ -88,16 +88,6 @@
 # NativeTask
 * このタグが付与されたエンティティが存在する限り、`main:task/native`が実行され続ける。
 
-# NeverRemain
-* 初期化処理時に、以下のデータがmergeされる。
-
-```
-{FallHurtMax:2147483647,FallingDistance:1E10f,DropItem:false,BlockState:{Name:"minecraft:command_block"},TileEntityData:{Command:"/setblock ~ ~ ~ minecraft:air",auto:true}}
-```
-
-#### 補足
-アイテムに`{Item:{tag:{NeverRemain:true}}}`のNBTが付与されているとき、初期化処理時にkillされる。
-
 # Skill
 * スキルに使用するエンティティに必ず付与する。
 * `skill:tick`に処理を追加する
@@ -134,3 +124,9 @@
 | 種類 | 名前 | 説明 |
 |-|-|-|
 | Tags | NativeSkill | `main:task/native`からの呼び出し |
+
+
+# NeverRemain
+旧`falling_block`エンティティ用タグ
+#### 補足
+`item`エンティティに`{Item:{tag:{NeverRemain:true}}}`のNBTが付与されているとき、初期化処理時にkillされる。
