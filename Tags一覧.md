@@ -127,6 +127,6 @@
 
 
 # NeverRemain
-旧`falling_block`エンティティ用タグ
+旧`falling_block`エンティティ用タグで、削除済み。下の補足の通りには使うことができる。
 #### 補足
 `item`エンティティに`{Item:{tag:{NeverRemain:true}}}`のNBTが付与されているとき、初期化処理時にkillされる。
