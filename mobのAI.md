@@ -14,6 +14,13 @@ AI
 ┃ ┣ Type
 ┃ ┣ Check
 ┃ ┗ Call
+┣ ProjectileDamage
+┃ ┣ Physical
+┃ ┣ Fire
+┃ ┣ Ice
+┃ ┣ Lightning
+┃ ┣ Light
+┃ ┗ Dark
 ┣ TurnCount
 ┗ Turn #List
   ┗ {
@@ -94,6 +101,11 @@ AI
 シート状だと`Call_Passenger`  
 [[mobの仕様#Call類]]  
 以上`Passengers`の子タグの説明。
+
+---
+
+#### ・`ProjectileDamage`
+味方側の弾に指定する攻撃力。`Physical`,`Fire`,`Ice`,`Lightning`,`Light`,`Dark`の各属性攻撃値を指定する。
 
 ---
 
