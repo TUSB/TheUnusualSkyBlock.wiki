@@ -284,7 +284,8 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | OnBlock |  |  | x |  ブロックに当たった際の挙動を変更する。以下指定可能な記述<br>  `"Break"`ブロックに当たると消える。<br>`"Stick"`ブロックに当たるとくっつく。<br>`"Bounce"`ブロックに当たると跳ね返る。<br>`"Slide"`タグ消し用。 |
-| TP |  |  | x | boolen型。  テレポートするとき、もしくはSmartMotionを有効化するときに`true`にする。 |
+| TP |  |  | x | bool型。  テレポートするとき、もしくはSmartMotionを有効化するときに`true`にする。 |
+| KeepRotation |  |  | x | bool型。  `TP`と同時に使用することができる。向きを変更せずに処理を続けることができる。 |
 | Start |  |  | x | bool型。  `true`にするとSmartMotionを有効化する。 |
 | Stop |  |  | x | bool型。  `true`にするとSmartMotionを無効化する。 |
 | Speed |  |  | x | 移動速度を指定する。  (0～1000の範囲、100=1block/tick) |
@@ -292,7 +293,9 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 | ↑(Speed,Gravity) | Set |  | x | int型。  指定した値に設定する。 |
 | ↑(Speed,Gravity) | Add |  | x | int型。  指定した値を加算する。 |
 | ↑(Speed,Gravity) | Range |  | x | int型。  0～`Range` の範囲の数値を加算する。 |
-| ↑(Speed,Gravity) | Limit |  | x | int型。  値の上限・下限を指定する。 |
+| ↑(Speed,Gravity) | Limit |  | x | int型。  値の上限・下限を指定する。 
+| Rotation | Horizontal |  | x | float型。  SmartMotionの処理上の向きを変更する。指定した値分加算する。 |
+|  | Vertical |  | x | float型。  SmartMotionの処理上の向きを変更する。指定した値分加算する。 ||
 
 結果 = Set + Add (+ 0～Range)
 
