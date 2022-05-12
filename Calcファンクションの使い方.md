@@ -51,8 +51,8 @@ NoGravityを付与していると2tick後に解除されるが、`NoGravity`をT
 store resultや`_ Ret`の参照で取得することができる。
 * 使用方法  
 基準となるエンティティをasに、距離を取りたいエンティティをatに指定してfunctionを実行する。  
-#### モブを基準に、プレイヤーとの距離を計算する。
-`execute as @e[type=Mob,limit=1] at @a[limit=1,sort=nearest] store result score _ _ run function calc:geometry/distance/`
+#### モブ(敵)を基準に、プレイヤーとの距離を計算する。
+`execute as @e[type=Enemy,limit=1] at @a[limit=1,sort=nearest] store result score _ _ run function calc:geometry/distance/`
 
 <a id="geometry_search_forward"></a>
 ## 前方探索
@@ -233,7 +233,7 @@ asで指定した防具たての`Pose.Head`をランダムな向きにする。
 <a id="caster"></a>
 ## 遠距離ターゲット特定
 * 使用用途  
-10mずつ視線上にいる一番近いMobを特定する。  
+10mずつ視線上にいる一番近いEnemyを特定する。  
 特定された敵には`CasterTarget`タグが付与される。
 * 使用方法
 `calc:`ストレージにデータを指定する。  
@@ -292,7 +292,7 @@ Rotation.3のデータを操作する。
 ```
 data modify storage calc: Rotation.3 set value [-40.0f,30.0f]
 function calc:flip/base0flip3
-# -> calc: Rotation.3:[140.0f,-30.0f]
+# -> calc: Rotation{3:[140.0f,-30.0f]}
 ```
 ##### base2flip1to3
 Rotation.2のデータとRotation.1のデータを使用して計算した結果をRotation.3に反映する。  
