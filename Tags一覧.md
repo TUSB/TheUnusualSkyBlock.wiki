@@ -13,6 +13,14 @@
 |-|-|-|
 | Entity_NBT | PortalCooldown | \<int> エンティティが削除されるまでの時間(tick) |
 
+# Enemy
+* 敵として認識するMobに付与。
+
+### 必要データ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Tags | Mob | [Mob](#mob) |
+
 # DelayedTask
 * 付与した次のtickに処理を実行する。  
 * `main:task/delayed`のfunctionが実行されるため、ここへ処理の追加が必須。  
