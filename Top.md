@@ -38,6 +38,7 @@ TUSBv13は 仕様→プレイヤー&アイテム(ここから先は不明 →mob
 * [[AttributeModifiersのUUID指定]]
 * [[既存のMOB、アイテムのSkinHead]]  
 * [[LootTable]]
+* [[罠アイテム]]
 
 ### ディメンション mobスポーン 関連
 * [ディメンション概要](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Dimension-Overview)
