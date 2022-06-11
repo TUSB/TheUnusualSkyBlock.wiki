@@ -134,6 +134,14 @@
 |-|-|-|
 | Tags | NativeSkill | `main:task/native`からの呼び出し |
 
+# UpdateOffers
+* 村人に話しかけた時に交易内容を更新するために必要。
+
+### 必要なデータ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Entity_NBT | ArmorItems[0].tag.SpawnTags | List型。  更新するMob(通常その村人自身)へのパスを指定。 |
+
 
 # NeverRemain
 旧`falling_block`エンティティ用タグで、削除済み。下の補足の通りには使うことができる。
