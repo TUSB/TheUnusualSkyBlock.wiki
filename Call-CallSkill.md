@@ -309,7 +309,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | RaiseCount |  |  | × | int型。  復活回数を指定する。未指定の場合1回になる。 |
-
+| HealthRecovery |  |  | × | int型。  復活時のHPを%で指定する。指定しない場合全回復で復活する。 |
 <details>
   <summary>テンプレート</summary>
 
@@ -453,5 +453,5 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 
 * `"Reraise"`
 ```
-{Name:"Reraise",RaiseCount:3}
+{Name:"Reraise",RaiseCount:3,HealthRecovery:25}
 ```
