@@ -5,6 +5,7 @@
 * [Mob情報のストレージ管理](#mob_storage)
 * [CustomNameへのレベル表示](#customname)
 * [カスタムDeathLootTable](#death_loot)
+* [村人の交易情報自動更新](#villager_offer)
 
 <a id="status"></a>
 # ステータス
@@ -231,3 +232,18 @@ Itemの場合、これを指定しない場合1個になる。
 #### CountRange
 任意。int型。指定することで、アイテムの個数を`Count ~ CountRange`にすることができる。  
 CountとCountRangeの数値の合計が99を超えないようにする。
+
+<a id="villager_offer"></a>
+# 村人の交易情報更新
+
+話しかけるだけで村人の交易内容を新しいものへ更新するシステム。  
+以下の2つを満たした村人にのみ更新処理が実行される。
+
+1. タグ`UpdateOffers`の付与
+2. `ArmorItems[0].tag.SpawnTags`の指定
+
+2番のアイテムに関しては
+```
+{id:"minecraft:stick",Count:1b,tag:{CustomModelData:1,SpawnTags:[]}}
+```
+を使うとよい。SpawnTagsには更新する交易データが入っているMobへのパスを指定する。(通常その村人自身へのパスを指定する。)
