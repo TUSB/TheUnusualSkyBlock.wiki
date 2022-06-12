@@ -195,7 +195,8 @@ LootTable #List
 　 ├ Loot
 　 ├ Item
 　 │ ├ id
-　 │ └ tag
+　 │ ├ tag
+　 │ └ Count
 　 ├ Chance
 　 ├ Count
 　 └ CountRange
@@ -216,6 +217,9 @@ Lootがなければ必須。アイテム情報を指定する。
 #### tag
 任意。アイテムのNBTを指定する。
 
+#### Count
+任意。アイテムの個数を指定する。無ければ1つになる。
+
 以上`Item`タグの子タグの説明。
 
 ---
@@ -225,12 +229,12 @@ Lootがなければ必須。アイテム情報を指定する。
 0.0001単位で指定。
 
 #### Count
-任意。int型。落とすアイテムの数を指定する。  
-Lootの場合、ここで個数設定をするためルートテーブル内での個数は無視される。  
-Itemの場合、これを指定しない場合1個になる。
+任意。int型。ルートテーブル排出の回数を指定する。  
+Lootの場合、ここでの回数分ルートテーブルが抽選される。  
+Itemの場合、これは無視される。
 
 #### CountRange
-任意。int型。指定することで、アイテムの個数を`Count ~ CountRange`にすることができる。  
+任意。int型。指定することで、Countの結果を`Count ~ CountRange`にすることができる。  
 CountとCountRangeの数値の合計が99を超えないようにする。
 
 <a id="villager_offer"></a>
