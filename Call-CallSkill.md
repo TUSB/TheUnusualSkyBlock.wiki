@@ -142,7 +142,9 @@ execute if data storage mob_data: ExecutingAction{Stage:3}
 execute if data storage mob_data: ExecutingAction{Stage:2}
 execute if data storage mob_data: ExecutingAction{Stage:1}
 ```
+このように`ExecutingAction.Stage`の値で実行するfunctionをへんこ
 `ExecuteingAction.Stage`の値で実行する処理を変更する。
+
 スキルデータで指定したデータや`AddingAction`で追加したデータはすべて、`mob_data: ExecutingAction`の中に保存されている。
 
 </details>
