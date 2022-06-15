@@ -85,25 +85,65 @@ tellrawで指定したJsonテキストを表示する。
 | ----------- | ------ | ----- | ---- | -------- |
 | Tags |  |  | ○ | Tagsには[データファイルへのパス](https://github.com/TUSB/TheUnusualSkyBlock/wiki/MOBのフォルダ説明)を使用する。<br>MOB管理シートからもコピーできる。<br>このスキルを実行時にエンティティが持っているTagsは`mob_data: Tags`に退避させているので、参照や操作をする場合にはこちらを使う。 |
 
-#### "Casting"
-スキル使用前の詠唱のような演出を表示する。
+#### "DelayAction"
+指定したfunctionを実行する。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | Tags |  |  | ○ | 実行するCastingへのパスを指定する。 |
 | ExtraSettings |  |  | × | 各Castingのデータを指定する。 |
 
 <details>
-  <summary>以下、各Castingの説明</summary>
+  <summary>以下、各DelayActionの説明</summary>
 
-・`Tags:[Cast,Normal]`  
+・`Tags:[Casting,Cast,Normal]`  
 自身の周りに白い輪っかを3つ表示する。
 
-・`Tags:[LaserPointer,RedDust]`  
+・`Tags:[Casting,LaserPointer,RedDust]`  
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | ExtraSettings | Loop |  | × | int型。  (Loop*0.5)m分、0.5mずつ赤いレーザーポインターを表示する。 |
 
 Mobの向いている向きに指定した長さぶん、赤いレーザーを表示させる。
+
+</details>
+
+<details>
+  <summary>DelayActionのfunction作成方法</summary>
+
+* 実行のための情報用functionと実際に実行するfunctionの2種類の用意が必要になる。  
+`skill:enemy/delay_action/append/`以下に実行のための情報用funciton。  
+`skill:enemy/delay_action/act/execute/`以下に実際に実行するfunction。  
+を用意する。
+
+* 分岐のためのfunctionコマンドの追加  
+1. 実行のための情報用function  
+`skill:enemy/delay_action/append/`ファイルに、
+```
+execute if data storage mob_data: Call{Tags:["xxx"]} run function skill:enemy/delay_action/append/xxx/...
+```
+と、スキルデータTagsに記述したタグをもとに分岐functionコマンドを追加する。
+
+2. 実際に実行するfunction  
+`skill:enemy/delay_action/act/execute/`ファイルに、
+```
+execute if data storage mob_data: ExecutingAction{Tags:[xxx]} run function skill:enemy/delay_action/act/execute/casting/xxx/...
+```
+と、スキルデータTagsに記述したタグをもとに分岐functionコマンドを追加する。
+
+* 実行のための情報用functionの書き方。  
+```
+data modify storage mob_data: AddingAction set value {Stage:3,NextAction:5}
+```
+`Stage`は繰り返し回数、`NextAction`は繰り返し間のインターバル(tick)
+
+* 実際に実行するfunctionの書き方。  
+```
+execute if data storage mob_data: ExecutingAction{Stage:3}
+execute if data storage mob_data: ExecutingAction{Stage:2}
+execute if data storage mob_data: ExecutingAction{Stage:1}
+```
+`ExecuteingAction.Stage`の値で実行する処理を変更する。
+スキルデータで指定したデータや`AddingAction`で追加したデータはすべて、`mob_data: ExecutingAction`の中に保存されている。
 
 </details>
 
