@@ -308,7 +308,7 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{I
 
 # 商業ゴブリン_ゴブリン・ミクスクッカ(イエロー)
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head"ｐ,Count:1b,tag:{SkullOwner:{Id:[I;1,0,48,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTMyNTg3NWFiMTZjM2YwN2NiYmFjOWFlZTE0MDdmNTRlMTE0OGU5ZDUyYWQ4NDMzYTQzOTU0MTJiMWU1OWNkNSJ9fX0w="}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;1,0,48,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWRhYzExMzlhZjJmMDU3YjM5MzZhN2VhZjdjNTA2ZjcwNGJkNWQyNTgwODYzZjkxYjMwNzBkZGE5MjlhYWUwMSJ9fX0="}]}}}}}
 ```
 
 # 商業ゴブリン_ゴブリン・メタルティンカ(シアン)
