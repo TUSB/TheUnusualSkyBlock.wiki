@@ -405,7 +405,13 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{I
 ```
 summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"ゴールデンアイ",Id:[I;1,0,63,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI5ODU4MzM0OGUzNjYyN2VhZGJkYzkxYjdhMzEyYjZkOTBhMDVjYzQ2NjZjMGI0ODU1YmYzMjRkMTdiNWE3MyJ9fX0="}]}}}}}
 ``` 
-続きは[I;1,0,64,0]から
+
+# 歴戦の行商人・エモン
+```
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"歴戦の行商人・エモン",Id:[I;1,0,64,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGYzZjdhZmNiMzIwMGI2ZDRiZjUwYmVkODA4ZDFlNjc3MDZjODE4NWM2NjkyMWU0OTYyZTI0NTQ4ODM1ZmVjOCJ9fX0="}]}}}}}
+``` 
+
+続きは[I;1,0,65,0]から
 
 ### 装飾
 
