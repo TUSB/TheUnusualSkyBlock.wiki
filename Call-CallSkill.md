@@ -172,6 +172,7 @@ Mobやプレイヤーにダメージを与える。
 |  | DisableParticle |  | × | bool型。  `true`の場合、パーティクルを表示する。 |
 |  | BypassArmor |  | × | `true`の場合、防御力/防具強度を無視する。 |
 |  | BypassResistance |  | × | bool型。  `true`の場合、耐性エフェクトを無視する。 |
+|  | DeathCause |  | × | String型。  死亡時に表示されるカスタムメッセージをraw_jsonで記述する。  `{"storage":"score_damage:","nbt":"MobName"}`を使うことで実行したMobの名前を表示することができる。 |
 | MP | MP |  | ○ | int型。プレイヤーのMPの増減値を指定する。 |
 |  | Percent |  | × | bool型。  `true`のとき、プレイヤーのMPの増減値が%になる。 |
 |  | Absorb |  | × | bool型。  `true`のとき、プレイヤーのMPを吸収するようになる。 |
@@ -450,7 +451,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 {Name:"Damage",Mob:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false},Distance:{Min:2.0d,Max:8.0d}}
 ```
 ```
-{Name:"Damage",Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false},AEC:{Effects:[{Id:1b,Amplifier:2b,Duration:20}]},Distance:{Min:2.0d,Max:8.0d}}
+{Name:"Damage",Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false,DeathCause:'{"translate":"%1$sは%2$sに殺害された。","with":[{"selector":"@s"},{"storage":"mob_data:","nbt":"MobName"}]}'},AEC:{Effects:[{Id:1b,Amplifier:2b,Duration:20}]},Distance:{Min:2.0d,Max:8.0d}}
 ```
 
 * `"ChangeMove"`  
