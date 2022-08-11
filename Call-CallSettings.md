@@ -76,6 +76,23 @@ CallSkillの実行者をTargetに変更する。
 | --------- | ------ | --------- | ------- |
 | Anchor |  | ○ | `"Eyes"`の場合目の高さが基準に、`"Feet"`の場合足元が基準になる。 |
 
+#### "Align"
+実行位置の小数点を切り捨てる。また、その値に+0.5する。
+> execute align  と同じ  
+> execute align xyz positioned ~0.5 ~0.5 ~0.5  と同じ
+
+| 設定データ | 子タグ | 必須 | 内容説明 |
+| --------- | ------ | --------- | ------- |
+| Vector |  | o | XYZの内どの座標の小数点を切り捨てるか指定する。 <br> `X`,`Y`,`Z`が有効で複数選択可能。 |
+| Center |  | x | 小数点を切り捨てた後に ~0.5 する座標を指定する。 <br> `X`,`Y`,`Z`が有効で複数選択可能。 <br> `Vector`で指定されている必要がある。 |
+
+* 不可  
+`{Name:"Align",Center:[X,Z]}`
+
+* 可  
+`{Name:"Align",Vector:[X,Z],Center:[X,Z]}`
+
+
 ##### Taget
 <a id="target"></a>
 ほとんどが[`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形だが、  
@@ -136,4 +153,9 @@ CallSkillの実行者をTargetに変更する。
 ・`"Anchor"`
 ```
 {Name:"Spawn",SpawnEntities:[[{Tags:[Global,Event,Bullet,Fire,Knockback],Level:1}]],Settings:[{Name:"Anchor",Anchor:"Eyes"},{Name:"Direction",Target:{Look:"Self"},Direction:[0f,0f],Speed:0.3d}]}
+```
+
+・`"Align"`
+```
+{Settings:[{Name:"Align",Vector:[X,Z],Center:[X,Z]}]}
 ```
