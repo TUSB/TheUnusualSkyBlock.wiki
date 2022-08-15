@@ -300,6 +300,18 @@ Mobのステータスを変更する。
 
 </details>
 
+<details>
+  <summary>"SecurityLaser"</summary>
+ 
+専用引数`Type`で設定したものが実行される。
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| Type |  |  | ○ | 発射するレーザーの種類を選択する。<br> `"Single"`: 一本の細いレーザーを射出する。 <br> `"Dual"`:未実装 <br> `"Triple"`:未実装 |
+| Loop |  |  | ○ | 1Loopあたり0.5mの距離になる。 |
+
+</details>
+
 </details>
 
 #### "Rotate"
