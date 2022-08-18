@@ -85,8 +85,8 @@ execute anchored eyes positioned ^ ^ ^ anchored feet run function calc:geometry/
 
 <a id="geometry_uuid_entity"></a>
 ## UUIDエンティティのtp・返却
-`funciton calc:geometry/tp_00000`、`function calc:geometry/tp_00001`を実行すると、実行位置にUUIDエンティティがtpする。  
-`execute as <UUIDエンティティ> run funciton calc:geometry/return_marker`を実行すると、UUIDエンティティが`area:control_area 5 5 5`にtpする。
+`function calc:geometry/tp_00000`、`function calc:geometry/tp_00001`を実行すると、実行位置にUUIDエンティティがtpする。  
+`execute as <UUIDエンティティ> run function calc:geometry/return_marker`を実行すると、UUIDエンティティが`area:control_area 5 5 5`にtpする。
 
 <a id="list"></a>
 # 総和・総積計算
