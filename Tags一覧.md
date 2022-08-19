@@ -21,6 +21,14 @@
 |-|-|-|
 | Tags | Mob | [Mob](#mob) |
 
+# Friendly
+* 味方として認識するMobに付与。
+
+### 必要データ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Tags | Mob | [Mob](#mob) |
+
 # DelayedTask
 * 付与した次のtickに処理を実行する。  
 * `main:task/delayed`のfunctionが実行されるため、ここへ処理の追加が必須。  
@@ -147,3 +155,12 @@
 旧`falling_block`エンティティ用タグで、削除済み。下の補足の通りには使うことができる。
 #### 補足
 `item`エンティティに`{Item:{tag:{NeverRemain:true}}}`のNBTが付与されているとき、初期化処理時にkillされる。
+
+
+# WanderingVillager
+* このタグが付いている村人に右クリックで話しかけた際に味方専用タグFriendlyを付与され、敵MOBに狙われるようになる。
+
+### 必要データ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Tags | Mob | [Mob](#mob) |
