@@ -23,6 +23,8 @@
 * [フリップ操作](#flip)
   * [角度範囲変更](#round)
   * [各種フリップ](#flip-main)
+* [配列操作](#array)
+  * [配列反転](#reverse)
 
 <a id="random"></a>
 # 乱数生成
@@ -301,4 +303,28 @@ Rotation.2のデータとRotation.1のデータを使用して計算した結果
 ```
 function calc:flip/base2flip1to3
 # 計算例は省略
+```
+
+<a id="array"></a>
+# 配列操作
+<a id="reverse"></a>
+## 配列反転
+* 使用用途  
+配列の中身を反転させる。
+* 使用方法  
+`calc:`ストレージにデータを指定する。
+```
+Array: {
+  reverse: {
+    Input  : List 操作対象の配列
+    Output : List 反転結果の配列
+  }
+}
+```
+#### コマンド例
+```mcfunction
+data modify storage calc: Array.reverse.Input set value [1,2,3,4,5]
+function calc:array/reverse/
+tellraw @a {"storage":"calc:","nbt":"Array.reverse.Output"}
+# -> [5,4,3,2,1]
 ```
