@@ -106,6 +106,9 @@ tellrawで指定したJsonテキストを表示する。
 
 Mobの向いている向きに指定した長さぶん、赤いレーザーを表示させる。
 
+・`Tags:[Casting,Charge,Normal]`  
+白い光を自身に集めてチャージするような演出を表示する。
+
 </details>
 
 <details>
