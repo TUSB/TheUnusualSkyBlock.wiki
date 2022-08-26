@@ -1,4 +1,4 @@
-# tagssの追加・改変のまとめ
+# tagsの追加・改変のまとめ
 
 ## entity:blocks
 ### unbreakable.json
@@ -90,6 +90,10 @@ TNTとバリアブロックと洞窟の空気と岩盤を指定。
 ## skill:items
 ### wild_cooking.json
 ワイルドクッキングで使われているアイテム集。
+
+## skill:blocks
+### home_point/containers.json
+ホームポイントの定義用コンテナブロック集。
 
 ## smart_motion:blocks
 組み込みのため、説明は割愛
