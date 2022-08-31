@@ -31,7 +31,8 @@ Mobをキルする。
 向き：`Rotation`,`"Facing"`
 
 #### "Step"
-指定方向に指定速度でMobを飛ばす。
+指定方向に指定速度でMobを飛ばす。  
+`power`NBTを持つエンティティも飛ばすことができる。
 <details>
   <summary>長いので圧縮</summary>
 
