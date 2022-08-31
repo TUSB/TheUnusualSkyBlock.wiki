@@ -17,6 +17,9 @@
 ### undead.json
 アンデットのモブがまとめられている。
 
+### use_power_projectile.json
+`power`NBTが存在する飛翔エンティティがまとめられている。
+
 ## item:blocks
 ### anvil.json
 3種類の金床がまとめられている。
