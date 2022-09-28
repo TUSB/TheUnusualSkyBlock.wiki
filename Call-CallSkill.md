@@ -115,23 +115,26 @@ Mobの向いている向きに指定した長さぶん、赤いレーザーを�
 <details>
   <summary>DelayActionのfunction作成方法</summary>
 
-* 実行のための情報用functionと実際に実行するfunctionの2種類の用意が必要になる。  
+* 実行のための[情報用function](https://github.com/TUSB/TheUnusualSkyBlock/blob/1-17-1/data/skill/functions/enemy/delay_action/append/.mcfunction)と実際に実行をする[実行用function](https://github.com/TUSB/TheUnusualSkyBlock/blob/1-17-1/data/skill/functions/enemy/delay_action/act/execute/.mcfunction)の2種類の用意が必要になる。  
 `skill:enemy/delay_action/append/`以下に実行のための情報用funciton。  
 `skill:enemy/delay_action/act/execute/`以下に実際に実行するfunction。  
 を用意する。
 
 * 分岐のためのfunctionコマンドの追加  
+
+事前情報としてxxxは任意。Xxxは頭文字大文字。  
+
 1. 実行のための情報用function  
 `skill:enemy/delay_action/append/`ファイルに、
 ```
-execute if data storage mob_data: Call{Tags:["xxx"]} run function skill:enemy/delay_action/append/xxx/...
+execute if data storage mob_data: Call{Tags:["Xxx"]} run function skill:enemy/delay_action/append/xxx/...
 ```
 と、スキルデータTagsに記述したタグをもとに分岐functionコマンドを追加する。
 
 2. 実際に実行するfunction  
 `skill:enemy/delay_action/act/execute/`ファイルに、
 ```
-execute if data storage mob_data: ExecutingAction{Tags:[xxx]} run function skill:enemy/delay_action/act/execute/casting/xxx/...
+execute if data storage mob_data: ExecutingAction{Tags:[Xxx]} run function skill:enemy/delay_action/act/execute/casting/xxx/...
 ```
 と、スキルデータTagsに記述したタグをもとに分岐functionコマンドを追加する。
 
