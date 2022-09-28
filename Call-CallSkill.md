@@ -125,14 +125,14 @@ Mobの向いている向きに指定した長さぶん、赤いレーザーを�
 事前情報としてxxxは任意。Xxxは頭文字大文字。  
 
 1. 実行のための情報用function  
-`skill:enemy/delay_action/append/`ファイルに、
+`skill:enemy/delay_action/append/.mcfunction` 内の追加用枠に、
 ```
 execute if data storage mob_data: Call{Tags:["Xxx"]} run function skill:enemy/delay_action/append/xxx/...
 ```
 と、スキルデータTagsに記述したタグをもとに分岐functionコマンドを追加する。
 
 2. 実際に実行するfunction  
-`skill:enemy/delay_action/act/execute/`ファイルに、
+`skill:enemy/delay_action/act/execute/.mcfunction`に、
 ```
 execute if data storage mob_data: ExecutingAction{Tags:[Xxx]} run function skill:enemy/delay_action/act/execute/casting/xxx/...
 ```
