@@ -25,6 +25,7 @@
   * [各種フリップ](#flip-main)
 * [配列操作](#array)
   * [配列反転](#reverse)
+* [三角関数](#triangle)
 
 <a id="random"></a>
 # 乱数生成
@@ -316,8 +317,8 @@ function calc:flip/base2flip1to3
 ```
 Array: {
   reverse: {
-    Input  : List 操作対象の配列
-    Output : List 反転結果の配列
+    Input  : list 操作対象の配列
+    Output : list 反転結果の配列
   }
 }
 ```
@@ -328,3 +329,38 @@ function calc:array/reverse/
 tellraw @a {"storage":"calc:","nbt":"Array.reverse.Output"}
 # -> [5,4,3,2,1]
 ```
+
+<a id="triangle"></a>
+# 三角関数
+* 使用用途  
+sin、cos、またはその両方を取得する。
+* 使用方法  
+`calc:`ストレージにデータを指定する。 
+ 
+**入力**
+```
+Triangle: {
+  Rotation : float  角度(度数法)
+}
+```
+**出力**
+```
+Triangle: {
+  Sin      : double sinの計算結果。
+  Cos      : double cosの計算結果。
+  SinCos   : list   [0]がsin、[1]がcosの計算結果。
+}
+```
+sinとcosは`execute store result`でスコアやストレージに直接返すことが可能。この場合10000倍で返される。
+#### コマンド例
+`function calc:triangle/%1%`  
+* `%1%`  
+計算する三角関数の種類を指定する。  
+`sin`,`cos`,`sincos`が計算可能。
+```mcfunction
+data modify storage calc: Triangle.Rotation set value 30.0f
+excute store result _: Result double 0.0001 run function calc:triangle/sin
+tellraw @a {"storage":"_:","nbt":"Result"}
+# -> 0.4999d
+```
+
