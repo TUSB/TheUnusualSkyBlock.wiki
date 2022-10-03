@@ -43,6 +43,7 @@ AI
     ┃   ┃ ┗ Current
     ┃   ┣ Loop
     ┃   ┃ ┣ Max
+    ┃   ┃ ┣ Range
     ┃   ┃ ┗ Current
     ┃   ┣ Once
     ┃   ┗ Call
@@ -202,6 +203,11 @@ CallSkillのChangeTurn.Setで使用する。
 任意。2巡目以降のLoop.Currentを指定する。  
 シート状だと`Max_Loop_Skill`
 
+#### ・`Range`
+任意。2巡目以降のLoop.Currentをランダムに指定する。  
+Max～Max+Rangeで決定される。
+シート状だと`Range_Loop_Skill`
+
 #### ・`Current`
 任意。現在のスキルの残り繰り返し回数。0になった時に次のスキルをセットする。最初にスキルがセットされた時に繰り返す回数も指定できる。  
 以上`Loop`の子タグの説明。  
@@ -303,7 +309,8 @@ CallSkillのChangeTurn.Setで使用する。
           Current: 27
         },
         Loop: {
-          Max: 2,
+          Max: 1,
+          Range: 2,
           Current: 2
         },
         Call: [{Name:"B"}]
