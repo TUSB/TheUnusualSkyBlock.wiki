@@ -400,7 +400,7 @@ LookがFixed以外ならば必須
 |:---:|:---|
 | LeftUp | 左上に基準とし、`Rotate`の数値に合わせて回転する |
 | LeftDown | 左下に基準とし、`Rotate`の数値に合わせて回転する |
-| RightUp | `右上に基準とし、`Rotate`の数値に合わせて回転する |
+| RightUp |  右上に基準とし、`Rotate`の数値に合わせて回転する |
 | RightDown | 右下に基準とし、`Rotate`の数値に合わせて回転する |
 
 * `Rotate`  
