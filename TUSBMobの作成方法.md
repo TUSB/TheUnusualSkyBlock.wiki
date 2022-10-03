@@ -359,6 +359,10 @@ Turn順番及びSkill順番を見やすくする為の自動列
 スキルの最大実行回数  
 回数分全て実行後スキルの移行が行われる
 
+* `Current_Loop_Skill`  
+任意。現在のスキルの最大実行回数  
+`Range_Loop_Skill`と併用して使用する
+
 * `Range_Loop_Skill`  
 スキルの実行回数をランダムにする  
 Max～Max+Rangeの回数になる
