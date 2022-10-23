@@ -28,6 +28,7 @@ AI
     ┣ Target
     ┃ ┣ Look
     ┃ ┣ Radius
+    ┃ ┣ MinRadius
     ┃ ┣ IgnoreBlocks
     ┃ ┗ Rotation
     ┣ Move
@@ -135,7 +136,10 @@ CallSkillのChangeTurn.Setで使用する。
 `"Fixed"`は自身の向きに対し相対的に固定の向きを見る。`Rotation`でどの方向を見るかを指定する。またこの場合`Radius`と`IgnoreBlocks`の指定が必要ない。
 
 #### ・`Radius`
-`Look`が`Fixed`以外ならば必須。探索範囲(半径 m)を指定する。int型の数値が有効。
+`Look`が`Fixed`以外ならば必須。探索範囲(半径 m)を指定する。double型の数値が有効。
+
+#### ・`MinRadius`
+`Look`が`Fixed`以外ならば任意で、`Radius`の指定が必須。探索範囲(半径 m)を指定する。double型の数値が有効。
 
 #### ・`IgnoreBlocks`
 `Look`が`Fixed`以外ならば必須。探索時に当たり判定のないブロック[(main:no_collision)](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#no_collisionjson)を無視するかどうかを指定する。bool値のみ有効。`true`の場合、ブロックがあればその時点で探索を中断する。`false`の場合、ブロックがあっても探索を続行する。  
