@@ -39,7 +39,7 @@ CallSkillの実行者をTargetに変更する。
 | Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 | Speed |  | × | double型。  実行位置を`Direction`で指定された方向の指定分先にする。 |
-| SpeedRange |  | × | dounble型。`Speed`のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
+| SpeedRange |  | × | double型。`Speed`のばらつき度を指定する。0以上の指定をする。  SpeedがXd、SpeedRangeがYの場合、X\~(X+Y)となる。 |
 
 #### "Rotation"
 向きをTargetの向きに合わせる。  
