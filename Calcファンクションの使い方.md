@@ -26,6 +26,7 @@
 * [配列操作](#array)
   * [配列反転](#reverse)
 * [三角関数](#triangle)
+* [回転操作](#rotate)
 
 <a id="random"></a>
 # 乱数生成
@@ -363,4 +364,34 @@ excute store result _: Result double 0.0001 run function calc:triangle/sin
 tellraw @a {"storage":"_:","nbt":"Result"}
 # -> 0.4999d
 ```
+
+<a id="rotate"></a>
+# 回転操作
+* 使用用途  
+0-0-0-0-1をその座標から原点(0.0 0.0 0.0)中心に回転させる。  
+0-0-0-0-1が原点から30m以内にいないと実行しない。  
+
+* 使用方法  
+**調査中！十分に情報が集まっていません**  
+
+**入力**  
+`calc:`ストレージにデータを指定する。
+
+```
+Rotate: {
+  Angle : list [x,y,z]の形式で回転角度をオイラー角(度数法)で指定。
+}
+```
+
+**出力**  
+調査中
+
+#### コマンド例  
+```mcfunction
+data modify storage calc: Rotate.Angle set value [30,45,60] 
+function calc:rotate/
+```
+
+#### 参考リンク
+[オイラー角可視化ツール](https://www.sky-engin.jp/EulerianAnglesTool/eulerian-angles-tool.php?lang=ja)
 
