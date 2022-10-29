@@ -180,7 +180,7 @@ Mobやプレイヤーにダメージを与える。
 |  | DisableParticle |  | × | bool型。  `true`の場合、パーティクルを表示する。 |
 |  | BypassArmor |  | × | `true`の場合、防御力/防具強度を無視する。 |
 |  | BypassResistance |  | × | bool型。  `true`の場合、耐性エフェクトを無視する。 |
-|  | DeathCause |  | × | String型。  死亡時に表示されるカスタムメッセージをraw_jsonで記述する。  `{"storage":"score_damage:","nbt":"MobName"}`を使うことで実行したMobの名前を表示することができる。 |
+|  | DeathCause |  | × | String型。  死亡時に表示されるカスタムメッセージをraw_jsonで記述する。  `{"storage":"mob_data:","nbt":"MobName","interpret":true}`を使うことで実行したMobの名前を表示することができる。 |
 | MP | MP |  | ○ | int型。プレイヤーのMPの増減値を指定する。 |
 |  | Percent |  | × | bool型。  `true`のとき、プレイヤーのMPの増減値が%になる。 |
 |  | Absorb |  | × | bool型。  `true`のとき、プレイヤーのMPを吸収するようになる。 |
