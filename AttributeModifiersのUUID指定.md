@@ -34,6 +34,7 @@ Dは十の位+一の位を指定する。
 | generic.attack_speed | 5 |
 | generic.armor | 6 |
 | generic.armor_toughness | 7 |
+| generic.luck | 8 |
 
 | Operation | 一の位 |
 |--|:-:|
