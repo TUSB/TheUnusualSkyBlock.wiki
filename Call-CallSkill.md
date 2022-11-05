@@ -213,15 +213,17 @@ Mobやプレイヤーにダメージを与える。
 
 #### "ChangeAI"
 MobのAIを変更する。  
-変更可能なトリガーは`Death`,`Time`,`Damage`,`Attack`,`Passenger`,`Block`
+変更可能なトリガーは`Death`,`Time`,`Damage`,`Attack`,`Block`,`Passenger`
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
 | Death |  |  | × | List型。  変更する`Death`のスキルの内容を記述する。 |
 | Time |  |  | × | List型。  変更する`Time`のスキルの内容を記述する。 |
 | Damage |  |  | × | List型。  変更する`Damage`のスキルの内容を記述する。 |
 | Attack |  |  | × | List型。  変更する`Attack`のスキルの内容を記述する。 |
-| Passenger |  |  | × | List型。  変更する`Passenger`のスキルの内容を記述する。 |
 | Block |  |  | × | List型。  変更する`Block`のスキルの内容を記述する。 |
+| Passenger | Call |  | × | 変更する`Passenger`のスキルの内容を記述する。 |
+|  | Type |  | ○ | 対象のMobの上下どちらを確認するかを指定。`"up"` or `"down"` のみ有効。 |
+|  | Check |  | ○ | Mobの有無を確認するかを指定。boolean値のみ有効。<br>`true`の場合は存在するかどうかを確認する。`false`の場合は存在しないかどうかを確認する。 |
 
 #### "ChangeStatus"
 Mobのステータスを変更する。  
@@ -481,7 +483,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 
 * `"ChangeAI"`
 ```
-{Name:"ChangeAI",Death:[],Time:[],Damage:[],Attack:[],Passenger:[]}
+{Name:"ChangeAI",Death:[],Time:[],Damage:[],Attack:[],Block:[],Passenger:{Type:"up",Check:true,Call:[]}}
 ```
 
 * `"ChangeStatus"`  
