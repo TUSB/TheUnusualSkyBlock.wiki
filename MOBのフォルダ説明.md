@@ -59,7 +59,7 @@ MOBのAIの大まかな種類で分類する。
 | function | 演出専用ファイル |
 | bullet | 弾専用ファイル |
 
-指定優先度は blow > summon > shoot
+指定優先度は blow < summon < shoot
 
 ## SubFolder
 任意で追加する。  
