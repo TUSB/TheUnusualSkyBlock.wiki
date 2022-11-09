@@ -175,6 +175,7 @@ Mobやプレイヤーにダメージを与える。
 |  | Dark |  | × | int型。闇属性ダメージ値を指定する。 |
 |  | Hit |  | × | bool型。trueで相手にCallOnDamageを実行させる。 |
 | Player | Damage |  | × | プレイヤーおよび`Friendly`チームのエンティティへダメージを与える。  double型。<br>指定しない場合、自身の魔法攻撃力の値になる。 |
+| Player | Effectiveness |  | × | ダメージの倍率を指定する。  double型。<br>0.01まで指定することができる。 |
 |  | EPF |  | × | int型。  軽減効果のある[エンチャントプロテクションファクター](https://minecraft.gamepedia.com/Armor#Enchantments)の合計値を指定する。 |
 |  | DamageType |  | × | List型  `EPF`が未指定もしくは0未満の場合、プレイヤーのどののエンチャントを参照してEPFを自動取得するか指定する。<br>デフォルトは`"Global"`  `"Global"`:ダメージ軽減 `"Fire"`:火炎耐性 `"Blast"`:爆発耐性 `"Projectile"`:飛び道具耐性 `"Fall"`:落下耐性 |
 |  | DisableParticle |  | × | bool型。  `true`の場合、パーティクルを表示する。 |
@@ -473,7 +474,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 {Name:"Damage",Mob:{Physical:10,Fire:10,Ice:10,Lightning:10,Light:10,Dark:10},Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false},Distance:{Min:2.0d,Max:8.0d}}
 ```
 ```
-{Name:"Damage",Player:{Damage:100d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false,DeathCause:'{"translate":"%1$sは%2$sに殺害された。","with":[{"selector":"@s"},{"storage":"mob_data:","nbt":"MobName"}]}'},AEC:{Effects:[{Id:1b,Amplifier:2b,Duration:20}]},Distance:{Min:2.0d,Max:8.0d}}
+{Name:"Damage",Player:{Damage:100d,Effectiveness:1.5d,EPF:0,DamageType:[Global,Fire,Blast,Projectile,Fall],BypassArmor:false,BypassResistance:false,DisableParticle:false,DeathCause:'{"translate":"%1$sは%2$sに殺害された。","with":[{"selector":"@s"},{"storage":"mob_data:","nbt":"MobName"}]}'},AEC:{Effects:[{Id:1b,Amplifier:2b,Duration:20}]},Distance:{Min:2.0d,Max:8.0d}}
 ```
 
 * `"ChangeMove"`  
