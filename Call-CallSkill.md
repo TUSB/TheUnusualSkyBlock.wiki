@@ -222,6 +222,7 @@ MobのAIを変更する。
 | Damage |  |  | × | List型。  変更する`Damage`のスキルの内容を記述する。 |
 | Attack |  |  | × | List型。  変更する`Attack`のスキルの内容を記述する。 |
 | Block |  |  | × | List型。  変更する`Block`のスキルの内容を記述する。 |
+| Tick|  |  | × | List型。  変更する`Tick`のスキルの内容を記述する。 |
 | Passenger | Call |  | × | 変更する`Passenger`のスキルの内容を記述する。 |
 |  | Type |  | ○ | 対象のMobの上下どちらを確認するかを指定。`"up"` or `"down"` のみ有効。 |
 |  | Check |  | ○ | Mobの有無を確認するかを指定。boolean値のみ有効。<br>`true`の場合は存在するかどうかを確認する。`false`の場合は存在しないかどうかを確認する。 |
@@ -484,7 +485,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 
 * `"ChangeAI"`
 ```
-{Name:"ChangeAI",Death:[],Time:[],Damage:[],Attack:[],Block:[],Passenger:{Type:"up",Check:true,Call:[]}}
+{Name:"ChangeAI",Death:[],Time:[],Damage:[],Attack:[],Block:[],Tick:[],Passenger:{Type:"up",Check:true,Call:[]}}
 ```
 
 * `"ChangeStatus"`  
