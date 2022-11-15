@@ -16,7 +16,7 @@
 * [[mobのAI]]
 ## Call類
 ### 指定方法
-`AI.Death`,`AI.Time`,`AI.Damage`,`AI.Initial`,`AI.Attack`,`AI.Passenger.Call`,`AI.Block`,`AI.Turn[].Skill[].Call`で指定する。  
+`AI.Death`,`AI.Time`,`AI.Damage`,`AI.Initial`,`AI.Attack`,`AI.Passenger.Call`,`AI.Block`,`AI.Tick`,`AI.Turn[].Skill[].Call`で指定する。  
 リスト形式になっており、`Execute`タグでどのように実行させるかを変えられる。10個までスキルを登録できる。
 
 ```
