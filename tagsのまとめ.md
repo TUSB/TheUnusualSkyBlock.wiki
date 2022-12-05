@@ -51,6 +51,9 @@
 ### weapons.json
 武器となるアイテムがまとめられている。
 
+### tools.json
+ツールとなるアイテムがまとめられている。
+
 ## main:blocks
 ### no_collision.json
 当たり判定のないブロック。  
@@ -71,7 +74,19 @@ TNTとバリアブロックと洞窟の空気と岩盤を指定。
 
 ### mineable/pickaxe.json
 ピッケルで採掘することのできるブロック。  
-`minecraft:anvil`で削除した金床の代わりに直接追加。
+`minecraft:anvil`で削除した金床の代わりに直接追加。  
+
+### mineable/axe.json
+擬態スポナーのブロックとなるロードストーンが追加されている。  
+斧でも快適に破壊できるようになる。
+
+### mineable/shovel.json
+擬態スポナーのブロックとなるロードストーンが追加されている。  
+シャベルでも快適に破壊できるようになる。
+
+### mineable/hoe.json
+擬態スポナーのブロックとなるロードストーンが追加されている。  
+クワでも快適に破壊できるようになる。
 
 ## minecraft:items
 ### wool.json
