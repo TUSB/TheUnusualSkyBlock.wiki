@@ -416,7 +416,7 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{N
 summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"エレクトロアイ",Id:[I;1,0,65,0],Properties:{textures:[{Value:"ewogICJ0aW1lc3RhbXAiIDogMTY3MDgyMjY3NzM5NCwKICAicHJvZmlsZUlkIiA6ICJiNmQyZTEyNGRkMjg0ZGM2ODQzNDg0OTgzZWZkYmFlNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQYTFmeSIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTE0ODIxZDVkZDRmZTU4NGYzZWY3ODMwNGFjNDAwNjdjZTYzYzg1YTliMGUzNTEzMjIwYTE5YjE4ZWViMWI2IgogICAgfQogIH0KfQ=="}]}}}}}
 ```
 
-続きは[I;1,0,65,0]から
+続きは[I;1,0,66,0]から
 
 ### 装飾
 
