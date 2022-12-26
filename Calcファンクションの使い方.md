@@ -237,16 +237,20 @@ asで指定した防具たての`Pose.Head`をランダムな向きにする。
 <a id="caster"></a>
 ## 遠距離ターゲット特定
 * 使用用途  
-10mずつ視線上にいる一番近いEnemyを特定する。  
-特定された敵には`CasterTarget`タグが付与される。
+10mずつ視線上にいる一番近いEnemyもしくはMobを特定する。  
+特定された敵の位置に0-0-0-0-0が移動する。
 * 使用方法
 `calc:`ストレージにデータを指定する。  
 ```
 Depth : int 探索する最長距離を指定する。Depth*10mまで探索する。
 ```
+#### 基本コマンド
+`function calc:target/caster/%1%/catch`  
+・ `%1%`  
+探索対象を指定。`enemy`か`mob`が使用可能。
 ```
 data modify storage calc: Depth set value 10
-function calc:target/caster/catch
+function calc:target/caster/enemy/catch
 ```
 
 <a id="flip"></a>
