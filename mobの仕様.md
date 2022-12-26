@@ -6,6 +6,7 @@
 * [CustomNameへのレベル表示](#customname)
 * [カスタムDeathLootTable](#death_loot)
 * [村人の交易情報自動更新](#villager_offer)
+* [アナライズログ](#analyse_log)
 
 <a id="status"></a>
 # ステータス
@@ -251,3 +252,11 @@ CountとCountRangeの数値の合計が99を超えないようにする。
 {id:"minecraft:stick",Count:1b,tag:{CustomModelData:1,SpawnTags:[]}}
 ```
 を使うとよい。SpawnTagsには更新する交易データが入っているMobへのパスを指定する。(通常その村人自身へのパスを指定する。)
+
+<a id="analyse_log"></a>
+# アナライズログ
+
+共通スキルのアナライズを使用してMobの情報を得るときに、Mobが考えていることやMobからのメッセージを表示するシステム。
+
+1. タグ`AnalyseLog`の付与
+2. MobのOhMyDatの`"ステータス".AnalyseLog`にテキストを指定
