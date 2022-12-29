@@ -51,7 +51,8 @@ Mobをキルする。
 
 #### "ChangeTurn"
 自身のAI行動パターン(Turn)を変更する。  
-現在のTurnの処理の最後に変更される。  
+次のTurn.Exit処理を実行するときにTurn変更が適用される。  
+Turn.Skillの場合、その時のスキルをすべて実行し終わった後。CallO○○の場合、次にTurn.Exit処理が実行されたタイミング。  
 ※ [exit処理実行の優先順](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのAI#exit処理実行の優先順) こちらも確認すると良い。
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
