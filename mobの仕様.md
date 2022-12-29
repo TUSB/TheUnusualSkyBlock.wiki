@@ -113,8 +113,9 @@ List型 `Fire` `Ice` `Lightning` `Light` `Dark`のみ指定可能。
 
 #### ・`CallOnExit`
 Turnで実行するスキルに設定する。  
-`Call[0]`に`CallOnExit`がある場合、動作する。  
-`true`の場合、TurnがExitするときにIntervalが0になったときと同じ動作をします。
+TurnがExitするときに、そのTurnの`Skill[0].Call[0]`に`CallOnExit`がある場合、動作する。  
+`true`の場合、TurnがExitするときにIntervalが0になったときと同じようにスキルが実行される。  
+これにより、スキルのインターバルはリセットされ、次回Turnからは次のスキルが実行するようになる。
 
 #### ・`<スキルデータ>`
 実行するスキルのデータを追加する。
