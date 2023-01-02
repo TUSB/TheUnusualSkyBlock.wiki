@@ -151,6 +151,15 @@
 | Entity_NBT | ArmorItems[0].tag.SpawnTags | List型。  更新するMob(通常その村人自身)へのパスを指定。 |
 
 
+# sm.KeepPose
+* SmartMotion使用時のアーマースタンドのPoseの変更を抑制する。  
+
+### 必要なデータ
+| 種類 | 名前 | 説明 |
+|-|-|-|
+| Tags | sm.KeepPose | `sm.KeepPose`タグが付与されたアーマースタンドの顔の向きを抑制する。 |
+
+
 # NeverRemain
 旧`falling_block`エンティティ用タグで、削除済み。下の補足の通りには使うことができる。
 #### 補足
