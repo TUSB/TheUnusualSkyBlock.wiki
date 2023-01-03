@@ -7,6 +7,7 @@
 * [カスタムDeathLootTable](#death_loot)
 * [村人の交易情報自動更新](#villager_offer)
 * [アナライズログ](#analyse_log)
+* [mobの被ダメージ量表示](#show_damage)
 
 <a id="status"></a>
 # ステータス
@@ -261,3 +262,7 @@ CountとCountRangeの数値の合計が99を超えないようにする。
 
 1. タグ`AnalyseLog`の付与
 2. MobのOhMyDatの`"ステータス".AnalyseLog`にテキストを指定
+
+<a id="show_damage"></a>
+# mobの被ダメージ量表示
+* [[mobの被ダメージ量表示]]
