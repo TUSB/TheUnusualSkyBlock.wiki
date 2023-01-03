@@ -56,6 +56,7 @@ TUSBv13は 仕様→プレイヤー&アイテム(ここから先は不明 →mob
   * [[Call-CallSkill]]
   * [[Call-CallCondition]]
   * [[Call-CallSettings]]
+* [[mobの被ダメージ量表示]]
 
 ### クエスト関連
 * [[Quest仕様]]
