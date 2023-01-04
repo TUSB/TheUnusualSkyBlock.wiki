@@ -42,6 +42,7 @@ TUSBv13は 仕様→プレイヤー&アイテム(ここから先は不明 →mob
 * [[アイテムのカスタムNBT]]
 * [[インスタントアイテム]]
 * [[Adv破壊指定]]
+* [[特殊なバンドル]]
 
 ### ディメンション mobスポーン 関連
 * [ディメンション概要](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Dimension-Overview)
