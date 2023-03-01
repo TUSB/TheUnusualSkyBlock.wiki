@@ -93,7 +93,7 @@ CallSkillの実行者をTargetに変更する。
 `{Name:"Align",Vector:[X,Z],Center:[X,Z]}`
 
 
-##### Taget
+##### Target
 <a id="target"></a>
 ほとんどが[`AI.Turn[].Target`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mob%E3%81%AEAI#target)と同じ形だが、  
 `Look`の引数が変わっている。  
