@@ -35,7 +35,7 @@ CallSkillの実行者をTargetに変更する。
 | --------- | ------ | --------- | ------- |
 | Target |  | × | [以下を参照。](#target) |
 | Direction |  | × | floatのリスト型。  実行位置の変更を指定方向にする。 |
-| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。Directionの指定が必須。  |
 | Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 | Speed |  | × | double型。  実行位置を`Direction`で指定された方向の指定分先にする。 |
@@ -51,7 +51,7 @@ CallSkillの実行者をTargetに変更する。
 | --------- | ------ | --------- | ------- |
 | Target |  | × | [以下を参照。](#target) |
 | Direction |  | × | floatのリスト型。  実行向きの変更を指定方向にする。 |
-| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。 |
+| DirectionRange |  | × | floatのリスト型。  各方向のばらつき度を指定する。0以上の指定をする。  Direction[0]がXf、DirectionRange[0]がYの場合、X\~(X+Y)となる。Directionの指定が必須。 |
 | Absolute | Horizontal | × | `Direction`の方向決定方法を指定する。`true`の場合`Direction[0]`(水平方向)が絶対向きになる。 |
 |  | Vertical | × | `true`の場合`Direction[1]`(垂直方向)が絶対向きになる。 |
 | Flip |  | x | bool型。  `true`の場合反対の向きに合わせる。 |
