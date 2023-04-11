@@ -12,7 +12,7 @@ UUIDの重複はバグの温床になるので、このページもしくはこ�
 [特殊デバフ](特殊デバフ#ペイル)
 
 ### スキル
-サモンペット系の`generic.attack_damage`調整用のModifier `[I;0,0,0,1]`
+サモンペット系の`generic.attack_damage`調整用のModifier `[I;0,0,0,1]`  
 ウィンドウォールの`generic.knockback_resistance`調整用のModifier `[I;0,20,0,0]`
 
 ## Entity
