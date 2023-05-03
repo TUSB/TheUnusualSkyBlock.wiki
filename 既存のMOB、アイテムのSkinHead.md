@@ -499,4 +499,9 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{I
 ```
 summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Id:[I;2,0,0,15],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWRjZTM4ODJkNGM0MWU3ZDlkY2U0ZTA0NmI0MjBkNjQ1YmRjZGMzNGU3MjJjZGNmMDIyMmRhMjJlMTYzZDFiNCJ9fX0="}]}}}}}
 ```  
-続きは[I;2,0,1,0]から。
+
+# 赤石愛
+```
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"赤石愛",Id:[I;2,0,1,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTllZTA2YzA1YWFkM2Y0ZDFmOGUxNmI1M2MzYTcyNzg4YTU5MWI4NDdhNmVlNWMzNzE0MDIyYTlhYjU5ZDFiMCJ9fX0="}]}}}}}
+```
+続きは[I;2,0,2,0]から。
