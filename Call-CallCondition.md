@@ -16,6 +16,7 @@ Targetを探索し、存在する場合成功する。
 | --------- | ------ | --------- | ------- |
 | Target |  | ○ | [`CallSettingsのTarget`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/Call-CallSettings#taget)と同じ形。 |
 | Half |  | × | Target(0-0-0-0-1)の位置を確認し、条件に合っていれば成功する。`"up"`,`"down"`,`"front"`,`"back"`が有効。`"up"`は、Mobの上(仰角5°以上)。`"down"`は、Mobの下(仰角5°以上)。`"front`"は、Mobの前方。`"back"`は、Mobの後方を確認する。 |
+| Position |  | x | String型。 `"Entity"`ならHasTargetの実行位置をそれまでの実行位置ではなく、このConditionを実行したエンティティの位置にする。主にTeleportで移動した先の座標でHasTargetを使いたいときにはこれを使う。 |
 
 #### "RandomChance"
 スキルを発動する確率を指定する。  
@@ -88,7 +89,7 @@ Targetを探索し、存在する場合成功する。
 
 * `Target`  
 ```
-{Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true}],Name:"ChangeTurn",Random:true}
+{Condition:[{Name:"HasTarget",Target:{Look:"player",Radius:32},Inverse:true,Position:"Entity"}],Name:"ChangeTurn",Random:true}
 ```
 
 * `RandomChance`  
