@@ -137,8 +137,8 @@ CallSkillのChangeTurn.Setで使用する。
 以下子タグの説明。
 
 #### ・`Look`
-必須。どの種類のMobに敵対するかを指定。`"Player"`,`"Friendly"`,`"Enemy"`,`"Mob"`,`"All"`,`"Fixed"`のみ有効。  
-`"player"`はプレイヤー、`"Friendly"`はプレイヤー含むFriendlyチームに入っているエンティティ、`"Enemy"`はEnemyタグが付いている敵エンティティ、`"Mob"`はMobタグが付いているエンティティ、`"All"`は全てのMobが対象となる。  
+必須。どの種類のMobに敵対するかを指定。`"Player"`,`"Friendly"`,`"Enemy"`,`"Mob"`,`"All"`,`"Parent"`,`"Child"`,`"Fixed"`のみ有効。  
+`"player"`はプレイヤー、`"Friendly"`はプレイヤー含むFriendlyチームに入っているエンティティ、`"Enemy"`はEnemyタグが付いている敵エンティティ、`"Mob"`はMobタグが付いているエンティティ、`"All"`は全てのMob、`"Parent"`は紐づけられたParentのエンティティ、`"Child"`は紐づけられたChildのエンティティが対象となる。  
 `"Fixed"`は自身の向きに対し相対的に固定の向きを見る。`Rotation`でどの方向を見るかを指定する。またこの場合`Radius`と`IgnoreBlocks`の指定が必要ない。
 
 #### ・`Radius`
