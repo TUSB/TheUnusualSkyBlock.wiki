@@ -1,5 +1,4 @@
-# The Unusual SkyBlock Wiki
-[[Top]]
+# [The Unusual SkyBlock Wiki](Top)
 
 <details>
   <summary>製作手引き</summary>
