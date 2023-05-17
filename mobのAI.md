@@ -88,7 +88,7 @@ AI
 任意。`CallOnBlock`タグの付与が必要。SmartMotionを使用したうえで、ブロックに当たった際に実行されるスキルを指定する。  
 [[mobの仕様#Call類]]
 
-#### ・`Block`
+#### ・`Tick`
 任意。`HasAI`,`CallOnTick`タグの付与が必要。毎tick実行するスキルを指定する。Turn[].Skillの後に実行される。  
 [[mobの仕様#Call類]]
 
