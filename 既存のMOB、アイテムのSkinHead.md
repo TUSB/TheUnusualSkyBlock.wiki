@@ -188,7 +188,7 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{N
 
 # 不浄の髑髏(MOB使用済)
 ```
-summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"不浄の髑髏",Id:[I;1,0,27,0],Properties:{textures:[{Value:"eyJ0aW1lc3RhbXAiOjE0NjU3Mzk3Mzc2ODMsInByb2ZpbGVJZCI6IjRiMjJmMDliNTM4ZjQ3ZDdiN2VhYzc5YWIyMjI3NmZkIiwicHJvZmlsZU5hbWUiOiJhbm1pbm1ha3VyYSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jNWNkYWY4ZWE4NjJiNDZhYTBjOGY0ZGY5ZGM2ZjY1M2ViNTRiNDUwODZkNzkzMTM3YjkwYWY5YzgwNWUifX19"}]}}}}}
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"不浄の髑髏",Id:[I;1,0,27,0],Properties:{textures:[{Value:"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTNhN2IxNmIwMzM4MmRhZDU5NWE1NDAxNzBjZTQ4MDgwNTA0ODg5MmQxYjI5MDhjZTVmYjljZTE0MWQxYzJiYSJ9fX0="}]}}}}}
 ```
 
 # ファラオ(MOB使用済)
