@@ -183,7 +183,7 @@ Mobやプレイヤーにダメージを与える。
 |  | BypassArmor |  | × | `true`の場合、防御力/防具強度を無視する。 |
 |  | BypassResistance |  | × | bool型。  `true`の場合、耐性エフェクトを無視する。 |
 |  | DeathCause |  | × | String型。  死亡時に表示されるカスタムメッセージをraw_jsonで記述する。  `{"storage":"mob_data:","nbt":"MobName","interpret":true}`を使うことで実行したMobの名前を表示することができる。 |
-|  | CanBeBlocked |  | x | bool型。  `true`の場合、ダメージを盾で防ぐ。  デフォルトは`false` |
+|  | CanBeBlocked |  | x | bool型。  `false`の場合、ダメージを盾で防げない。  デフォルトは`true`でダメージを盾で防ぐ。 |
 | MP | MP |  | ○ | int型。プレイヤーのMPの増減値を指定する。 |
 |  | Percent |  | × | bool型。  `true`のとき、プレイヤーのMPの増減値が%になる。 |
 |  | Absorb |  | × | bool型。  `true`のとき、プレイヤーのMPを吸収するようになる。 |
