@@ -55,7 +55,8 @@ TUSBv13は 仕様→プレイヤー&アイテム(ここから先は不明 →mob
 
 ### mobステータス mob行動 関連
 * [[mobの仕様]]
-* [モブステータス　Lvによる変動](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのステータス#成長ステータス)
+* [[mobのステータス]]
+  * [Lvによる変動](https://github.com/TUSB/TheUnusualSkyBlock/wiki/mobのステータス#成長ステータス)
 * [[mobのAI]]
   * [[Call-CallSkill]]
   * [[Call-CallCondition]]
