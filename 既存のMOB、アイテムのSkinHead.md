@@ -421,7 +421,12 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{N
 summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"ブレイズ",Id:[I;1,0,66,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIwNjU3ZTI0YjU2ZTFiMmY4ZmMyMTlkYTFkZTc4OGMwYzI0ZjM2Mzg4YjFhNDA5ZDBjZDJkOGRiYTQ0YWEzYiJ9fX0="}]}}}}}
 ```
 
-続きは[I;1,0,66,0]から
+# オーロラアイ
+```
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"オーロラアイ",Id:[I;1,0,67,0],Properties:{textures:[{Value:"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDczMmE0OGY0ZGMzNTcxZWYxNjBhM2Q5MTZiOTQ0MjRiYTFhZmY1NTFmMDViM2U1ZTQ4ZTE5OGQyZDRkMGZkZSJ9fX0="}]}}}}}
+```
+
+続きは[I;1,0,68,0]から
 
 ### 装飾
 
