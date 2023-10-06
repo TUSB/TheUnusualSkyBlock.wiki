@@ -89,5 +89,6 @@
   * [[Call-CallSettings]]
 * 計算システム  
   * [[Calcファンクションの使い方]]
-
+* サーバコマンド雑
+  * BungeeCordコマンド
 </details>
