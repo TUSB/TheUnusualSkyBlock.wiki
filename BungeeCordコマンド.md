@@ -11,3 +11,6 @@
 | `perms`                          | なし                                | どのグループに入っていて、どんなパーミッションがあるのかを表示します。 |
 | `send <player/current/all> <target>` | `bungeecord.command.send`        | 選択したプレーヤーを<target>のサーバーに移動します。「all」を入力するとBungeeCordに接続ししている全てのプレーヤーを選択します。プレーヤー名を入力するとそのプレーヤーを選択します。「current」と入力すると現在居るサーバーのプレーヤーを選択します。 |
 | `server [server]`                | `bungeecord.command.server`         | [server]の部分に何も入力しなかった時は、接続可能なサーバーのリストを表示します。[server]の部分にサーバー名を入力すると、選択したサーバーに移動します。 |
+
+
+参考: https://minecraftjapan.miraheze.org/wiki/%E3%83%84%E3%83%BC%E3%83%AB/BungeeCord
