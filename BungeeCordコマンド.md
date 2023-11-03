@@ -1,6 +1,6 @@
 | コマンド                          | パーミッションノード                  | 説明 |
 |----------------------------------|-------------------------------------|------|
-| `alert <message>`                | `bungeecord.command.alert`          | BungeeCordに入っているプレーヤーにメッセージを送ります。これはBungeeCordが読み込んでいるサーバー全てに表示されます。「&」でカラーコードを使用することが出来ます。カラーコードではないが、&hは完全にカスタムメッセージを可能にし、すべてのデフォルトの書式設定を非表示になります。 |
+| `alert <message>`                | `bungeecord.command.alert`          | BungeeCordに入っているプレーヤーにメッセージを送ります。これはBungeeCordが読み込んでいるサーバー全てに表示されます。「&」でカラーコードを使用することが出来ます。 |
 | `alertraw <json>`                | `bungeecord.command.alert`          | BungeeCordに入っているプレーヤーにメッセージを送ります。これはMinecraft JSONフォーマットを使用します。 |
 | `bungee`                         | なし                                | 実行しているBungeeCordのバージョンを表示します。 |
 | `end`                            | `bungeecord.command.end`            | 全てのプレーヤーの接続を切り、BungeeCordを終了します。 |
