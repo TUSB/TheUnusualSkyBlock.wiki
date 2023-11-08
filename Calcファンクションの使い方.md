@@ -373,29 +373,40 @@ tellraw @a {"storage":"_:","nbt":"Result"}
 # 回転操作
 * 使用用途  
 0-0-0-0-1をその座標から原点(0.0 0.0 0.0)中心に回転させる。  
-0-0-0-0-1が原点から30m以内にいないと実行しない。  
+0-0-0-0-1がarea:control_areaにいてかつ、原点から30m以内にいないと実行しない。  
+
 
 * 使用方法  
-**調査中！十分に情報が集まっていません**  
+**~~調査中！十分に情報が集まっていません~~**  
+後述の入力を行ってから
+function calc:rotate/quaternion/
 
 **入力**  
 `calc:`ストレージにデータを指定する。
+0-0-0-0-1に回転前の座標を指定する。
 
 ```
-Rotate: {
-  Angle : list [x,y,z]の形式で回転角度をオイラー角(度数法)で指定。
+Rotate : {
+  Quaternion: {
+    Axis[X,Y] : 回転軸を度数法で指定 Rotationと同じ 
+    Angle[Z] : 回転角を度数法(60°など)で指定
+  }
 }
 ```
 
 **出力**  
-調査中
+function実行後、0-0-0-0-1の座標が回転後の座標となる。
 
 #### コマンド例  
 ```mcfunction
-data modify storage calc: Rotate.Angle set value [30,45,60] 
-function calc:rotate/
+execute in area:control_area positioned 0.0 1.0 0.0 run teleport ~ ~ ~
+data modify storage calc: Rotate.Quaternion.Axis set value [30,45] 
+data modify storage calc: Rotate.Quaternion.Angle set value [60] 
+function calc:rotate/quaternion/
+tellraw @a {"nbt":"Pos","entity":"0-0-0-0-1"}
 ```
 
 #### 参考リンク
+直接関連はないですが、3次元の回転のイメージをつかむのに有用です。
 [オイラー角可視化ツール](https://www.sky-engin.jp/EulerianAnglesTool/eulerian-angles-tool.php?lang=ja)
 
