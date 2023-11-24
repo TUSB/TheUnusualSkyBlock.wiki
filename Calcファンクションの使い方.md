@@ -27,6 +27,7 @@
   * [配列反転](#reverse)
 * [三角関数](#triangle)
 * [回転操作](#rotate)
+* [攻略数取得](#island_clear_count)
 
 <a id="random"></a>
 # 乱数生成
@@ -410,3 +411,10 @@ tellraw @a {"nbt":"Pos","entity":"0-0-0-0-1"}
 直接関連はないですが、3次元の回転のイメージをつかむのに有用です。
 [オイラー角可視化ツール](https://www.sky-engin.jp/EulerianAnglesTool/eulerian-angles-tool.php?lang=ja)
 
+<a id="island_clear_count"></a>
+# 攻略数取得
+* 使用用途  
+現在の攻略数を取得する。  
+store resultや`_ Calc`の参照で攻略数を取得することができる。
+* 使用方法  
+`execute store result score _ _ run function calc:island_clear_count`
