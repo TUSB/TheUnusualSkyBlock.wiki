@@ -431,7 +431,22 @@ summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{N
 summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"邪視",Id:[I;1,0,68,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjc1ZjRjMzA2MjkxZDYxYzhiNjZhYjM3OGZhODgxYjQxODAxMjYyODU4OGJiNDQwN2RkMGJmNDZiZjkxY2Q4YyJ9fX0="}]}}}}}
 ```
 
-続きは[I;1,0,69,0]から
+# ヒツジン(白)
+```
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"ヒツジン(白)",Id:[I;1,0,69,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzBmNTAzOTRjNmQ3ZGJjMDNlYTU5ZmRmNTA0MDIwZGM1ZDY1NDhmOWQzYmM5ZGNhYzg5NmJiNWNhMDg1ODdhIn19fQ=="}]}}}}}
+```
+
+# ヒツジン(赤)
+```
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"ヒツジン(赤)",Id:[I;1,0,70,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzA2YTllZDJiZDQ5NDE5MGM4ZWM5M2UzMjdhMjRlMDdmODVlOGQ0ZGVjMzc3MTVkN2MwMGI3ZjYyZDBkNzE0NCJ9fX0="}]}}}}}
+```
+
+# きらめくヒツジンさん
+```
+summon item ~ ~1 ~ {Item:{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:"きらめくヒツジンさん",Id:[I;1,0,71,0],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JmMDMzYTIzM2I5ZTUyNzEyM2E3YjNiMTYwY2I2N2I2N2M1NWQ2MTVkMGMwMzJmODQxZjM0NzZmMjkyYzE0MSJ9fX0="}]}}}}}
+```
+
+続きは[I;1,0,72,0]から
 
 ### 装飾
 
