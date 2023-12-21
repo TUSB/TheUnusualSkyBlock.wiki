@@ -549,7 +549,10 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 ```
 {Name:"SmartMotion",OnBlock:"Bounce",TP:true,Start:true,Speed:{Set:300},Gravity:{Set:50}}
 ```
-
+* `"Parabolic"`
+```
+{Settings:[{Name:"At",Target:{Look:"Player",Radius:64d,IgnoreBlocks:true}}],Name:"Parabolic",MotionTick:80,MotionGravity:0.05d}
+```
 * `"Reraise"`
 ```
 {Name:"Reraise",RaiseCount:3,HealthRecovery:25}
