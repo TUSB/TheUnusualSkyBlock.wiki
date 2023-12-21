@@ -399,7 +399,7 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 ```
 {Name:"SmartMotion",Start:true,Speed:{Set:0d},Gravity:{Set:0d}},{Name:"SmartMotion",Stop:true}
 ```
-
+※ 備考：傾向としてMotionTickの値が大きいと弾道が高くなり、MotionGravityの値が小さければ弾道が高くなる。<br>注意点として、弾道が高くなりすぎると消滅判定、時間経過で上空に向かったまま消滅する場合があるので程々に。
 
 #### "Reraise"
 死亡をキャンセルする。  
