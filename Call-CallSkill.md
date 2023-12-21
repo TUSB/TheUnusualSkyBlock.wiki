@@ -382,6 +382,25 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 
 </details>
 
+#### "Parabolic"
+エンティティをターゲットの座標までの弾道を計算し移動させる
+
+上記の"SmartMotion"と同様にいろは丸氏の[Irohamaru/SmartMotion](https://github.com/Irohamaru/SmartMotion)を使用する。  
+各引数に関する詳しい説明は、[ここを参照](https://github.com/Irohamaru/SmartMotion#readme)すること。  
+SmartMotionの動作種類については、Mobシートで指定すること。
+
+
+| スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
+| ----------- | ------ | ----- | ---- | -------- |
+| MotionTick |   |   | ○ | int型。  目標地点までの着弾時間を指定する。(80で4秒後に到達) |
+| MotionGravity |   |   | ○ | double型。  重力影響値を指定する。(0.0001dが最低重力) |
+
+以下のCall文を使用することでSmartMotionやParabolicを完全に動きを初期化可能。
+```
+{Name:"SmartMotion",Start:true,Speed:{Set:0d},Gravity:{Set:0d}},{Name:"SmartMotion",Stop:true}
+```
+
+
 #### "Reraise"
 死亡をキャンセルする。  
 既に付与されているときは失敗する。
