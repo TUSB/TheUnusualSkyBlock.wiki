@@ -30,6 +30,16 @@ dataフォルダやpack.mcmateがあるフォルダです。
 ## GitHubに反映させる
 この状態でコミットするとリモートが更新、デバッグ鯖にも反映されます。
 
+## ツールのバージョンとMCverの関係
+以下に表示するツールのバージョンでMCverの対応を区切っている
+
+### 1.19.4
+* `export_item_v1.05`
+* `export_mob_v1.45`
+* `export_skill_v1.08`
+* `export_advancements` (v1.00)
+* `update_model_v1.01`
+
 ---
 
 ### おまけ：Python
