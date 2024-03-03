@@ -57,9 +57,9 @@
 * AIを持っているエンティティに付与される。  
 * exportツールによって自動的に付与される。
 
-# HasSkillSnowball
-* `Passengers`に`SkillSnowball`タグを持った雪玉がある場合付与する。  
-* `SkillSnowball`をお片付けするために必要。
+# HasSkillDisplay
+* `Passengers`に`SkillDisplay`タグを持ったアイテムディスプレイがある場合付与する。  
+* `SkillDisplay`をお片付けするために必要。
 
 ### 必要なデータ
 | 種類 | 名前 | 説明 |
@@ -115,14 +115,14 @@
 |-|-|-|
 | Tags | NativeSkill | `main:task/native`からの呼び出し |
 
-# SkillSnowball
-* 飛翔物スキルの演出に使用する雪玉に付与する。  
+# SkillDisplay
+* 飛翔物スキルの演出に使用するアイテムディスプレイに付与する。  
 * 地面に接地したとき、ダメージを与えた時、矢が反射したときに自身がkillされる。
 
 ### 必要なデータ
 | 種類 | 名前 | 説明 |
 |-|-|-|
-| Tags | SkillSnowball | `SkillSnowball`タグが付与された雪玉の騎乗元に付与する。 |
+| Tags | SkillDisplay | `SkillDisplay`タグが付与されたアイテムディスプレイの騎乗元に付与する。 |
 
 # LimitedTrades
 * 交易回数が有限の村人に付与する。  
