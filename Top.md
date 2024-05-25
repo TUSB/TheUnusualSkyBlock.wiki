@@ -110,3 +110,4 @@ TUSBv13は 仕様→プレイヤー&アイテム(ここから先は不明 →mob
 ## 会議まとめ
 * ~~2020 2 14 TUSB13vの現状の仕様まとめ(未確定事項多め)~~  
 [ディスカッションへ移行](https://github.com/TUSB/TheUnusualSkyBlock/discussions/categories/%E4%BC%9A%E8%AD%B0%E8%AD%B0%E4%BA%8B%E9%8C%B2)
+* v12→v13α→v13α2→v13βでの仕様の変更点管理
