@@ -55,6 +55,12 @@ python -m pip install oauth2client
 vscodeで実行したい`.py`ファイルを開き、F5キーを押すと実行できる。  
 始めて実行する場合は実行構成の設定が必要。
 
+### おまけ：exe化
+> pipでpyinstallerを入れて  
+> .pyのあるフォルダでcmd開いて  
+> pyinstaller ～～.py --onefile   
+> でできる
+
 ## エラー例とその対策
 以下画像のようにvscode内で.pyを実行した際エラーが出ることがあります。
 (画像の左のメニューは「▶」のアイコンにある実行とデバッグの画面です)  
