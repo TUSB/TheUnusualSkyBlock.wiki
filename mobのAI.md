@@ -148,7 +148,7 @@ CallSkillのChangeTurn.Setで使用する。
 `Look`が`Fixed`以外ならば任意で、`Radius`の指定が必須。探索範囲(半径 m)を指定する。double型の数値が有効。
 
 #### ・`IgnoreBlocks`
-`Look`が`Fixed`以外ならば必須。探索時に当たり判定のないブロック[(main:no_collision)](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#no_collisionjson)を無視するかどうかを指定する。bool値のみ有効。`true`の場合、ブロックがあればその時点で探索を中断する。`false`の場合、ブロックがあっても探索を続行する。  
+`Look`が`Fixed`以外ならば必須。探索時に当たり判定のないブロック[(block:no_collision)](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#no_collisionjson)を無視するかどうかを指定する。bool値のみ有効。`true`の場合、ブロックがあればその時点で探索を中断する。`false`の場合、ブロックがあっても探索を続行する。  
 未指定の場合、`false`と同じ挙動をする。  
 以上`Target`の子タグの説明。
 

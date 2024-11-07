@@ -68,7 +68,7 @@ Turn.Skillの場合、その時のスキルをすべて実行し終わった後�
 
 #### "Teleport"
 指定した位置へエンティティへテレポートする。  
-テレポート座標に[`#main:no_collision`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#mainblocks)のブロックがある場合、そのブロックがない位置まで調整される。
+テレポート座標に[`#block:no_collision`](https://github.com/TUSB/TheUnusualSkyBlock/wiki/tags%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#mainblocks)のブロックがある場合、そのブロックがない位置まで調整される。
 
 | スキルデータ | 子タグ | 孫タグ | 必須 | 内容説明 |
 | ----------- | ------ | ----- | ---- | -------- |
