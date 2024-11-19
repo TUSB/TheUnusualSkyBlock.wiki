@@ -44,15 +44,16 @@ dataフォルダやpack.mcmateがあるフォルダです。
 
 ### おまけ：Python
 
-Pythonのバージョンは3.10.15(Ponpon氏開発環境|2024/11/19)  
+Pythonのバージョンは3.9.20(Ponpon氏開発環境|2024/11/19)  
 まずは[Python本体のダウンロード](https://www.python.org/downloads/)をする。  
 次にコマンドプロンプトで
 ```
-python -m pip install gspread==4.0.1
+python -m pip install gspread
 python -m pip install pandas==1.3.4
-python -m pip install oauth2client==4.1.3
+python -m pip install numpy==1.21.3
+python -m pip install oauth2client
 ```
-の3つを実行し、モジュールをインストールする。  
+の4つを実行し、モジュールをインストールする。  
 vscodeで実行したい`.py`ファイルを開き、F5キーを押すと実行できる。  
 始めて実行する場合は実行構成の設定が必要。
 
