@@ -6,7 +6,7 @@ Githubを使ってファイル変更をする際の手順をまとめる
 * [3. VSCodeのセットアップ](#3)
 * [4. プルリクエストの作成](#4)
 * [5. レビューと完了後](#5)
-<a id=""></a>
+<a id="1"></a>
 # 1. Issueを立てる
 https://github.com/TUSB/TheUnusualSkyBlock/issues にアクセスする。
 
