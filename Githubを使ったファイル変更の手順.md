@@ -76,3 +76,43 @@ Ctrl+Shift+@もしくは上の「ターミナル」→「新しいターミナ�
 
 ![image](https://github.com/user-attachments/assets/43035195-3464-4c92-a3b3-6710f42bdede)
 
+開発が終了したら、ソース管理の画面を開いてコミットに使う変更を選んでいく。「1コミット=1要素(1 ロジック)の変更であるべき」なので、それに沿って分割する。
+今回は隼斬りだが、`skill:act`以下にあるものと`makeup:skill/act`以下にあるもので二つに分割した。
+
+Exportツールを使用していると差分が多くなるが、これらは一か所に固まっている。一番上/一番下を探せば自分で変更した部分が見つかるだろう。
+
+ファイル名の右端にある+マークを押すと変更がステージされ、コミットに含まれるようになる。間違ったら-マークでステージング解除しよう。1要素に関わるファイルを全てステージしたら、コミットの名前を入力しよう。
+
+コミット名は GH-[Issue番号]（半角スペース）[Add|Delete|Modify|Fix|Refactor|Move]等の動詞の原形（半角スペース） [変更内容]　のようにする。この際の変更内容は日本語で構わない。([参考](https://www.tam-tam.co.jp/tipsnote/program/post16686.html))  ([参考 2](https://note.com/haru_notes/n/n3d9c406e9ac6))
+
+Issue無しでプルリクエストを作成する場合（修正など）、GH-000の部分は「NO-ISSUE」で置き換える。
+
+「コミット」を押すとコミットされる。あとはこれを分割した回数分繰り返すだけ。コミットが全て終了したら、フェッチやプルと同じように「プッシュ」を実行する。これでリモートリポジトリにコミットが反映される。
+
+![image](https://github.com/user-attachments/assets/f03091b5-d2ff-4e9d-8e90-f5ff5db51f0f)
+
+下の画像のようにファイルの冒頭にパスがない場合、#>（リソースパス）のように追加しておこう。リソースパスはフォルダタブ内でファイルを右クリック→「リソースパスをコピー」で取得できる。コミット名は「NO-ISSUE Refactor ファイルヘッダにパスを追加」でよい。
+
+![image](https://github.com/user-attachments/assets/9c6a390a-9a44-4a0a-8b43-9147fd54f6e0)
+
+# 4. プルリクエストの作成
+
+ここからはブラウザで作業する。
+
+プッシュが終わったら、プルリクエストを作成しよう。Pull requestsのタブを開き、「New pull request」を押す。
+
+![image](https://github.com/user-attachments/assets/251b8cf6-310e-420b-a87d-d17e03f8a114)
+
+compareに変更したブランチを、baseに基となったブランチを設定して「Create pull request」を押す。
+
+![image](https://github.com/user-attachments/assets/a49a2a6b-a7ac-47f8-a216-cf42c3e2dae2)
+
+このような画面になるので、必要事項を説明に沿って記入した上で、Issueのように右側の設定をする。ただし、Projectsを設定すると二重になってしまうので、ここでは触らない。
+
+全て記入し終わったら、下にある「Create pull request」を押せばプルリクエストが作成される。
+
+![image](https://github.com/user-attachments/assets/395f0d6a-763e-4ed1-b998-3577fce3654b)
+
+# 5. レビューのやり方と完了後
+
+執筆中
