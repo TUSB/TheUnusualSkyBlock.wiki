@@ -1,5 +1,3 @@
-# Githubを使ったファイル変更の手順
-
 Githubを使ってファイル変更をする際の手順をまとめる
 
 ## 目次
@@ -26,7 +24,7 @@ Labelsはラベルを設定する場所。開発バージョンのタグ、優�
 
 Typeは種類を示す場所。Bugはバグ報告に、Featureはアイデア、機能開発の場合につける。
 
-ProjectはIssueの進捗状況をまとめる機能。bug、feature、ideaのうち対応したものを付け、Statusのランを「開発進行中」にする。
+ProjectはIssueの進捗状況をまとめる機能。bug、feature、ideaのうち対応したものを付け、Statusを「開発進行中」にする。
 ![image](https://github.com/user-attachments/assets/ef7f155a-4bef-467a-bcbb-72832860ea3d)
 
 
@@ -72,7 +70,7 @@ Ctrl+Shift+Gを押すか、ボタンをクリックしてソース管理の画�
 
 開発を進める。この際、ファイルを追加/削除/移動/名前の変更をした場合は以下の手順を実行する必要がある。
 
-Ctrl+Shift+@もしくは上の「ターミナル」→「新しいターミナル」を開き、「git add -A」と入力してEnter。これでファイルの変更が正常に反映される。
+Ctrl+Shift+@もしくは上の「ターミナル」→「新しいターミナル」を開き、「`git add -A`」と入力してEnter。これでファイルの変更が正常に反映される。
 
 ![image](https://github.com/user-attachments/assets/43035195-3464-4c92-a3b3-6710f42bdede)
 
