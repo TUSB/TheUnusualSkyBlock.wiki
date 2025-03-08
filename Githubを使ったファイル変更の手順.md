@@ -111,6 +111,10 @@ compareに変更したブランチを、baseに基となったブランチを設
 
 ![image](https://github.com/user-attachments/assets/395f0d6a-763e-4ed1-b998-3577fce3654b)
 
-# 5. レビューのやり方と完了後
+# 5. レビューと完了後
 
-執筆中
+プルリクエストを作成したら、担当者がレビューしてくれるのを待つ。重要度が高く急いでレビューしてほしい場合には、「プリーズレビュー」のラベルを付けるとよい。
+
+レビューを待っている状態では、右側にオレンジの丸が表示される。
+
+![image](https://github.com/user-attachments/assets/bdabfe3b-0eb0-4cfa-b125-7d8fbd3128a9)
