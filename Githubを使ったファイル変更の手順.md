@@ -6,6 +6,8 @@ Githubを使ってファイル変更をする際の手順をまとめる
 * [3. VSCodeのセットアップ](#3)
 * [4. プルリクエストの作成](#4)
 * [5. レビューと完了後](#5)
+* [6.開発とコミット](#6)
+
 <a id="1"></a>
 # 1. Issueを立てる
 https://github.com/TUSB/TheUnusualSkyBlock/issues にアクセスする。
@@ -30,9 +32,10 @@ Labelsはラベルを設定する場所。開発バージョンのタグ、優�
 Typeは種類を示す場所。Bugはバグ報告に、Featureはアイデア、機能開発の場合につける。
 
 ProjectはIssueの進捗状況をまとめる機能。bug、feature、ideaのうち対応したものを付け、Statusを「開発進行中」にする。
+
 ![image](https://github.com/user-attachments/assets/ef7f155a-4bef-467a-bcbb-72832860ea3d)
 
-
+<a id="2"></a>
 # 2. ブランチの作成
 ※ここではGithubブラウザでの作業手順を示すが、VSCodeから作成することもできる。
 
@@ -51,6 +54,7 @@ ProjectはIssueの進捗状況をまとめる機能。bug、feature、ideaのう
 
 ![image](https://github.com/user-attachments/assets/c7f016b3-6b09-4b37-9803-0d2d3f566bc7)
 
+<a id="3"></a>
 # 3. VSCodeのセットアップ
 
 ここからはVSCodeで作業する。
@@ -71,6 +75,7 @@ Ctrl+Shift+Gを押すか、ボタンをクリックしてソース管理の画�
 
 ![スクリーンショット (1862)](https://github.com/user-attachments/assets/635be4af-5728-4502-9daa-dfa3c177c723)
 
+<a id="4"></a>
 # 4.開発とコミット
 
 開発を進める。この際、ファイルを追加/削除/移動/名前の変更をした場合は以下の手順を実行する必要がある。
@@ -98,7 +103,8 @@ Issue無しでプルリクエストを作成する場合（修正など）、GH-
 
 ![image](https://github.com/user-attachments/assets/9c6a390a-9a44-4a0a-8b43-9147fd54f6e0)
 
-# 4. プルリクエストの作成
+<a id="5"></a>
+# 5. プルリクエストの作成
 
 ここからはブラウザで作業する。
 
@@ -116,7 +122,8 @@ compareに変更したブランチを、baseに基となったブランチを設
 
 ![image](https://github.com/user-attachments/assets/395f0d6a-763e-4ed1-b998-3577fce3654b)
 
-# 5. レビューと完了後
+<a id="6"></a>
+# 6. レビューと完了後
 
 プルリクエストを作成したら、担当者がレビューしてくれるのを待つ。重要度が高く急いでレビューしてほしい場合には、「プリーズレビュー」のラベルを付けるとよい。
 
