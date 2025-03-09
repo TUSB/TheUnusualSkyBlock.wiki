@@ -43,7 +43,7 @@ https://github.com/TUSB/TheUnusualSkyBlock/issues にアクセスする。
 
 ![image](https://github.com/user-attachments/assets/2a4f9fa2-645b-4b25-8b41-91b3233f2a24)
 
-「Branch name」の下にブランチ名を入力する。ブランチ名は規則通りでなければならない。詳しくは[ここ](https://github.com/orgs/TUSB/discussions/1)を参照。
+「Branch name」の下にブランチ名を入力する。ブランチ名の規則は[ここ](https://github.com/orgs/TUSB/discussions/1)を参照。
 
 「Branch source」は基本的にそのままでよい。
 1.19.4の修正と1.21.1の開発を同時に進める際など、開発環境によって別のブランチを基にすることがある。ブランチの変え忘れに注意。
