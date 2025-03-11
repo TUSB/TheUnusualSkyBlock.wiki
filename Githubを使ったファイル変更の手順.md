@@ -138,3 +138,4 @@ compareに変更したブランチを、baseに基となったブランチを設
 
 全てのレビューが終了したら、画像のように表示されてマージできるようになる。マージする際は、「Squash and merge」を選択すること。それ以外に変更する点はない。
 
+![image](https://github.com/user-attachments/assets/6f1d5c2a-9b77-4307-a639-f5c71082cc59)
