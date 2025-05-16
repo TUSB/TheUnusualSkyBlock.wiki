@@ -8,6 +8,7 @@
 * [幾何学計算](#geometry)  
   * [距離取得](#geometry_distance)  
   * [前方探索](#geometry_search_forward)
+  * [上方探索](#geometry_search_above)
   * [UUIDエンティティのtp・返却](#geometry_uuid_entity)
 * [総和・総積計算](#list)
 * [累乗計算](#power)
@@ -86,6 +87,52 @@ SearchForward:{
 ```
 data modify storage calc: SearchForward set value {Loop:5d,Stop:[Block]}
 execute anchored eyes positioned ^ ^ ^ anchored feet run function calc:geometry/search_forward/
+```
+<a id="geometry_search_above"></a>
+## 上方探索
+* 使用用途  
+エンティティの上方にBlockがあるかを確認する。
+`search/above/`：  loopの分だけ探索する。
+`search/above/to_limit`：高度限界に達するまで探索する。
+探索を終了した地点（現在のY座標+Loop-1）には`0-0-0-0-0`が存在する。  
+* 使用方法  
+`calc:`ストレージにデータを指定する。
+### search/above/
+```
+SearchAbove:{
+  Loop: int 探索距離(m)
+  Align: byte 1bのときalign xyz
+}
+```
+### search/above/to_limit
+```
+SearchAbove:{
+  Pos: int 現在のY座標
+  Align: byte 1bのときalign xyz
+}
+```  
+
+・`Loop`
+探索する距離を決定する。（現在のY座標+Loop）まで探索、その1m下に`0-0-0-0-0`が存在する。
+
+・`Pos`  
+現在のY座標を代入する。  
+
+・`Align`  
+`1b`のとき`0-0-0-0-0`の位置が`align xyz positioned ~0.5 ~ ~0.5`と同じように調整される。
+
+・`NothingAbove`  
+`search/above/to_limit`を実行した後、`0-0-0-0-0`が高度限界以上の座標に存在する（探索を停止させるブロックが実行地点より上にない、空に面している）場合には`1b`,そうでなければ`0b`となる。
+#### 実行地点からnマス上、もしくはブロックに当たるまで探索する。
+```
+data modify storage calc: SearchForward set value {Loop:5d,Stop:[Block]}
+function calc:geometry/search_above/
+```
+
+#### 実行者が存在する場所から高度限界、もしくはブロックに当たるまで探索する。
+```
+execute store result storage calc: SearchAbove.Pos int 1 run data get entity @s Pos[1]
+function calc:geometry/search_above/to_limit
 ```
 
 <a id="geometry_uuid_entity"></a>
