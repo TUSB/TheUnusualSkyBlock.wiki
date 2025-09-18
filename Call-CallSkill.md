@@ -483,6 +483,10 @@ SmartMotionの動作種類については、Mobシートで指定すること。
 ```
 {Settings:[{Name:"Direction",Direction:[0f,-90f],DirectionRange:[180.0f,180.0f],Absolute:{Horizontal:true,Vertical:true},Speed:4.5d,SpeedRange:7.5}],Name:"Teleport"}
 ```
+・1.21.4～
+```
+{SubCommand:"positioned ~ ~5 ~"}],Name:"teleport",Message:true}
+```
 * `"Message"`  ※ 主にデバッグ用  
 ```
 {Name:"Message",Message:'{"translate":"スキルが実行されました。"}'}
