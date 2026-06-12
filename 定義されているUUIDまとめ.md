@@ -14,6 +14,7 @@ UUIDの重複はバグの温床になるので、このページもしくはこ�
 ### スキル
 サモンペット系の`generic.attack_damage`調整用のModifier `[I;0,0,0,1]`  
 ウィンドウォールの`generic.knockback_resistance`調整用のModifier `[I;0,20,0,0]`
+ソルフレアの`inecraft:movement_speed`調整用のModifier `536f-6c4-66c-617-265`
 
 ## Entity
 
